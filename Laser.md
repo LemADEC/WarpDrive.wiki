@@ -7,7 +7,7 @@ Basic Use:
 2)  Right click on the computer under your laser and type:  
 
          lua                                              | this gives you a command prompt of sort. 
-         peripheral.call("top","freq",45000)              | This sets the laser to a very pretty __ Color. 
+         peripheral.call("top","freq",45000)              | This sets the laser to a very pretty red Color. 
          peripheral.call("top","camFreq",123)             | This sets the camera frequency. 
 
 3) Right click on the computer beneth your monitor and type: 
