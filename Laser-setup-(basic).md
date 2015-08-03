@@ -22,6 +22,8 @@
 
 A simple laser code, enabling remote aiming via Laser/Cam and Monitor. Code assumes connected wired network above Computer.
 
+![Simple Laser Setup](http://s14.postimg.org/oee0ziqu9/2015_08_03_16_31_44.png)
+
 **Standard Laser Program**
 > peripheral.wrap("top")
   peripheral.call("laser_number", "freq", 266)
