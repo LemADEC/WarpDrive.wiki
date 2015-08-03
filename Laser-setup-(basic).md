@@ -18,4 +18,17 @@ Basic Use:
 4) Right click on the monitor and go to town. (Don't shoot anything too close, you will lose the laser block)
 
          
-         
+**Simple Laser Code**
+
+A simple laser code, enabling remote aiming via Laser/Cam and Monitor. Code assumes connected wired network above Computer.
+
+Standard Laser Program
+> peripheral.wrap("top")
+  peripheral.call("laser_number", "freq", 266)
+  peripheral.call("laser_number", "camFreq", frequency_number)
+
+Monitor Program
+
+m = peripheral.wrap("top") ---Assumes Monitor is above Computer
+m.freq(frequency_number)
+
