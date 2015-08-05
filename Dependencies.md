@@ -3,9 +3,10 @@
 ## Version 1.7
 
 ### To Compile
-* CC
-* OC
-* TE
+* ComputerCrat
+* OpenComputer
+* CoFH Core
+* IC2 API
 
 ### To Run
-* CC or OC
+* ComputerCraft or OpenComputer or both
