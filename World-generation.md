@@ -2,7 +2,7 @@ Space is full of emptiness, well not really...
 You can expect to find:
 - small asteroids
 - asteroid fields
-- gaz clouds
+- gas clouds
 - planetoids of various size and type
 - derelicts
 - stars of various size and colors (only by command)
