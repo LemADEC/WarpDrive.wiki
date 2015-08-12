@@ -4,9 +4,9 @@
 
 ### To Compile
 * ComputerCrat
-* OpenComputer
+* OpenComputers
 * CoFH Core
 * IC2 API
 
 ### To Run
-* ComputerCraft or OpenComputer or both
+* ComputerCraft or OpenComputers or both
