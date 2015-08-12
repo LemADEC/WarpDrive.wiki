@@ -17,7 +17,7 @@ The Laser lift is programmable but no program is preloaded:
 - mode(strDirection) sets direction control: 'up' to force up, 'down' to force down, 'redstone' to go manual
 - active(true/false) sets if lift is completely off or not.
 
-The Monitor, Camera, Laser, LaserCam and ShipScanner are programmable but not program is provided.
+The Monitor, Camera, Laser, LaserCam and ShipScanner are programmable but no program is provided.
 For monitor and camera, just use the LUA console and type ```peripheral.wrap("side").freq(YourCCTVfrequencyAsAnInteger)```
 
 Laser and LaserCam are bit more complicated, see the dedicated page.
