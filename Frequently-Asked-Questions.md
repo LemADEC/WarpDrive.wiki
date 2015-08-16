@@ -33,7 +33,7 @@ Novalar share his space station design wip
 This were you can find older medias on the WarpDrive mod.
 
 ## When was the mod started?
-cr0s/Heimdell/Anon1644 started working on the mod for Minecraft 1.8.1 beta for the KUBACH.TK russian server.
+Cr0s/Anon1644 started working on the mod for Minecraft 1.8.1 beta for the KUBACH.TK russian server.
 The first public source of the mod dates back to January 2013.
 Cr0s created his Minecraft forum thread in August 2013.
 
