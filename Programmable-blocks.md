@@ -1,5 +1,5 @@
 All WarpDrive machines comes with an [API](LUA API) to program them using ComputerCraft or OpenComputers.
-The API is subject to change soon (c), hopefully for the best.
+The API is subject to change, hopefully for the best.
 
 For non-programmers, most machines comes with pre-loaded script for ComputerCraft to use the machines.
 Programmers can go through them to understand the API.
