@@ -37,7 +37,7 @@ The following table gives you which method is available for each block. You may 
 
 Functional methods | Description | Machines
 ---- | ---- | ---- 
-_getEnergyLevel*_ | Return the current energy status | All energy blocks
+_getEnergyLevel*_ / energy | Return the current energy status | All energy blocks
 _scan*_ | Create a schematic from a ship | Scanner
 _fileName*_ | Return the schematic filename | Scanner
 _deploy*_ | Build a ship from a schematic | Scanner
@@ -50,7 +50,15 @@ _quarry*_ | Stars mining | Mining laser
 _isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
 getResultsCount | Return the number of results | Radar
 getResult | Return one of the result | Radar
-
+active | enable/disable the machine | Enantiomorphic reactor core
+energy | Returns energy, max energy, energy rate | Enantiomorphic reactor core
+instability | Returns the 4 instability values (100 is the point when the reactor explodes) | Enantiomorphic reactor core
+release | Sets the reactor to output all energy or disables outputting of energy | Enantiomorphic reactor core
+releaseRate | Releases at most that much energy per tick | Enantiomorphic reactor core
+releaseAbove | Releases any energy above arg0 amount | Enantiomorphic reactor core
+hasReactor | Returns true if the laser can see a reactor and false otherwise | Enantiomorphic reactor laser
+side | Returns 0-3 depending on which side of the reactor its on | Enantiomorphic reactor laser
+sendLaser | Sends a laser of that much energy to stabilize the reactor | Enantiomorphic reactor laser
 
 # Get/set methods (pseudo-properties)
 The following table gives you which property get/set methods are available for each block. You may refer to the [LUA properties page](LUA properties) for details.
@@ -65,3 +73,4 @@ _leaves*_ | boolean | false | - | Laser tree farm
 _silktouchLeaves*_ | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
 freq | Number | -1 | ±INF | Camera, Monitor
+mode | String | redstone | up, down, redstone | Lift
