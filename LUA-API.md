@@ -12,24 +12,24 @@ As a server/modpack owner, you may disable the default scripts and provide them 
 All machine names on the network are prefix with the mod name 'warpdrive'.
 Here's a non-exhaustive list of those names:
 ```lua
-warpdriveAirGenerator
+warpdriveAirGenerator (no API)
 warpdriveCamera
-warpdriveChunkloader
+warpdriveChunkloader (not documented yet)
 warpdriveCloakingCore
 warpdriveEnanReactorCore
 warpdriveEnanReactorLaser
 warpdriveEnergyBank
-warpdriveLaser
+warpdriveLaser (not documented yet)
 warpdriveLaserTreefarm
 warpdriveLift
 warpdriveMiningLaser
 warpdriveMonitor
 warpdriveLaserMedium
 warpdriveRadar
-warpdriveShipController
+warpdriveShipController (not documented yet)
 warpdriveShipCore
 warpdriveShipScanner
-warpdriveTransporter
+warpdriveTransporter (not documented yet)
 ```
 
 # Functional methods
