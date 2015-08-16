@@ -1,7 +1,7 @@
-[Home]
-Air in space
-Dependencies
-Hyperspace and Jumpgates
+[Home](.)  
+[Air in space](Air in space)  
+Dependencies  
+Hyperspace and Jumpgates  
 Laser setup (advanced)
 Laser setup (basic)
 Planets and transition planes
