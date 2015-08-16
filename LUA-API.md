@@ -5,7 +5,7 @@ Most machines in the mod are provided 'as is' with a limited user interface. It'
 Basic programs are provided with most blocks, they're usually more up-to-date than this wiki, so you might want to start there.
 As a server/modpack owner, you may disable the default scripts and provide them through other means like a floppy, check the mod's configuration.
 
-**Warning:** most of the API is subject to change due to its general inconsistency.
+**Warning:** method and properties written in _italic*_ are deprecated and subject to change.
 
 # Functional methods
 The following table gives you which method is available for each block. You may refer to the [LUA methods page](LUA methods) for details.
@@ -13,23 +13,27 @@ The following table gives you which method is available for each block. You may 
 Functional methods | Description | Machines
 ---- | ---- | ---- 
 getEnergyLevel | Return the current energy status | All energy blocks
-scan | Create a schematic from a ship | Scanner
-fileName | Return the schematic filename | Scanner
-deploy | Build a ship from a schematic | Scanner
+_scan*_ | Create a schematic from a ship | Scanner
+_fileName*_ | Return the schematic filename | Scanner
+_deploy*_ | Build a ship from a schematic | Scanner
 state | Return the current state of the machine | Mining laser, Laser tree farm, Scanner
-mine | Starts mining | Mining laser
+_mine*_ | Starts mining | Mining laser
 start | Start a new operation | Laser tree farm
 stop | Stops the current operation | Mining laser, Laser tree farm
-isMining | Return whether mining is ongoing | Mining laser, Laser tree farm
-quarry | Stars mining | Mining laser
+_isMining*_ | Return whether mining is ongoing | Mining laser, Laser tree farm
+_quarry*_ | Stars mining | Mining laser
+_isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
+
 
 # Get/set methods (pseudo-properties)
 The following table gives you which property get/set methods are available for each block. You may refer to the [LUA properties page](LUA properties) for details.
 
 Get/set method | Type | Default value | Range | Machines
 ---- | ---- | ---- | ---- | ---- 
+enable | boolean | false | - | Cloaking core
 offset | Number | 1 | 1 to 255 | Mining laser
 area | Number x Number | 8 x 8 | 3 to 16 | Laser tree farm
-treeTap | boolean | false | - | Laser tree farm
-leaves | boolean | false | - | Laser tree farm
-silktouchLeaves | boolean | false | - | Laser tree farm
+_treeTap*_ | boolean | false | - | Laser tree farm
+_leaves*_ | boolean | false | - | Laser tree farm
+_silktouchLeaves*_ | boolean | false | - | Laser tree farm
+tier | Number | 1 | 1 or 2 | Cloaking core
