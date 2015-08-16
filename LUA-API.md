@@ -26,6 +26,10 @@ quarry | Stars mining | Mining laser
 # Get/set methods (pseudo-properties)
 The following table gives you which property get/set methods are available for each block. You may refer to the [LUA properties page](LUA properties) for details.
 
-Get/set method | Description | Machines
----- | ---- | ---- 
-offset | Defines a mining offset | Mining laser
+Get/set method | Type | Default value | Range | Machines
+---- | ---- | ---- | ---- | ---- 
+offset | Number | 1 | 1 to 255 | Mining laser
+area | Number x Number | 8 x 8 | 3 to 16 | Laser tree farm
+treeTap | boolean | false | - | Laser tree farm
+leaves | boolean | false | - | Laser tree farm
+silktouchLeaves | boolean | false | - | Laser tree farm
