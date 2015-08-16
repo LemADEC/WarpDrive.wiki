@@ -7,6 +7,13 @@ For sake of simplicity, we won't go in details of the below methods used to get 
 In most cases, changing a property will not affect an ongoing operation.
 
 
+## enable
+Type: boolean
+Default value: false
+
+Get/set the enabled state of the machine.
+
+
 ## offset
 Type: Number  
 Default value: 1  
@@ -36,5 +43,14 @@ This will affect any ongoing activity, use at your own risk!
 Type: boolean  
 
 Get/set a Laser tree farm option.
+
+This will affect an ongoing activity, use at your own risk!
+
+## tier
+Type: Number  
+Range: 1 or 2
+
+Get/set the current tier of the machine.  
+For a cloaking core, tier 1 is shadow mode, while tier 2 is full invisibility mode.
 
 This will affect an ongoing activity, use at your own risk!
