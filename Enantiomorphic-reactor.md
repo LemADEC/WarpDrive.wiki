@@ -13,5 +13,5 @@ To control the structure, a computer needs to be connected to the core and each 
 With OpenComputers, remember to put a networking card in your chassis than connect blocks with cables. On the plus side, connected blocks are automatically interconnected, so you can make more compact design with OpenComputers.
 
 # Credits
-The Enantiomorphic reactor was originally created by Darkholmetenk, then adjusted by LemADEC for Minecraft 1.6.4.
-Default LUA scripts were originally created by LemADEC.
+The Enantiomorphic reactor was originally created and textured by Darkholmetenk, code and equation were finalized by LemADEC for WarpDrive 1.2.7.0.
+Original LUA controller script was created by LemADEC for WarpDrive 1.2.7.0.
