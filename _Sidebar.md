@@ -17,4 +17,6 @@
 **[Enantiomorphic reactor](Enantiomorphic reactor)**  
 
 **[Programmable blocks](Programmable blocks)**  
-**[LUA API](LUA API)**  
+- **[LUA API](LUA API)**  
+- **[LUA methods](LUA methods)**  
+- **[LUA properties](LUA properties)**  
