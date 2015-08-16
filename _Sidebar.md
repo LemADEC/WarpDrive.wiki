@@ -1,22 +1,23 @@
 **[Home](.)**  
 **[Dependencies](Dependencies)**  
-**[Air in space](Air in space)**  
 
-**[Warp jump checklist](Warp jump checklist)**  
-**[Hyperspace and Jumpgates](Hyperspace and Jumpgates)**  
+**Exploration**  
+\* [World generation](World generation)  
+\* [Air in space](Air in space)  
+\* [Planets and transition planes](Planets and transition planes)  
+\* [Warp jump checklist](Warp jump checklist)  
+\* [Hyperspace and Jumpgates](Hyperspace and Jumpgates)  
 
-**[World generation](World generation)**  
-**[Planets and transition planes](Planets and transition planes)**  
+**Blocks**  
+\* [Camera and monitor](Camera and Monitor)  
+\* [Radar](Radar)  
+\* [Warp isolation block](Warp isolation block)  
 
-**[Camera and monitor](Camera and Monitor)**  
-**Laser cannon: [basic tutorial](Laser setup (basic)), [advanced boosting](Laser setup (advanced))**  
-
-**[Radar](Radar)**  
-**[Warp isolation block](Warp isolation block)**  
-
-**[Enantiomorphic reactor](Enantiomorphic reactor)**  
+**Multiblocks**  
+\* [Enantiomorphic reactor](Enantiomorphic reactor)  
+\* Laser cannon: [basic tutorial](Laser setup (basic)), [advanced boosting](Laser setup (advanced))  
 
 **[Programmable blocks](Programmable blocks)**  
-- **[LUA API](LUA API)**  
-- **[LUA methods](LUA methods)**  
-- **[LUA properties](LUA properties)**  
+\* [LUA API](LUA API)   
+\* [LUA methods](LUA methods)  
+\* [LUA properties](LUA properties)  
