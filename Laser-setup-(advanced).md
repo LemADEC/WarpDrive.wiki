@@ -1,17 +1,22 @@
+# Introduction
 This is the full tutorial on how to setup basic and amplified lasers.
 
-You need at least a LaserCam with particle boosters and a monitor. Ideally, you would use 1 LaserCam with boosters and a bunch of laser with boosters.
-LaserCam is used to designate a target:
-Any Laser or LaserCam should have clear view to its target and a bunch of particle boosters.
+![Low tier laser cannon](http://keepergames.ru/uploads/posts/2014-02/1393102121_ahbkoo1.png)
+
+# Pre-requisites
+You need at least a [Laser Camera](Laser Camera) with a few [Laser mediums](Laser medium) and a monitor. Ideally, you would use 1 Laser Camera with boosters and a bunch of laser with [Laser mediums](Laser medium).
+Laser Camera is used to designate a target:
+Any Laser or Laser Camera should have clear view to its target and a bunch of Laser mediums.
 Laser frequency 1420 is reserved for scanning. Any other frequency is for attacking or boosting.
 
-
-For the non-geeky, non-amplified version, check the basic setup in the related page.
+# Building
+For the non-geeky, non-amplified version, check the basic setup in the related [page](Laser setup (basic)).
 Here's the geeky setup used by Cr0s:
-1- Place a compute with modem next to LaserCam.
+## 1- Targeting laser
+Place a compute with modem next to your Laser Camera.
 Type this program:
-```
-mode = peripheral.wrap("right")
+```lua
+modem = peripheral.wrap("right")
 laser = peripheral.wrap("left")
 laser.freq(1420)
 laser.camFreq(100)
@@ -44,17 +49,19 @@ while true do
 end
 ```
 
-2- Place a monitor and set its frequency to match the LaserCam camFreq (100 in our case).
+## 2- Monitor
+Place a monitor and set its frequency to match the Laser Camera cameraFrequency (100 in our case).
 To set it's frequency, place a computer on its left and type:
-```
+```lua
 lua
 peripheral.wrap("right").freq(100)
 ```
 (you can then break the computer afterward)
 
-3- Place a laser 'head' with a few booster and a computer (below) with a modem on its left.
+## 3- Main laser
+Place a laser 'head' with a few laser medium blocks and a computer (below) with a modem on its left.
 Type this program:
-```
+```lua
 laser = peripheral.wrap("top")
 
 laser.freq(1010)
@@ -90,12 +97,13 @@ while true do
 end
 ```
 
-4- Repeat step 3 with laser boosters and a modem on channel 4 (optional)
+## 4- Boosting lasers
+Repeat step 3 with laser boosters and a modem on channel 4 (optional)
 Each laser booster should be targeting the laser head to boost its charge (increasing it's destructive power).
 Each laser booster should have the same frequency as the laser head (otherwise it'll break it).
 As said earlier, each laser booster should have a clear view to the laser head.
 Here's an example program, remember to adjust the coordinates in emitBeam calls:
-```
+```lua
 modem = peripheral.wrap("bottom")
 laser1 = peripheral.wrap("top")
 laser2 = peripheral.wrap("left")
@@ -118,11 +126,21 @@ while true do
 end
 ```
 
-5- Power all the particle boosters with your favorite energy (all blocks accept both RF & EU)
+## 5- Powering
+Power all the particle boosters with your favorite energy (all blocks accept both RF & EU)
+Here's an example with IndustrialCraft2 Fiber cables:
+![High tier laser cannon](https://github.com/LemADEC/WarpDrive/raw/MC1.7/wiki/laserCannon_original.png)
 
-6- Right click the monitor and select target, then press space.
+## 6- Fire!
+Right click the monitor:
+- move your mouse around to select a target
+- use left click to cycle zoom level
+- press space to shoot!
+- use right click to exit the monitor
 
-A first blue laser from the LaserCam will acquire the target, then the booster will charge the head laser then the main laser will shoot.
+A first blue laser from the targeting laser will acquire the target, then the boosting lasers will charge the head laser then the main laser will shoot.
 
+# Tips!
 This is a very lag-inducing example, it'll kill your server resources pretty fast (loop on sleep(0) and 3 computers per weapon).
+
 It's strongly advised to use wired modems instead of wireless ones to have a single loop on a single computer. A wired version is notably more stable and you can't be 'hacked' by your enemy.
