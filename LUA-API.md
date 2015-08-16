@@ -37,7 +37,7 @@ The following table gives you which method is available for each block. You may 
 
 Functional methods | Description | Machines
 ---- | ---- | ---- 
-getEnergyLevel | Return the current energy status | All energy blocks
+_getEnergyLevel*_ | Return the current energy status | All energy blocks
 _scan*_ | Create a schematic from a ship | Scanner
 _fileName*_ | Return the schematic filename | Scanner
 _deploy*_ | Build a ship from a schematic | Scanner
