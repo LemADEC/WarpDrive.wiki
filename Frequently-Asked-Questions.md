@@ -5,7 +5,7 @@ As explained by Cr0s, in Babylon5, hyperspace is red ![Babylon 5 hyperspace](htt
 (this picture is actually from a Babylon 5 mod for the game Homeworld 2)
 
 # Ship and space stations
-## Original ships by Cr0s
+## What's the ship shown on Cr0s forum?
 Here are some picture of Cr0s ship, as you can find on his forum and tweeter pages:
 ![ship sideview](http://i.imgur.com/T0Wbfna.png)
 ![ship at angle](http://i.imgur.com/t8r0xzP.png.png)
@@ -14,12 +14,12 @@ Here are some picture of Cr0s ship, as you can find on his forum and tweeter pag
 There's also a few laser cannon design from Cr0s:
 ![Laser cannon](http://keepergames.ru/uploads/posts/2014-02/1393102121_ahbkoo1.png)
 
-## IC2 + CC mining ship
-Here's a mining ship from an older version of the mod:
+## How can I build my mining ship?
+Here's a mining ship from an older version of the mod using IndustrialCraft 2 and Applied Energistics:
 ![Mining ship](http://forminecrafters.ru/uploads/posts/2013-08/1377718726_1376578264798.png)
 
-## Space adventure by Wolfhound91380
-As found in the original forum thread, Wolfhound91380 shared his adventure with a few pictures !(http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1444954-1-6-4-warpdrive-mod-ships-space-lasers?comment=397)
+## What's Wolfhound91380 space adventure?
+As found in the original forum thread ([source](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1444954-1-6-4-warpdrive-mod-ships-space-lasers?comment=397)), Wolfhound91380 shared his adventure with a few pictures, here's the best of:
 ![Wolfhound91380 adventure 1](http://i.imgur.com/UJEBHeO.png)
 ![Wolfhound91380 adventure 2](http://i.imgur.com/pKxA82T.png)
 ![Wolfhound91380 adventure 3](http://i.imgur.com/lr4M0mU.png)
