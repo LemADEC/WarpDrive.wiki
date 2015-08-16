@@ -11,7 +11,7 @@ As a server/modpack owner, you may disable the default scripts and provide them 
 
 All machine names on the network are prefix with the mod name 'warpdrive'.
 Here's a non-exhaustive list of those names:
-```lua
+```
 warpdriveAirGenerator (no API)
 warpdriveCamera
 warpdriveChunkloader (not documented yet)
