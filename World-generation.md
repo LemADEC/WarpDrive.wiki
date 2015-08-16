@@ -11,3 +11,5 @@ You can expect to find:
 Administrators can place any of those using a special command. Check in-game help for details.
 
 Needless to say, you don't wanna stand near a star, especially outside your ship.
+
+Here's an asteroid fields from Cr0s, using only vanilla blocks: ![Vanilla asteroid fields](http://i.imgur.com/FhfMxXJ.png)
