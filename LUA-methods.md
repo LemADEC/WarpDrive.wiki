@@ -94,3 +94,28 @@ success = miner.quarry()
 success = miner.quarry(true)
 ```
 - if any argument is passed, and configuration allows, silktouch will be enabled
+
+
+# Radar
+
+## getResultsCount
+Returns the number of results from the scan or -1 if scan is not started or still ongoing.
+```lua
+count = radar.getResultsCount()
+```
+
+
+## getResult
+Returns one of the result from the scan.
+```lua
+name, x, y, z = radar.result(index)
+```
+* index starts from 0 for the first result
+
+
+## pos
+Returns the coordinate of the radar in space.
+```lua
+x, y, z = radar.pos()
+```
+
