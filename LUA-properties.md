@@ -7,7 +7,7 @@ For sake of simplicity, we won't go in details of the below methods used to get 
 In most cases, changing a property will not affect an ongoing operation.
 
 
-## enable
+## enable/active
 Type: boolean
 Default value: false
 
@@ -54,3 +54,9 @@ Get/set the current tier of the machine.
 For a cloaking core, tier 1 is shadow mode, while tier 2 is full invisibility mode.
 
 This will affect an ongoing activity, use at your own risk!
+
+## mode
+Type: String  
+Range: 'up', 'down' or 'redstone'
+Sets the current lift direction mode. In redstone mode, an active signal means 'down'.
+
