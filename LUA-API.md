@@ -24,7 +24,7 @@ warpdriveLaserTreefarm
 warpdriveLift
 warpdriveMiningLaser
 warpdriveMonitor
-warpdriveParticleBooster
+warpdriveLaserMedium
 warpdriveRadar
 warpdriveShipController
 warpdriveShipCore
