@@ -7,6 +7,31 @@ As a server/modpack owner, you may disable the default scripts and provide them 
 
 **Warning:** method and properties written in _italic*_ are deprecated and subject to change.
 
+# Peripheral names
+
+All machine names on the network are prefix with the mod name 'warpdrive'.
+Here's a non-exhaustive list of those names:
+```lua
+warpdriveAirGenerator
+warpdriveCamera
+warpdriveChunkloader
+warpdriveCloakingCore
+warpdriveEnanReactorCore
+warpdriveEnanReactorLaser
+warpdriveEnergyBank
+warpdriveLaser
+warpdriveLaserTreefarm
+warpdriveLift
+warpdriveMiningLaser
+warpdriveMonitor
+warpdriveParticleBooster
+warpdriveRadar
+warpdriveShipController
+warpdriveShipCore
+warpdriveShipScanner
+warpdriveTransporter
+```
+
 # Functional methods
 The following table gives you which method is available for each block. You may refer to the [LUA methods page](LUA methods) for details.
 
