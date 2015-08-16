@@ -1,5 +1,5 @@
-All WarpDrive machines comes with an API to program them using ComputerCraft or OpenComputers.
-The API is subject to change soon (c), so we won't go into details.
+All WarpDrive machines comes with an [API](LUA API) to program them using ComputerCraft or OpenComputers.
+The API is subject to change soon (c), hopefully for the best.
 
 For non-programmers, most machines comes with pre-loaded script for ComputerCraft to use the machines.
 Programmers can go through them to understand the API.
@@ -18,8 +18,11 @@ The Laser lift is programmable but no program is preloaded:
 - active(true/false) sets if lift is completely off or not.
 
 The Monitor, Camera, Laser, LaserCam and ShipScanner are programmable but no program is provided.
-For monitor and camera, just use the LUA console and type ```peripheral.wrap("side").freq(YourCCTVfrequencyAsAnInteger)```
+For monitor and camera, just use the LUA console and type
+```lua
+peripheral.wrap("side").freq(YourCCTVfrequencyAsAnInteger)
+```
 
-Laser and LaserCam are bit more complicated, see the dedicated page.
+Laser and Laser Camera are bit more complicated, see the dedicated page for [basic](Laser setup (basic)) and [advanced](Laser setup (advanced)) setups.
 
-ShipScanner doesn't work currently, so forget it for now...
+Scanner doesn't work currently, so forget it for now...
