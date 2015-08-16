@@ -1,4 +1,4 @@
-![Simple radar setup](https://github.com/LemADEC/WarpDrive/tree/MC1.7/wiki/SimpleRadar.png)
+![Simple radar setup](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/SimpleRadar.png)
 
 A Radar device is a single block structure connected to a ComputerCraft Advanced computer or an OpenComputers.
 
