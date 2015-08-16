@@ -48,6 +48,8 @@ stop | Stops the current operation | Mining laser, Laser tree farm
 _isMining*_ | Return whether mining is ongoing | Mining laser, Laser tree farm
 _quarry*_ | Stars mining | Mining laser
 _isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
+getResultsCount | Return the number of results | Radar
+getResult | Return one of the result | Radar
 
 
 # Get/set methods (pseudo-properties)
@@ -62,3 +64,4 @@ _treeTap*_ | boolean | false | - | Laser tree farm
 _leaves*_ | boolean | false | - | Laser tree farm
 _silktouchLeaves*_ | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
+freq | Number | -1 | ±INF | Camera, Monitor
