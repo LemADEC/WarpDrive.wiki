@@ -69,7 +69,7 @@ laser.freq(1010)
 modem = peripheral.wrap("left")
 
 -- listening for targets
-mode.open(3)
+modem.open(3)
 
 while true do
   -- receive target info
