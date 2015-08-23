@@ -74,7 +74,7 @@ index, message = xxx.deploy(fileName, offsetX, offsetY, offsetZ)
 - offsetX/Y/Z is the relative coordinate of the new ship core relative to the scanner block
 
 
-# Mining laser
+# Mining laser specific methods
 
 ## mine()
 Starts mining ores from previously defined offset (default is just below the mining laser). This will fails is mining is already ongoing.
@@ -96,7 +96,7 @@ success = miner.quarry(true)
 - if any argument is passed, and configuration allows, silktouch will be enabled
 
 
-# Radar
+# Radar specific methods
 
 ## getResultsCount
 Returns the number of results from the scan or -1 if scan is not started or still ongoing.
@@ -119,23 +119,23 @@ Returns the coordinate of the radar in space.
 x, y, z = radar.pos()
 ```
 
-# Enantiomorphic reactor
+# Enantiomorphic reactor specific methods
 
-# energy
+## energy
 ```lua
 energy, maxEnergy, energyRate = reactor.energy()
 ```
 * energyRate is the average energy output per tick
 
 
-# instability
+## instability
 Returns the 4 instability values (100 is the point when the reactor explodes)
 ```lua
 inst0, inst1, inst2, inst3 = reactor.instability()
 ```
 
 
-# release
+## release
 Sets the reactor to output all energy or disables outputting of energy.
 ```lua
 isReleasing = reactor.release()
@@ -150,7 +150,7 @@ This is used to overload your ship systems with energy, it'll usually starve you
 The reactor mode can be changed at any time during its operation.
 
 
-# releaseRate
+## releaseRate
 Releases at most that much energy per tick
 ```lua
 releaseModeString, releaseRate = reactor.releaseRate()
@@ -166,7 +166,7 @@ This will limit how much energy can be drown from the reactor. It's very useful 
 The reactor mode can be changed at any time during its operation.
 
 
-# releaseAbove
+## releaseAbove
 Releases any energy stored internally once a given threshold is reached.
 ```lua
 releaseModeString, releaseAbove = reactor.releaseAbove()
@@ -183,28 +183,27 @@ With this setting, you require more power to boot up the reactor, but it'll warm
 The reactor mode can be changed at any time during its operation.
 
 
-# Enantiomorphic reactor stabilisation laser
-# energy
+# Enantiomorphic reactor stabilisation laser specific methods
+## energy
 Returns the energy state of the attached Laser medium block.
 ```lua
 energy, maxEnergy = laser.energy()
 ```
 
-# hasReactor
+## hasReactor
 Returns true if the laser can see a reactor and false otherwise
 ```lua
 hasReactor = laser.hasReactor()
 ```
 
-# side
+## side
 Returns 0-3 depending on which side of the reactor its on
 ```lua
 laserSide = laser.side()
 ```
 
-# sendLaser
+## sendLaser
 Sends a laser of that much energy to stabilize the reactor
 ```lua
 laser.sendLaser(amount)
 ```
-
