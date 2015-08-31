@@ -89,8 +89,8 @@ while true do
     dy = target.y - myY
     dz = target.z - myZ
 
-    -- shoot
-    laser.emitBeam(dx, dy, -dz)
+    -- shoot (due to bug in older versions, you were required to use -dz here)
+    laser.emitBeam(dx, dy, dz)
   end
 
   sleep(0)
