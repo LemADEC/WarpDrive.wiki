@@ -27,7 +27,7 @@ px, py, pz = -1
 while true do
   -- poll a laser head for new target
   x_, y_, z_, id, meta, res = laser.getFirstHit()
-  if res ~= -1 and px ~= x_ and py ~= y_ and pz ~= z_ then
+  if res ~= -1 then
     -- send serialized target info
     target = { x = x_, y = y_, z = z_ }
     print("Target: " .. textutils.serialize(target))
@@ -35,7 +35,7 @@ while true do
     -- init boost (remove comment on next line if you use boosters)
     -- modem.transmit(4, 1, "go")
 
-    sleep(0.1)
+    sleep(0.05)
 
     -- init main laser with target
     modem.transmit(3, 1, textutils.serialize(target))
