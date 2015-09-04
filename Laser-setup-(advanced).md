@@ -21,31 +21,26 @@ laser = peripheral.wrap("left")
 laser.freq(1420)
 laser.camFreq(100)
 
--- Previous target coordinates
-px, py, pz = -1
+-- Shoots fired count
+firedCount = 0
 
 while true do
-  -- poll a laser head for new target
+  -- pull a laser head for new target
   x_, y_, z_, id, meta, res = laser.getFirstHit()
   if res ~= -1 then
+    firedCount = firedCount + 1
+    
     -- send serialized target info
-    target = { x = x_, y = y_, z = z_ }
-    print("Target: " .. textutils.serialize(target))
-
+    target = textutils.serialize( { x = x_, y = y_, z = z_ } )
+    print("Target#" .. firedCount .. " is " .. target)
+    
+    -- init main laser with target
+    modem.transmit(3, 1, target)
+    
     -- init boost (remove comment on next line if you use boosters)
     -- modem.transmit(4, 1, "go")
-
-    sleep(0.05)
-
-    -- init main laser with target
-    modem.transmit(3, 1, textutils.serialize(target))
-
-    -- remember previous target
-    px = x_
-    py = y_
-    pz = z_
   end
-  sleep(0)
+  sleep(0.05)
 end
 ```
 
