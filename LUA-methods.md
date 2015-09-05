@@ -1,11 +1,13 @@
 # Generic methods
 
-## getEnergyLevel()
-Returns the current energy level and energy capacity of the blocks. The returned value is returned in EU.
+## energy()
+Returns the current energy state of this block. All values are returned in EU.
 ```lua
-current, capacity = xxx.getEnergyLevel()
+current, capacity, outputRate = xxx.energy()
 ```
-
+* current is the current energy quantity stored
+* capacity is the maximum storage capacity
+* outputRate is the average energy output per tick or nil (depending on the block)
 
 ## start()
 Starts the operation.
@@ -121,12 +123,6 @@ x, y, z = radar.pos()
 
 # Enantiomorphic reactor specific methods
 
-## energy
-```lua
-energy, maxEnergy, energyRate = reactor.energy()
-```
-* energyRate is the average energy output per tick
-
 
 ## instability
 Returns the 4 instability values (100 is the point when the reactor explodes)
@@ -184,12 +180,6 @@ The reactor mode can be changed at any time during its operation.
 
 
 # Enantiomorphic reactor stabilisation laser specific methods
-## energy
-Returns the energy state of the attached Laser medium block.
-```lua
-energy, maxEnergy = laser.energy()
-```
-
 ## hasReactor
 Returns true if the laser can see a reactor and false otherwise
 ```lua
