@@ -74,3 +74,21 @@ _silktouchLeaves*_ | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
 freq | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
+
+# Legacy API
+The following table gives you an idea on how the API evolved. Use it when you're upgrading your scripts.
+
+Machines | Legacy API | Current equivalent | Changed in | Comment
+---- | ---- | ---- | ---- | ---- 
+Monitor, Camera | freq | videoChannel | 1.3.8 | Disambiguation of frequencies
+Laser | camFreq | videoChannel | 1.3.8 | Disambiguation of frequencies
+Laser | freq | beamFrequency | 1.3.8 | Disambiguation of frequencies
+Laser | getFirstHit | getScanResult | 1.3.8 | It's a scanner, not a weapon
+Transporter | energyCost | getEnergyRequired | 1.3.8 | Consistency with Ship controller
+Enantiomorphic reactor laser | sendLaser | stabilize | 1.3.8 | Disambiguation of function
+Radar | getResult | getResult | 1.3.8 | New return format to scan more than ships
+Radar | scanRadius | radius, start | 1.3.8 | Separation to trigger start from redstone
+All energy blocks | energy, getEnergyLevel | energy | 1.3.8 | General consistency
+All laser blocks | getBoosterDXDZ | laserMediumDirection | 1.3.8 | General consistency
+All | pos | position | 1.3.8 | General consistency
+All | - | version | 1.3.8 | Support for API changes
