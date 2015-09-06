@@ -37,20 +37,20 @@ The following table gives you which method is available for each block. You may 
 
 Functional methods | Description | Machines
 ---- | ---- | ---- 
-_getEnergyLevel*_ / energy | Return the current energy status | All energy blocks
+energy | Return the current and max energy | All energy blocks
 _scan*_ | Create a schematic from a ship | Scanner
 _fileName*_ | Return the schematic filename | Scanner
 _deploy*_ | Build a ship from a schematic | Scanner
 state | Return the current state of the machine | Mining laser, Laser tree farm, Scanner
-_mine*_ | Starts mining | Mining laser
+_mine*_ | Start mining | Mining laser
 start | Start a new operation | Laser tree farm
-stop | Stops the current operation | Mining laser, Laser tree farm
+stop | Stop the current operation | Mining laser, Laser tree farm
 _isMining*_ | Return whether mining is ongoing | Mining laser, Laser tree farm
-_quarry*_ | Stars mining | Mining laser
+_quarry*_ | Start mining | Mining laser
 _isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
 getResultsCount | Return the number of results | Radar
 getResult | Return one of the result | Radar
-active | enable/disable the machine | Enantiomorphic reactor core
+active | Enable/disable the machine | Enantiomorphic reactor core
 energy | Returns energy, max energy, energy rate | Enantiomorphic reactor core
 instability | Returns the 4 instability values (100 is the point when the reactor explodes) | Enantiomorphic reactor core
 release | Sets the reactor to output all energy or disables outputting of energy | Enantiomorphic reactor core
