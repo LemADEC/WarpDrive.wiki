@@ -12,6 +12,8 @@
 \* [Camera and monitor](Camera and Monitor)  
 \* [Radar](Radar)  
 \* [Warp isolation block](Warp isolation block)  
+\* [Mining laser](Mining laser)  
+\* [Laser tree farm](Laser tree farm)  
 
 **Multiblocks**  
 \* [Enantiomorphic reactor](Enantiomorphic reactor)  
