@@ -23,6 +23,7 @@ With OpenComputers, remember to put a networking card in your chassis than conne
 
 # Credits
 The Enantiomorphic reactor was originally created and textured by Darkholmetenk, code and equation were finalized by LemADEC for WarpDrive 1.2.7.0.
+
 Original LUA controller script was created by LemADEC for WarpDrive 1.2.7.0.
 
 ![Reactor using EIO and OC, main view](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_power.png)
