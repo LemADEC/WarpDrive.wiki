@@ -5,8 +5,11 @@ This is the full tutorial on how to setup basic and amplified lasers.
 
 # Pre-requisites
 You need at least a [Laser Camera](Laser Camera) with a few [Laser mediums](Laser medium) and a monitor. Ideally, you would use 1 Laser Camera with boosters and a bunch of laser with [Laser mediums](Laser medium).
-Laser Camera is used to designate a target:
+
+Laser Camera is used to designate a target.
+
 Any Laser or Laser Camera should have clear view to its target and a bunch of Laser mediums.
+
 Laser frequency 1420 is reserved for scanning. Any other frequency is for attacking or boosting.
 
 # Building
