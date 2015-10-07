@@ -1,8 +1,8 @@
 # Introduction
 This is the programming tutorial on how to setup basic and amplified lasers.
-This is a follow up on the basic tutorial [here](Laser setup (basic)).
+This is a follow up, on the basic tutorial here.
 While only ComputerCraft is covered here, keep in mind that OpenComputers uses the same WarpDrive API.
-The only difference is about networking, which isn't object of this tutorial, so we won't describe it here.
+The only difference is about networking, which isn't the object of this tutorial, so we won't describe it here.
 
 ![Low tier laser cannon](http://keepergames.ru/uploads/posts/2014-02/1393102121_ahbkoo1.png)
 
