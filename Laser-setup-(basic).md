@@ -24,7 +24,7 @@ To view a specific camera on a monitor, ones needs to tune it to that Camera's V
 A Video channel value can be any integer number from -2147483648 to 2147483647, included.
 
 Multiple monitors can read from the same Video Channel, so you can share the view voluntarily, or not...
-Multiple camera with the same Video Channel will jam each others; with a bit of luck, your monitor will catch the closest Camera on that Video Channel, but there's no warranty about that.
+Multiple camera with the same Video Channel will jam each others; with a bit of luck, your monitor will catch the closest Camera on that Video Channel, but there's no guarantee about that.
 
 # Building
 
