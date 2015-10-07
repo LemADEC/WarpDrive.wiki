@@ -1,0 +1,1 @@
+Please refer to [Laser setup (basic)](Laser setup (basic)) for an example of Monitor and Laser Camera.
