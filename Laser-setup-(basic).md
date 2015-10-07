@@ -1,11 +1,12 @@
 # Introduction
-This is the basic tutorial on how to setup a laser cannon without amplification. 
+This is the basic tutorial on how to setup a laser cannon without amplification nor programming.
+We'll cover the parameters involved, along with Laser Camera, Laser Medium and Monitor blocks.
 
 ![low power experimental laser](http://i.imgur.com/mXz95LS.png)
 
 # Pre-requisite
 You need at least:
-- one [Laser Camera] with at least one [Laser medium],
+- one [Laser Camera](Laser Camera) with at least one [Laser medium](Laser medium),
 - one monitor,
 - a power source (RF or EU based),
 - one temporary computer (ComputerCraft or OpenComputers), only use during build.
@@ -115,7 +116,6 @@ Right click the Monitor with an empty hand to confirm its setup.
 
 You may now dismount that Computer.
 
-
 ![Simple Laser Setup](http://s14.postimg.org/oee0ziqu9/2015_08_03_16_31_44.png)
 
 # Usage
@@ -123,9 +123,10 @@ Once built, you can right click the Monitor with an empty hand to pick a target.
 
 In game GUI will change to a view at the Laser Camera location.
 From there, you can:
-- exit the monitor with right-click
-- cycle different zoom levels with left click
-- fire the laser with space bar
+- move your mouse around to select a target
+- use left click to cycle zoom level
+- press space to shoot!
+- use right click to exit the monitor
 
 # Hints
 - read carefully what's above, there's a lot of hints in there :)
