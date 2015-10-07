@@ -1,14 +1,26 @@
 # Introduction
-This is the full tutorial on how to setup basic and amplified lasers.
+This is the programming tutorial on how to setup basic and amplified lasers.
+This is a follow up on the basic tutorial [here](Laser setup (basic)).
+While only ComputerCraft is covered here, keep in mind that OpenComputers uses the same WarpDrive API.
+The only difference is about networking, which isn't object of this tutorial, so we won't describe it here.
 
 ![Low tier laser cannon](http://keepergames.ru/uploads/posts/2014-02/1393102121_ahbkoo1.png)
 
 # Pre-requisites
-You need at least a [Laser Camera](Laser Camera) with a few [Laser mediums](Laser medium) and a monitor. Ideally, you would use 1 Laser Camera with boosters and a bunch of laser with [Laser mediums](Laser medium).
+You need at least:
+- one [Laser Camera](Laser Camera) with a few [Laser mediums](Laser medium),
+- one monitor,
+- a power source (RF or EU based),
+- one computer (ComputerCraft or OpenComputers) per Laser or Laser Camera,
+- a temporary computer to setup the Monitor (see Basic tutorial).
+Ideally, you would use 1 Laser Camera with a few [Laser mediums](Laser medium) and a bunch of lasers setup with lots of [Laser mediums](Laser medium).
 
-Laser Camera is used to designate a target.
+# Reminders
+Laser Camera is the head/output of the laser cannon. It's used to designate the target.
 
-Any Laser or Laser Camera should have clear view to its target and a bunch of Laser mediums.
+Any Laser or Laser Camera should have clear view to its target and at least 1 laser medium.
+All laser mediums shall be placed on a single line with their related Laser or Laser Camera.
+More laser medium provide more power and more range.
 
 Laser frequency 1420 is reserved for scanning. Any other frequency is for attacking or boosting.
 
@@ -16,13 +28,13 @@ Laser frequency 1420 is reserved for scanning. Any other frequency is for attack
 For the non-geeky, non-amplified version, check the basic setup in the related [page](Laser setup (basic)).
 Here's the geeky setup used by Cr0s:
 ## 1- Targeting laser
-Place a compute with modem next to your Laser Camera.
+Place a computer with modem next to your Laser Camera.
 Type this program:
 ```lua
 modem = peripheral.wrap("right")
 laser = peripheral.wrap("left")
-laser.freq(1420)
-laser.camFreq(100)
+laser.beamFrequency(1420)
+laser.videoChannel(100)
 
 -- Shoots fired count
 firedCount = 0
@@ -48,8 +60,8 @@ end
 ```
 
 ## 2- Monitor
-Place a monitor and set its frequency to match the Laser Camera cameraFrequency (100 in our case).
-To set it's frequency, place a computer on its left and type:
+Place a monitor and set its frequency to match the Laser Camera videoChannel (100 in our case).
+To set its frequency, place a computer on its left and type:
 ```lua
 lua
 peripheral.wrap("right").freq(100)
