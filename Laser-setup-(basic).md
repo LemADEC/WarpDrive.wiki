@@ -4,7 +4,7 @@ We'll cover the parameters involved, along with Laser Camera, Laser Medium and M
 
 ![low power experimental laser](http://i.imgur.com/mXz95LS.png)
 
-# Pre-requisite
+# Pre-requisites
 You need at least:
 - one [Laser Camera](Laser Camera) with at least one [Laser medium](Laser medium),
 - one monitor,
