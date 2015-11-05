@@ -52,7 +52,7 @@ Type the command related to your computer:
 laserCamera = peripheral.wrap("top")
 
 -- for OpenComputers
-laserCamera = component.wrapDriveLaser
+laserCamera = component.warpDriveLaser
 ```
 
 Then we setup the Beam frequency and Video channel through the API:
