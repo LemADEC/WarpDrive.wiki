@@ -81,24 +81,12 @@ index, message = xxx.deploy(fileName, offsetX, offsetY, offsetZ)
 
 # Mining laser specific methods
 
-## mine()
-Starts mining ores from previously defined offset (default is just below the mining laser). This will fails is mining is already ongoing.
-```lua
-success = miner.mine()
-
-success = miner.mine(true)
-```
-- if any argument is passed, and configuration allows, silktouch will be enabled
+-none-
 
 
-## quarry()
-Starts mining all blocks from previously defined offset (default is just below the mining laser). This will fails is mining is already ongoing.
-```lua
-success = miner.quarry()
+# Laser tree farm specific methods
 
-success = miner.quarry(true)
-```
-- if any argument is passed, and configuration allows, silktouch will be enabled
+-none-
 
 
 # Radar specific methods
