@@ -7,24 +7,20 @@ We'll cover the parameters involved, along with Laser Camera, Laser Medium and M
 # Pre-requisites
 You need at least:
 - one [Laser Camera](Laser Camera) with at least one [Laser medium](Laser medium),
-- one monitor,
+- one [monitor](Camera and Monitor),
 - a power source (RF or EU based),
-- one temporary computer (ComputerCraft or OpenComputers), only use during build.
+- one temporary computer (ComputerCraft or OpenComputers), only used during build.
 
-# Beam frequency
+## Beam frequency
 Each laser has an adjustable beam frequency from 1 to 65000, included.
 Default beam frequency is 0, which is invalid. Be aware, that 1240 is a special beam frequency that will be covered in the [Advanced tutorial](Laser setup (advanced)].
 
 Depending on its frequency, the beam color will change.
 More importantly, when two Laser or Laser Camera share the same frequency, the receiving block will absorb most of the beam energy, effectively boosting its own laser beam (see laser boosting in Advanced tutorial).
 
-# Video channel
-Cameras and monitors are linked through a wireless communication. Since we can have multiple camera operating at the same time, each of them needs to use a different Video channel to emit their signal.
-To view a specific camera on a monitor, ones needs to tune it to that Camera's Video channel.
-A Video channel value can be any integer number from -2147483648 to 2147483647, included.
+## Video channel
+Refer to [Camera and Monitor](Camera and Monitor) to learn the basics on video channel.
 
-Multiple monitors can read from the same Video Channel, so you can share the view voluntarily, or not...
-Multiple camera with the same Video Channel will jam each others; with a bit of luck, your monitor will catch the closest Camera on that Video Channel, but there's no guarantee about that.
 
 # Building
 
@@ -45,7 +41,7 @@ Open the LUA interpreter by typing the following command:
 lua
 ```
 
-To access the Laser Camera, we need to open it's proxy (OpenComputers) or wrap it (ComputerCraft).
+To access the Laser Camera, we need to open its proxy (OpenComputers) or wrap it (ComputerCraft).
 Type the command related to your computer:
 ```lua
 -- for ComputerCraft
@@ -97,7 +93,7 @@ Open the LUA interpreter by typing the following command:
 lua
 ```
 
-To access the Monitor, we need to open it's proxy (OpenComputers) or wrap it (ComputerCraft).
+To access the Monitor, we need to open its proxy (OpenComputers) or wrap it (ComputerCraft).
 Type the command related to your computer:
 ```lua
 -- for ComputerCraft
@@ -121,14 +117,15 @@ You may now dismount that Computer.
 # Usage
 Once built, you can right click the Monitor with an empty hand to pick a target.
 
-In game GUI will change to a view at the Laser Camera location.
+Your in-game GUI will change to a view at the Laser Camera location.
 From there, you can:
 - move your mouse around to select a target
 - use left click to cycle zoom level
 - press space to shoot!
 - use right click to exit the monitor
 
+Warning: if your in creative, left click will break the monitor!
+
 # Hints
 - read carefully what's above, there's a lot of hints in there :)
 - laser shot is slightly delayed so it can be boosted (see advanced setup)
-- when loading a new area, it may take a few seconds for your monitor to resync with the camera. During that time,  the monitor will report the video channel has being 'invalid'.
