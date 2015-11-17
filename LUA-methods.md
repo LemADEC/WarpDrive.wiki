@@ -34,17 +34,20 @@ isActive, stateKeyString, currentIndex, totalCount = scanner.state()
 
 For a mining laser:
 ```lua
-statusString, energyLevel, currentLayer, mined, totalCount = miner.state()
+statusString, isActive, energyLevel, currentLayer, mined, mineCount = miner.state()
 ```
 - statusString is a humanly readable status of the mining laser
-- mined and totalCount gives the progression on currentLayer Y level
+- isActive is true when scanning or mining is ongoing
+- mined and mineCount gives the progression on currentLayer Y level
 
 For a laser tree farm:
 ```lua
-statusString, xSize, zSize, energyLevel, totalHarvested
+statusString, isActive, energyLevel, totalHarvested, harvested, harvestCount
 ```
 - statusString is a humanly readable status of the machine
-
+- isActive is true when scanning or mining is ongoing
+- totalHarvested is the number of items collected
+- harvested and harvestCount gives the progression of current harvest (in blocks)
 
 
 # Scanner specific methods
