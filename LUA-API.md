@@ -43,10 +43,11 @@ _fileName*_ | Return the schematic filename | Scanner
 _deploy*_ | Build a ship from a schematic | Scanner
 state | Return the current state of the machine | Mining laser, Laser tree farm, Scanner
 _mine*_ | Start mining | Mining laser
-start | Start a new operation | Laser tree farm
+start | Start a new operation | Mining laser, Laser tree farm
 stop | Stop the current operation | Mining laser, Laser tree farm
-_isMining*_ | Return whether mining is ongoing | Mining laser, Laser tree farm
-_quarry*_ | Start mining | Mining laser
+energy | Returns energy, max energy | Mining laser, Laser tree farm
+laserMediumDirection | Returns medium direction | Mining laser, Laser tree farm
+laserMediumCount | Returns number of medium connected | Mining laser, Laser tree farm
 _isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
 getResultsCount | Return the number of results | Radar
 getResult | Return one of the result | Radar
@@ -67,10 +68,10 @@ Get/set method | Type | Default value | Range | Machines
 ---- | ---- | ---- | ---- | ---- 
 enable | boolean | false | - | Cloaking core
 offset | Number | 1 | 1 to 255 | Mining laser
-area | Number x Number | 8 x 8 | 3 to 16 | Laser tree farm
-_treeTap*_ | boolean | false | - | Laser tree farm
-_leaves*_ | boolean | false | - | Laser tree farm
-_silktouchLeaves*_ | boolean | false | - | Laser tree farm
+radius | Number x Number | 8 x 8 | 3 to 16 | Laser tree farm
+tapTrees | boolean | false | - | Laser tree farm
+breakLeaves | boolean | false | - | Laser tree farm
+silktouch | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
 freq | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
@@ -92,3 +93,10 @@ All energy blocks | energy, getEnergyLevel | energy | 1.3.8 | General consistenc
 All laser blocks | getBoosterDXDZ | laserMediumDirection | 1.3.8 | General consistency
 All | pos | position | 1.3.8 | General consistency
 All | - | version | 1.3.8 | Support for API changes
+Mining laser | isMining | state | 1.3.11 | General consistency
+Mining laser | quarry | start, silktouch, onlyOres | 1.3.11 | State machine & accessibility
+Mining laser | mine | start, silktouch, onlyOres | 1.3.11 | State machine & accessibility
+Laser tree farm | leaves | breakLeaves | 1.3.11 | General consistency
+Laser tree farm | treeTap | tapTrees | 1.3.11 | General consistency
+Laser tree farm | silkTouchLeaves | silktouch | 1.3.11 | General consistency
+All laser blocks | - | laserMediumCount | 1.3.12 | Added
