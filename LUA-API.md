@@ -42,10 +42,8 @@ _scan*_ | Create a schematic from a ship | Scanner
 _fileName*_ | Return the schematic filename | Scanner
 _deploy*_ | Build a ship from a schematic | Scanner
 state | Return the current state of the machine | Mining laser, Laser tree farm, Scanner
-_mine*_ | Start mining | Mining laser
 start | Start a new operation | Mining laser, Laser tree farm
 stop | Stop the current operation | Mining laser, Laser tree farm
-energy | Returns energy, max energy | Mining laser, Laser tree farm
 laserMediumDirection | Returns medium direction | Mining laser, Laser tree farm
 laserMediumCount | Returns number of medium connected | Mining laser, Laser tree farm
 _isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
@@ -73,7 +71,7 @@ tapTrees | boolean | false | - | Laser tree farm
 breakLeaves | boolean | false | - | Laser tree farm
 silktouch | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
-freq | Number | -1 | ±INF | Camera, Monitor
+videoChannel | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
 
 # Legacy API
