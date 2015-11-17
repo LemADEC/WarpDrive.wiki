@@ -79,24 +79,33 @@ mode | String | redstone | up, down, redstone | Lift
 # Legacy API
 The following table gives you an idea on how the API evolved. Use it when you're upgrading your scripts.
 
+## changed in 1.3.8
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- 
+Monitor, Camera | freq | videoChannel | Disambiguation of frequencies
+Laser | camFreq | videoChannel | Disambiguation of frequencies
+Laser | freq | beamFrequency | Disambiguation of frequencies
+Laser | getFirstHit | getScanResult | It's a scanner, not a weapon
+Transporter | energyCost | getEnergyRequired | Consistency with Ship controller
+Enantiomorphic reactor laser | sendLaser | stabilize | Disambiguation of function
+Radar | getResult | getResult | New return format to scan more than ships
+Radar | scanRadius | radius, start | Separation to trigger start from redstone
+All energy blocks | energy, getEnergyLevel | energy | General consistency
+All laser blocks | getBoosterDXDZ | laserMediumDirection | General consistency
+All | pos | position | General consistency
+All | - | version | Support for API changes
+
+## changed in 1.3.11
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- 
+Mining laser | isMining | state | General consistency
+Mining laser | quarry | start, silktouch, onlyOres | State machine & accessibility
+Mining laser | mine | start, silktouch, onlyOres | State machine & accessibility
+Laser tree farm | leaves | breakLeaves | General consistency
+Laser tree farm | treeTap | tapTrees | General consistency
+Laser tree farm | silkTouchLeaves | silktouch | General consistency
+
+## changed in 1.3.12
 Machines | Legacy API | Current equivalent | Changed in | Comment
 ---- | ---- | ---- | ---- | ---- 
-Monitor, Camera | freq | videoChannel | 1.3.8 | Disambiguation of frequencies
-Laser | camFreq | videoChannel | 1.3.8 | Disambiguation of frequencies
-Laser | freq | beamFrequency | 1.3.8 | Disambiguation of frequencies
-Laser | getFirstHit | getScanResult | 1.3.8 | It's a scanner, not a weapon
-Transporter | energyCost | getEnergyRequired | 1.3.8 | Consistency with Ship controller
-Enantiomorphic reactor laser | sendLaser | stabilize | 1.3.8 | Disambiguation of function
-Radar | getResult | getResult | 1.3.8 | New return format to scan more than ships
-Radar | scanRadius | radius, start | 1.3.8 | Separation to trigger start from redstone
-All energy blocks | energy, getEnergyLevel | energy | 1.3.8 | General consistency
-All laser blocks | getBoosterDXDZ | laserMediumDirection | 1.3.8 | General consistency
-All | pos | position | 1.3.8 | General consistency
-All | - | version | 1.3.8 | Support for API changes
-Mining laser | isMining | state | 1.3.11 | General consistency
-Mining laser | quarry | start, silktouch, onlyOres | 1.3.11 | State machine & accessibility
-Mining laser | mine | start, silktouch, onlyOres | 1.3.11 | State machine & accessibility
-Laser tree farm | leaves | breakLeaves | 1.3.11 | General consistency
-Laser tree farm | treeTap | tapTrees | 1.3.11 | General consistency
-Laser tree farm | silkTouchLeaves | silktouch | 1.3.11 | General consistency
-All laser blocks | - | laserMediumCount | 1.3.12 | Added
+All laser blocks | - | laserMediumCount | Added
