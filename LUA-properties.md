@@ -24,9 +24,9 @@ Get/set a new offset from where to start mining.
 This will not affect the current mining layer.
 
 
-## area
+## radius
 Type: Number, Number  
-Default value: 8, 8  
+Default value: 3, 3  
 Range: 3 to 16, 3 to 16
 
 Get/set an working radius for the machine.
@@ -39,12 +39,13 @@ xRadius, zRadius = farm.radius(newRadius)
 This will affect any ongoing activity, use at your own risk!
 
 
-## treeTap, leaves and silktouchLeaves
+## tapTrees, breakLeaves and silktouch
 Type: boolean  
 
 Get/set a Laser tree farm option.
 
 This will affect an ongoing activity, use at your own risk!
+
 
 ## tier
 Type: Number  
@@ -55,8 +56,16 @@ For a cloaking core, tier 1 is shadow mode, while tier 2 is full invisibility mo
 
 This will affect an ongoing activity, use at your own risk!
 
+
 ## mode
 Type: String  
 Range: 'up', 'down' or 'redstone'
+
 Sets the current lift direction mode. In redstone mode, an active signal means 'down'.
 
+
+## videoChannel
+Type: Number
+Range: -2^31 to 2^31-1
+
+Set the video channel used to link blocks together. Keep it secret or your enemy may spy on your network!
