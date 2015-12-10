@@ -18,6 +18,7 @@
 **Multiblocks**  
 \* [Enantiomorphic reactor](Enantiomorphic reactor)  
 \* Laser cannon: [basic tutorial](Laser setup (basic)), [advanced boosting](Laser setup (advanced))  
+\* [Cloaking](Cloaking)
 
 **[Programmable blocks](Programmable blocks)**  
 \* [LUA API](LUA API)   
