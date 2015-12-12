@@ -1,6 +1,6 @@
 The IC2 Reactor monitor is used to cool down an IC2 Reactor through a Laser focus placed into it.
 
-(https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/IC2reactorLaser.png)
+![IC2 Reactor laser in action](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/IC2reactorLaser.png)
 
 # General principles
 The Laser focus collects the energy inside the chamber while the monitor periodically cool down said focus.
