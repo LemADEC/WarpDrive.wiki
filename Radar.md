@@ -1,11 +1,21 @@
 ![Simple radar setup](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/SimpleRadar.png)
 
-A Radar device is a single block structure connected to a ComputerCraft Advanced computer or an OpenComputers.
+# Introduction
+A Radar device is a single block structure used to detect other objects in space or the orbited planet.
 
-When requested, the radar will send a ping into deep space, and wait for returning echo of objects detected.
-Local planet is also considered during the scan, so, while your ship is orbiting above a planet, you will be able to scan that planet from space.
+# General principle
+A radar emits pulse of energy into space and detect the echo wave from objects. Depending on echo direction and delay from the initial ping, a radar can determine those objects position in space.
 
-As of 1.3.x, ship cores and radars can be detected up to 10k radius.
+When orbiting a planet, a radar can also detect objects in that planet, from space.
+
+When flying or landed on a planet, you can detect objects in space and on that planet.
+
+Objects can hide themselves by absorbing the ping energy instead of reflecting it, this is typically done with a (Warp field isolation bloc)[Warp field isolation block].
+
+# Usage
+A radar needs power and a computer to operate. For power, any EU or RF power source is accepted. With ComputerCraft, an Advanced computer is required. With OpenComputer's, any computer will work.
+
 As you increase scan radius, scan duration will take longer, and energy requirement will increase exponentially.
 
-You can hide yourself from other radars using [Warp isolation blocks](Warp isolation block).
+# History
+As of 1.3.x, ship cores and radars can be detected up to 10k radius.
