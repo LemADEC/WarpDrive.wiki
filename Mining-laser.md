@@ -1,5 +1,3 @@
-Disregard this page. Still under construction.
-
 # Introduction
 A ship mining laser does the work of many men through the use of laser precisely cutting through the blocks and pulling them aboard the ship.
 
