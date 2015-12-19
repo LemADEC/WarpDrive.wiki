@@ -11,7 +11,7 @@
 **Blocks**  
 \* [Camera and monitor](Camera and Monitor)  
 \* [Radar](Radar)  
-\* [Warp isolation block](Warp isolation block)  
+\* [Warp field isolation block](Warp field isolation block)  
 \* [Mining laser](Mining laser)  
 \* [Laser tree farm](Laser tree farm)  
 
