@@ -1,4 +1,4 @@
-Space is full of emptiness, well not really...
+Space is full of emptiness. Well not really...
 You can expect to find:
 - small asteroids
 - asteroid fields
@@ -8,8 +8,8 @@ You can expect to find:
 - stars of various size and colors (only by command)
 - jumpgates (only by command)
 
-Administrators can place any of those using a special command. Check in-game help for details.
+Administrators can place any of these using a special command. Check in-game help for details.
 
-Needless to say, you don't wanna stand near a star, especially outside your ship.
+Needless to say, you don't want to stand near a star, especially outside your ship.
 
 Here's an asteroid fields from Cr0s, using only vanilla blocks: ![Vanilla asteroid fields](http://i.imgur.com/FhfMxXJ.png)
