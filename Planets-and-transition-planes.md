@@ -1,4 +1,4 @@
-WarpDrive supports travels to any others planets. Any dimension added by Vanilla or other mod is considered a planet provided there's a transition plane defined for it.
+WarpDrive supports travelling to any others planets. Any dimension added by Vanilla or other mod is considered a planet provided there's a transition plane defined for it.
 
 Transition planes are defined in the mod configuration file:
 
