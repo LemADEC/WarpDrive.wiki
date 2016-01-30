@@ -104,6 +104,12 @@ Laser tree farm | treeTap | tapTrees | General consistency
 Laser tree farm | silkTouchLeaves | silktouch | General consistency
 
 ## changed in 1.3.12
-Machines | Legacy API | Current equivalent | Changed in | Comment
+Machines | Legacy API | Current equivalent | Comment
 ---- | ---- | ---- | ---- | ---- 
 All laser blocks | - | laserMediumCount | Added
+
+## changed in 1.3.16
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- | ---- 
+Ship controller | - | getEnergyRequired | Added
+Ship controller | - | getScanDelay | Added
