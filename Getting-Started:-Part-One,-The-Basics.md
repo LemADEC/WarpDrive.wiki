@@ -16,4 +16,19 @@ This is the _correct_ way to build your engine. In this design, the computer fac
 
 Make sure to connect your Ship Core to some sort of power generation; no power, no Warp.
 
-Once you've completed these steps, well done! You've made a Warp Drive. Let's move on to configuring it. 
+Once you've completed these steps, well done! You've made a Warp Drive. Let's move on to configuring it.
+
+**Configuring Your Warp Drive** 
+
+To start configuring your warp drive, enter the computer terminal attached. You should see a screen like this:
+
+![](http://s15.postimg.org/wdiujvgxn/2016_02_06_16_10_09.png)
+
+This is where you'll enter your Ship name, pick something appropriate. After you've chosen your name, the computer will boot into the main Control screen, here you'll see options to set your ship Dimensions, Name, And warp direction. There's also the Jump controls and player summoning options, but we'll get to that later. The Control Screen should look something like this:
+
+![](http://s24.postimg.org/hjmjqyfwl/2016_02_06_16_10_33.png)
+
+To jump your ship, first set the Ship Dimensions. Tap 'D' to access the Dimensions page, and enter the different distances from your ship core to the last block in the specified direction. 
+Next, Set your Warp Data. As this is likely your first jump, straight up should do nicely. Tap the 'S' key to access the Warp Direction page. Follow the prompts to set direction and distance of the Jump. 
+
+Finally, to jump make sure you have enough power and then tap 'J'. The Pre-Warp diagnostics will run, before catapulting you on your first Jump!
