@@ -16,8 +16,8 @@
 \* [Laser tree farm](Laser tree farm)  
 
 **Multiblocks**  
-\* [Enantiomorphic reactor](Enantiomorphic reactor)  
-\* Laser cannon: [basic tutorial](Laser setup (basic)), [advanced boosting](Laser setup (advanced))  
+\* [Enantiomorphic reactor](Enantiomorphic Reactor)  
+\* [basic tutorial](Laser Setup (basic)), [advanced boosting](Laser Setup (advanced))  
 \* [Cloaking](Cloaking)
 
 **[Programmable blocks](Programmable blocks)**  
