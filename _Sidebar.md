@@ -4,16 +4,16 @@
 **Exploration**  
 \* [World generation](World generation)  
 \* [Air in space](Air in space)  
-\* [Planets and transition planes](Planets and transition planes)  
-\* [Warp jump checklist](Warp jump checklist)  
+\* [Planets and Transition Planes](Planets and transition planes)  
+\* [Warp Jump Checklist](Warp jump checklist)  
 \* [Hyperspace and Jumpgates](Hyperspace and Jumpgates)  
 
 **Blocks**  
-\* [Camera and monitor](Camera and Monitor)  
+\* [Camera and Monitor](Camera and Monitor)  
 \* [Radar](Radar)  
-\* [Warp field isolation block](Warp field isolation block)  
-\* [Mining laser](Mining laser)  
-\* [Laser tree farm](Laser tree farm)  
+\* [Warp Field Isolation Block](Warp field isolation block)  
+\* [Mining Laser](Mining laser)  
+\* [Laser Tree Farm](Laser tree farm)  
 
 **Multiblocks**  
 \* [Enantiomorphic Reactor](Enantiomorphic reactor)  
