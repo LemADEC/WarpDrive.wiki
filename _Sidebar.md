@@ -17,8 +17,8 @@
 
 **Multiblocks**  
 \* [Enantiomorphic Reactor](Enantiomorphic reactor)  
-\* [Lasers- Basic Tutorial](Laser setup (basic))
-\* [Lasers- Advanced Boosting](Laser setup (advanced)) 
+\* [Lasers- Basic Tutorial](Laser setup (basic))  
+\* [Lasers- Advanced Boosting](Laser setup (advanced))   
 \* [Cloaking](Cloaking)
 
 **[Programmable blocks](Programmable blocks)**  
