@@ -27,4 +27,4 @@
 \* [LUA properties](LUA properties)
 
 **Tutorials**  
-\*[Getting Started: The Basics](Getting Started: Part One, The Basics)
+\*[Getting Started: The Basics](https://github.com/LemADEC/WarpDrive/wiki/Getting-Started:-Part-One,-The-Basics)
