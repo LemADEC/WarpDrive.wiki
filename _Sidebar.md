@@ -16,8 +16,8 @@
 \* [Laser tree farm](Laser tree farm)  
 
 **Multiblocks**  
-\* [Enantiomorphic reactor](Enantiomorphic Reactor)  
-\* [basic tutorial](Laser Setup (basic)), [advanced boosting](Laser Setup (advanced))  
+\* [Enantiomorphic Reactor](Enantiomorphic reactor)  
+\* [Lasers- Basic Tutorial](Laser setup (basic)), [Lasers- Advanced Boosting](Laser setup (advanced))  
 \* [Cloaking](Cloaking)
 
 **[Programmable blocks](Programmable blocks)**  
