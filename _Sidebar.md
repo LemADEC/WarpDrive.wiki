@@ -24,4 +24,7 @@
 **[Programmable blocks](Programmable blocks)**  
 \* [LUA API](LUA API)   
 \* [LUA methods](LUA methods)  
-\* [LUA properties](LUA properties)  
+\* [LUA properties](LUA properties)
+
+**Tutorials**  
+\*[Getting Started: The Basics](Getting Started: Part One, The Basics)
