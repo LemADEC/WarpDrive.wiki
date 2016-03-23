@@ -41,7 +41,7 @@ firedCount = 0
 
 while true do
   -- pull a laser head for new target
-  x_, y_, z_, id, meta, res = laser.getFirstHit()
+  type, x_, y_, z_, id, meta, res = laser.getScanResult()
   if res ~= -1 then
     firedCount = firedCount + 1
     
