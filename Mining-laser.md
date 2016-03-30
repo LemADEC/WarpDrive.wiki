@@ -11,13 +11,77 @@ To activate the laser you will need to attach a ComputerCraft or OpenComputers r
 
 A Mining laser is packed with optical systems and computing power, so you'll need to use an external container to hold mined blocks. Any chest or assimilated container placed next to it can be used. As part of the "Galatical energy conservation act", mining operation will automatically stop when no more storage is available. However, the overflowing items will be dropped on the ground, so ones will have to cleanup the mess before nature does its work.
 
-# Building your mining laser
-Place your mining laser at the bottom of your ship.
-On any horizontal side, or above it, you'll have to place:
-- a Laser medium block
-- a container block (typically a chest)
-- a computer or a connection to one
-On the laser medium, connect an energy source or wire.
+# Building
+
+## 1- Mining laser
+Place your Mining laser block at the bottom of your ship.
+
+## 2- Laser medium
+Laser beam energy is built through a laser medium. You need at least one to output a beam.
+Place a Laser medium on any horizontal side, or above the Mining Laser.
+
+Each laser medium contains a gaz that'll be ionized with an equivalent of up to 100kEU.
+You'll to recharge the medium periodically to sustain continuous mining.
+
+## 4- Power connection
+Each Laser Medium needs a power connection. Both RF and EU are supported.
+The Mining Laser itself doesn't require power connection, it draws energy from the Laser Medium.
+
+## 5- Storage Container
+Mined items are stored in the first Storage container found next to the Mining Laser. The simplest of those container is a vanilla chest.
+Place a Chest (or equivalent) on any horizontal side, or above the Mining Laser.
+
+## 6- Computer for Mining control
+To control the mining laser, we'll need a connection with computer.
+Place your Computer right next to the Mining laser, horizontally or on top of it.
+
+Right click the computer to open it's console.
+
+# Usage with ComputerCraft
+To check the preloaded scripts type the following command:
+```lua
+ls
+```
+If you see only "rom", your computer couldn't see the mining laser: check that it's actually right next to the Mining Laser.
+
+To start mining, type start in the console. For help, type the following command:
+```lua
+mine help
+```
+Mining will continue on its own, the script only shows the current state.
+
+To stop mining, reset the computer by holding Ctrl-R for a few seconds, then type the following command:
+```lua
+stop
+```
+
+# Usage with OpenComputers
+To check your connection and the Mining Laser mount name, type the following command to see a list of connected devices:
+```lua
+df
+```
+
+You should see a line starting with warpdriveMiningLaser. At the end of this line, there's the mount name "/mnt/xxx" where xxx is a set of hexadecimal digits. Change to that mount by typing the following:
+```lua
+cd /mnt/xxx
+```
+
+If you can't find a line starting with warpdriveMiningLaser, your computer couldn't see the mining laser: check that it's actually right next to the Mining Laser.
+
+To start mining, type start in the console. For help, type the following command:
+```lua
+mine help
+```
+Mining will continue on its own, the script only shows the current state.
+
+To stop mining, reset the computer by holding Ctrl-R for a few seconds, then type the following command:
+```lua
+stop
+```
+
+# Scaling up
+For more advanced setup, multiple Mining lasers can be connected to a single Computer using Networking cables and Wired mode (for ComputerCraft), or Cables (for OpenComputers).
+The preloaded script will automatically detect all connected Mining lasers and control them.
 
 # Programming your mining laser
-There's no specific events to program the mining laser; you may refer to the LUA API for the command to use.
+There's no specific events to program the mining laser; you may refer to the LUA API for the commands to use.
