@@ -37,12 +37,12 @@ Type the command related to your computer:
 camera = peripheral.wrap("top")
 
 -- for OpenComputers
-camera = component.warpDriveLaser
+camera = component.warpdriveCamera
 ```
 
 Then we setup the Beam frequency and Video channel through the API:
 ```lua
-laserCamera.videoChannel(7089)
+camera.videoChannel(7089)
 ```
 
 Right click the Camera with an empty hand to confirm its setup.
@@ -71,7 +71,7 @@ Type the command related to your computer:
 monitor = peripheral.wrap("top")
 
 -- for OpenComputers
-monitor = component.wrapDriveMonitor
+monitor = component.wrapdriveMonitor
 ```
 
 Then we setup the Video channel through the API:
