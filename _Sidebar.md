@@ -29,4 +29,6 @@
 **[Programmable blocks](Programmable blocks)**  
 \* [LUA API](LUA API)   
 \* [LUA methods](LUA methods)  
-\* [LUA properties](LUA properties)
+\* [LUA properties](LUA properties)   
+\* [LUA events](LUA events)   
+\* [LUA change logs](LUA change logs)   
