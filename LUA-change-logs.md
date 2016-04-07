@@ -1,0 +1,39 @@
+# Legacy API
+The following tables gives you an idea on how the API evolved. Use it when you're upgrading your scripts.
+
+## changed in 1.3.8
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- 
+Monitor, Camera | freq | videoChannel | Disambiguation of frequencies
+Laser | camFreq | videoChannel | Disambiguation of frequencies
+Laser | freq | beamFrequency | Disambiguation of frequencies
+Laser | getFirstHit | getScanResult | It's a scanner, not a weapon
+Transporter | energyCost | getEnergyRequired | Consistency with Ship controller
+Enantiomorphic reactor laser | sendLaser | stabilize | Disambiguation of function
+Radar | getResult | getResult | New return format to scan more than ships
+Radar | scanRadius | radius, start | Separation to trigger start from redstone
+All energy blocks | energy, getEnergyLevel | energy | General consistency
+All laser blocks | getBoosterDXDZ | laserMediumDirection | General consistency
+All | pos | position | General consistency
+All | - | version | Support for API changes
+
+## changed in 1.3.11
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- 
+Mining laser | isMining | state | General consistency
+Mining laser | quarry | start, silktouch, onlyOres | State machine & accessibility
+Mining laser | mine | start, silktouch, onlyOres | State machine & accessibility
+Laser tree farm | leaves | breakLeaves | General consistency
+Laser tree farm | treeTap | tapTrees | General consistency
+Laser tree farm | silkTouchLeaves | silktouch | General consistency
+
+## changed in 1.3.12
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- | ---- 
+All laser blocks | - | laserMediumCount | Added
+
+## changed in 1.3.16
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- | ---- 
+Ship controller | - | getEnergyRequired | Added
+Ship controller | - | getScanDelay | Added
