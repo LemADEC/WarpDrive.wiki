@@ -3,7 +3,7 @@ This page documents events posted by WarpDrive blocks.
 Other events provided by ComputerCraft or OpenComputers blocks themselves will not be listed here. Please refer to their respective documentation for that.
 Sample are provided for ComputerCraft; OpenComputers adds an address parameter and a different syntax, check their documentation.
 
-# Ship core events
+# Ship core
 
 ## shipCoreCooldownDone
 Sent when Ship core cooldown is finished, use it to trigger the next jump automatically.
