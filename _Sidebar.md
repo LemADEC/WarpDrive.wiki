@@ -1,6 +1,9 @@
 **[Home](.)**  
 **[Dependencies](Dependencies)**  
 
+**Tutorials**  
+\* [Getting Started: The Basics](https://github.com/LemADEC/WarpDrive/wiki/Getting-Started:-Part-One,-The-Basics)
+
 **Exploration**  
 \* [World generation](World generation)  
 \* [Air in space](Air in space)  
@@ -25,6 +28,3 @@
 \* [LUA API](LUA API)   
 \* [LUA methods](LUA methods)  
 \* [LUA properties](LUA properties)
-
-**Tutorials**  
-\*[Getting Started: The Basics](https://github.com/LemADEC/WarpDrive/wiki/Getting-Started:-Part-One,-The-Basics)
