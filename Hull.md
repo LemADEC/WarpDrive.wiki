@@ -39,3 +39,8 @@ Depending on other mods present, you can upgrade Advanced hull to Superior tier 
 - or iridium plate (IC2)
 - or diamond
 While upgrading, you need to use the same color variation of basic hulls or add a dye to repaint them.
+
+# Iridium block
+Iridium is by far the best blast resistance material and they're very easy to move around.
+However, energy weapons will go through it like butter.
+Many years after their introduction, ship designers are still debating on what's the best way to layer them with other hull blocks for the best effect...
