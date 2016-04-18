@@ -35,5 +35,5 @@ The Enantiomorphic reactor was originally created and textured by Darkholmetenk,
 
 Original LUA controller script was created by LemADEC for WarpDrive 1.2.7.0.
 
-![Reactor using EIO and OC, main view](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_power.png-)
-![Reactor using EIO and OC, wiring](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_wire.png-)
+![Reactor using EIO and OC, main view](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_front.png)
+![Reactor using EIO and OC, wiring](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_back.png)
