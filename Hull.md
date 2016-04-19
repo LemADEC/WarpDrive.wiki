@@ -26,7 +26,8 @@ Advanced hull are as good as obsidian with an added effect: they'll degrade to b
 Hence, after an heavy fight, even through your ship looks the same, you might wanna inspect your hull to repair those damaged blocks.
 Depending on other mods present, you can upgrade Basic hull to Advanced tier by adding:
 - tungstensteel reinforced block (Gregtech)
-- or carbon plates (IC2)
+- or carbon plate (IC2)
+- or dark steel ingot (EnderIO)
 - or obsidian
 While upgrading, you need to use the same color variation of basic hulls or add a dye to repaint them.
 
@@ -37,6 +38,7 @@ Effectively, unless you sustain an extremely high energy laser, a tier 3 hull wi
 Depending on other mods present, you can upgrade Advanced hull to Superior tier by adding:
 - naquadah plate (Gregtech)
 - or iridium plate (IC2)
+- or pulsating crystal (EnderIO)
 - or diamond
 While upgrading, you need to use the same color variation of basic hulls or add a dye to repaint them.
 
