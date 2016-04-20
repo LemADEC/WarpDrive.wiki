@@ -4,6 +4,8 @@ The API is subject to change, hopefully for the best.
 For non-programmers, most machines comes with pre-loaded script for ComputerCraft to use the machines.
 Programmers can go through them to understand the API.
 
+When using OpenComputers, remember to mount an floppy or HDD in /disk or you'll loose your configuration at next boot. You may refer to their wiki [here](https://github.com/MightyPirates/OpenComputers/wiki/Tutorial-HardDrives).
+
 The Warp protocol controller comes with a 'startup' program. It'll autostart, preventing access to other programs.
 
 The Warp radar controller comes with a 'ping' and 'scan' programs. The 'ping' is simple console command, while the 'scan' ones provides a GUI supporting CC Advanced monitors.
