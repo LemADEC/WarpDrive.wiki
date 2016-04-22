@@ -44,7 +44,7 @@ ls
 ```
 If you see only "rom", your computer couldn't see the mining laser: check that it's actually right next to the Mining Laser.
 
-To start mining, type start in the console. For help, type the following command:
+To start mining, type mine in the console. For help, type the following command:
 ```lua
 mine help
 ```
@@ -68,7 +68,7 @@ cd /mnt/xxx
 
 If you can't find a line starting with warpdriveMiningLaser, your computer couldn't see the mining laser: check that it's actually right next to the Mining Laser.
 
-To start mining, type start in the console. For help, type the following command:
+To start mining, type mine in the console. For help, type the following command:
 ```lua
 mine help
 ```
