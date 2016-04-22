@@ -9,7 +9,7 @@ As usual, any EU or RF energy source can be used for charging your Laser medium.
 
 To activate the laser you will need to attach a ComputerCraft or OpenComputers router and wire it to a computer. When no computer is available, mining laser will automatically operate.
 
-A Mining laser is packed with optical systems and computing power, so you'll need to use an external container to hold mined blocks. Any chest or assimilated container placed next to it can be used. As part of the "Galatical energy conservation act", mining operation will automatically stop when no more storage is available. However, the overflowing items will be dropped on the ground, so ones will have to cleanup the mess before nature does its work.
+A Mining laser is packed with optical systems and computing power, so you'll need to use an external container to hold mined blocks. Any chest or assimilated container placed next to it can be used. As part of the "Galactical energy conservation act", mining operation will automatically stop when no more storage is available. However, the overflowing items will be dropped on the ground, so ones will have to cleanup the mess before nature does its work.
 
 # Building
 
