@@ -37,3 +37,14 @@ Machines | Legacy API | Current equivalent | Comment
 ---- | ---- | ---- | ---- | ---- 
 Ship controller | - | getEnergyRequired | Added
 Ship controller | - | getScanDelay | Added
+
+## changed in 1.3.19
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- | ---- 
+Ship controller | - | movement | Added
+Ship controller | - | rotationSteps | Added
+
+## changed in 1.3.20
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- | ---- 
+Ship controller | summonAll | summon_all | General consistency
