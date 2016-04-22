@@ -188,3 +188,32 @@ Sends a laser of that much energy to stabilize the reactor
 ```lua
 laser.sendLaser(amount)
 ```
+
+# Ship controller specific methods
+## summon
+Summon a specific player
+Returns true if the arguments are correct.
+```lua
+shipController.summon(playerIndex)
+```
+* playerIndex is a 1 based index in the array returned by getAttachedPlayers()
+* player summoning will happen after the return from this call
+* player will be teleported in front of the ship core as of 1.3.20
+
+
+## summon_all
+Summon all attached players back to the ship.
+```lua
+shipController.summon_all()
+```
+* player summoning will happen after the return from this call
+* player will be teleported in front of the ship core as of 1.3.20
+
+
+## jump
+Trigger the jump sequence based on previously set properties.
+```lua
+shipController.jump()
+```
+* remember to setup your parameters before triggering the jump, after that it's too late
+
