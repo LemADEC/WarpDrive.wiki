@@ -9,7 +9,7 @@ They'll passively absorb the energy wave from the [Radar](Radar), provided you'v
 You need at least 5 Warp-field isolation blocks to get an initial probability of being invisible.
 The more isolation blocks you'll place, the more chance your core will be hidden.
 
-To be completely invisible from a radar, you'll need 60 isolation blocks: 24 on ground floor, 24 on top floor and 12 for the 3 columns.
+To be completely invisible from a radar, you'll need 60 isolation blocks: 24 on ground floor, 24 on top floor and 12 for the 4 columns.
 
 # Usage
 All isolation blocks needs to be within 3 blocks around the core top face. They do not require power to operate.
@@ -18,6 +18,11 @@ Once placed, it'll take a few seconds for your isolation to have an effect.
 After that, you can right click the Ship core to see how many isolation blocks are covering that core.
 
 # Recipe
-Each block requires 1x Tier 4 hull surrounded by 8x Cloaking plates.
+Each block requires 1x Tier 3 machine casing surrounded by 4x Cloaking plates.
 
-Depending on installed mods, each Cloaking plate is either a IC2 Iridium alloy plate, an EnderIO's Frank'N'Zombie, a Thermal Foundation lumium ingot, or an Emerald.
+Depending on other mods present, a Cloaking plate can be:
+- titanium plate (Gregtech)
+- or enderium ingot (Thermal Expansion)
+- or iridium plate (IC2)
+- or vibrating alloy (EnderIO)
+- or quartz
