@@ -154,3 +154,5 @@ A first blue laser from the targeting laser will acquire the target, then the bo
 This is a very lag-inducing example, it'll kill your server resources pretty fast (loop on sleep(0) and 3 computers per weapon).
 
 It's strongly advised to use wired modems instead of wireless ones to have a single loop on a single computer. A wired version is notably more stable and you can't be 'hacked' by your enemy.
+
+By adding a Weapon controller to your wired network of Lasers and Laser camera, you'll preload the GUI to control your lasers. You can define batteries of laser working together, and laser station to link a Laser Camera with one more batteries.
