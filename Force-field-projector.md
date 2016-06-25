@@ -35,3 +35,15 @@ Translation and rotation values are adjusted using a computer from ComputerCraft
 When rotating your shape, you might want to consider adding a few thickness upgrades too.
 
 For bigger ships, you can increase the range using the related Range upgrade.
+
+# Usage
+
+When placing a single sided force field projector, keep the projected area behind you.
+The projecting side is visible on the block texture, representing the current shape modification.
+
+Right click a projector with a shape in hand to apply it. Existing shape will be returned. You'll need 2 shape modification to change a double sided projector.
+
+Right click a projector with an upgrade in hand to apply it.
+Shift-right click a projector to dismount an upgrade. You might need an empty hand for that.
+
+Projectors keep their shape, upgrade and Beam frequency when broken.
