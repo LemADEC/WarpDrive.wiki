@@ -24,7 +24,6 @@
 **Force field**  
 \* [Force field projector](Force field projector)  
 \* [Force field relay](Force field relay)  
-\* [Force field shapes](Force field shapes)  
 \* [Force field upgrades](Force field upgrades)  
 
 **Multiblocks**  
