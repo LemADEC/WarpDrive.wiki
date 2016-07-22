@@ -3,7 +3,7 @@
 ## Version 1.7
 
 ### To Compile
-* ComputerCrat
+* ComputerCraft
 * OpenComputers
 * CoFH Core
 * IC2 API
