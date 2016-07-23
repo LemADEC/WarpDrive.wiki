@@ -88,6 +88,8 @@ Translation upgrade enables changing position of the projected field. The projec
 Those upgrades slightly increase the startup energy cost.  
 Both of those upgrades only applies to projectors.
 
+You'll need a computer to adjust translation and rotation of projector. See the laser tutorial for examples of lua commands.
+
 # Shock ![Shock upgrade](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/upgrade_shock.png)
 
 Shock is your local lightning generator affecting living entities colliding with the force field, hence damaging them.
