@@ -10,6 +10,9 @@ Thankfully our scientists have been able to design a 'core' to keep this artifac
 
 In their grand wisdom, they also crafted a special 'Enantiomorphic reactor laser' system to help stabilize the artifact. As the bipolar construct is placed vertically in the core, you'll only need 4 horizontal lasers to stabilize it. A more powerful beam will provide more stability on that side of the artifact over a bit of time. Shooting too frequently is very inefficient and will eventually creates micro-explosion as the core tries to compensate for it. Hence you'll have to carefully adjust your laser shot levels accordingly.
 
+# Tutorial video
+[![Tutorial video](https://img.youtube.com/vi/hSZLGOhbCBs/0.jpg)](https://www.youtube.com/watch?v=hSZLGOhbCBs)
+
 # Building the reactor
 At the heart, you want to place the reactor core. On each horizontal side, there should 1 air block than 1 reactor laser. If you set it right, you'll see a different texture on the reactor laser side towards the reactor core.
 
@@ -31,7 +34,8 @@ Every 20 ticks, a "reactorPulse" event happens and gives the current outputRate.
 There's also a "reactorActivation" and a "reactorDeactivation" events when actually changing state. Those 2 events have no parameters.
 
 # Credits
-The Enantiomorphic reactor was originally created and textured by Darkholmetenk, code and equation were finalized by LemADEC for WarpDrive 1.2.7.0.
+The Enantiomorphic reactor was originally created and textured by Darkholmetenk, code and equation were finalized by LemADEC for WarpDrive 1.2.7.0.  
+The name is a reference to Elder scroll.
 
 Original LUA controller script was created by LemADEC for WarpDrive 1.2.7.0.
 
