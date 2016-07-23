@@ -4,11 +4,11 @@ Check the menu on the right to navigate the wiki --->
 
 
 # How to play?
-Your ship is centered around a Warp core with a Warp controller. Both needs to be placed horizontally next to each others. The Warp core receives both EU and RF power. The Warp controller defines the front of your ship and connects with a ComputerCraft Advanced computer or OpenComputer equivalent.
+Your ship is centered around a **Ship core** with a **Ship controller**. Both needs to be placed horizontally next to each others. The Ship core receives both EU and RF power. The Ship controller defines the front of your ship and connects with a ComputerCraft Advanced computer or OpenComputer equivalent.  
 
-Using that computer, you define your ship dimensions, name it, move it around, etc.
+Using that computer, you define your ship dimensions, name it, move it around, etc. Bottom of the screen gives the US keyboard shortcuts to use.
 
-Your ship size is limited to 127 x 127 x 127 blocks which covers your default render distance.
+Your ship size is limited to 127 x 127 x 127 blocks which covers your default render distance.  
 
 Players can right click the Warp controller to register their identity and be teleported back on-board from the computer interface.
 
