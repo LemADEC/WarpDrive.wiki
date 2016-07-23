@@ -5,7 +5,7 @@ At the heart, force field is shaped by Force field projector holding 1 or 2 Elec
 
 # General principles
 
-The first Electromagnetic projector was installed in a tritium mine on the 5th moon of Klapson II. Protecting the site from meteor showers, it allowed the use of open sky mining, hence drastically reducing operation costs. It didn't take long for its creator, Phlem'WYOM, to create a more portable version to mount aboard ships. It quickly became a standard ordinance on all ships, making the fortune of its parent company, the Wyom Weapons Megacorp.
+The first Electromagnetic projector was installed in a tritium mine on the 5th moon of Klapson II. Protecting the site from meteor showers, it allowed the use of open sky mining, hence drastically reducing operation costs. It didn't take long for its creator, Phlem'WYOM, to create a more portable version to mount aboard ships. It quickly became a standard ordinance on all ships, making the fortune of its parent company, the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
 Many upgrades exists to customize your Force fields. Upgrade effets depends on the projector or relay tier.
 
@@ -26,7 +26,7 @@ Beam frequency is set through tuning forks. To fine tune your beam frequency, yo
 Your force field setup is formed from multiple blocks, linked together through the same Beam frequency.
 Furthermore, networking only works for blocks up to 20 m apart from each others.
 
-# Force field shaping
+# Force field shaping ![Sphere shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_sphere.png) ![Cylinder H shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_cylinder_H.png) ![Cylinder V shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_cylinder_V.png) ![Cube shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_cube.png) ![Plane shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_plane.png) ![Tube shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_tube.png) ![Tunnel shape](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/forcefield/shape_tunnel.png)
 
 Basic shapes are defined through masks placed on each projector. It comes down to plane, sphere, cube and various cylinders. Using a fusion upgrade, ones can merge multiple shape and support unlimited ship size and designs.
 
