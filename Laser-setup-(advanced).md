@@ -156,3 +156,7 @@ This is a very lag-inducing example, it'll kill your server resources pretty fas
 It's strongly advised to use wired modems instead of wireless ones to have a single loop on a single computer. A wired version is notably more stable and you can't be 'hacked' by your enemy.
 
 By adding a Weapon controller to your wired network of Lasers and Laser camera, you'll preload the GUI to control your lasers. You can define batteries of laser working together, and laser station to link a Laser Camera with one more batteries.
+
+For more information on Advanced Laser uses, check the following video
+
+[![WarpDrive Lasers](http://img.youtube.com/vi/O_8Ki8z-Jbc/0.jpg)](http://www.youtube.com/watch?v=O_8Ki8z-Jbc "WarpDrive lasers")
