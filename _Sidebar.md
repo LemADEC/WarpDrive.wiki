@@ -19,6 +19,7 @@
 \* [Laser Tree Farm](Laser tree farm)  
 \* [Mining Laser](Mining laser)  
 \* [Radar](Radar)  
+\* [Subspace Capacitor](Subspace Capacitor)  
 \* [Warp Field Isolation Block](Warp field isolation block)  
 
 **Force field**  
