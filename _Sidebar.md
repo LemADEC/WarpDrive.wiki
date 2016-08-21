@@ -31,6 +31,7 @@
 \* [Force field upgrades](Force field upgrades)  
 
 **Energy**  
+\* [IC2 Reactor Laser](IC2 Reactor Laser)  
 \* [Subspace Capacitor](Subspace Capacitor)  
 \* [Enantiomorphic Reactor](Enantiomorphic reactor)  
 
