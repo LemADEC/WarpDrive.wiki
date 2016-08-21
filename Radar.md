@@ -10,7 +10,7 @@ When orbiting a planet, a radar can also detect objects in that planet, from spa
 
 When flying or landed on a planet, you can detect objects in space and on that planet.
 
-Objects can hide themselves by absorbing the ping energy instead of reflecting it, this is typically done with a [Warp field isolation block](Warp field isolation bloc).
+Objects can hide themselves by absorbing the ping energy instead of reflecting it, this is typically done with a [Warp field isolation block](Warp field isolation block).
 
 # Usage
 A radar needs power and a computer to operate. For power, any EU or RF power source is accepted. With ComputerCraft, an Advanced computer is required. With OpenComputer's, any computer will work.
