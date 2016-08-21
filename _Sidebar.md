@@ -24,7 +24,7 @@
 \* [Laser Tree Farm](Laser tree farm)  
 \* [Mining Laser](Mining laser)  
 
-**Hull & Force field**  
+**Protection**  
 \* [Hull](Hull)  
 \* [Force field projector](Force field projector)  
 \* [Force field relay](Force field relay)  
