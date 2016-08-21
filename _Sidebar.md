@@ -15,7 +15,7 @@
 
 **Detection**  
 \* [Camera and Monitor](Camera and Monitor)  
-\* [Cloaking](Cloaking)
+\* [Cloaking](Cloaking)  
 \* [Radar](Radar)  
 \* [Siren](Siren)  
 \* [Warp Field Isolation Block](Warp field isolation block)  
