@@ -13,25 +13,30 @@
 \* [Warp Jump Checklist](Warp jump checklist)  
 \* [Hyperspace and Jumpgates](Hyperspace and Jumpgates)  
 
-**Blocks**  
+**Detection**  
 \* [Camera and Monitor](Camera and Monitor)  
-\* [Hull](Hull)  
-\* [Laser Tree Farm](Laser tree farm)  
-\* [Mining Laser](Mining laser)  
+\* [Cloaking](Cloaking)
 \* [Radar](Radar)  
-\* [Subspace Capacitor](Subspace Capacitor)  
+\* [Siren](Siren)  
 \* [Warp Field Isolation Block](Warp field isolation block)  
 
-**Force field**  
+**Collection**  
+\* [Laser Tree Farm](Laser tree farm)  
+\* [Mining Laser](Mining laser)  
+
+**Hull & Force field**  
+\* [Hull](Hull)  
 \* [Force field projector](Force field projector)  
 \* [Force field relay](Force field relay)  
 \* [Force field upgrades](Force field upgrades)  
 
-**Multiblocks**  
+**Energy**  
+\* [Subspace Capacitor](Subspace Capacitor)  
 \* [Enantiomorphic Reactor](Enantiomorphic reactor)  
+
+**Weapons**  
 \* [Lasers - Basic Tutorial](Laser setup (basic))  
 \* [Lasers - Advanced Boosting](Laser setup (advanced))   
-\* [Cloaking](Cloaking)
 
 **[Programmable blocks](Programmable blocks)**  
 \* [LUA API](LUA API)   
