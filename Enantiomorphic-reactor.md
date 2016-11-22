@@ -4,7 +4,7 @@ The Enantiomorphic reactor is a multiblock structure capable of generating a lot
 ![Reactor using IC2 and CC, wiring](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_IC2_CC_wire.png)
 
 # General principles
-The Enantiomorphic reactor core holds an alien artifact holding inertia driven energy production: as more energy gets accumulated, more energy is accumulated in it. As long as energy is stored in the artifact, more instability is also accumulated. Interestingly, an unstable artifact will also produces drastically more power. Needless to say, at 0% stability, design team incorporated a self-destruction system to prevent full blown explosion that would eat your whole ship in the next few seconds.
+The Enantiomorphic reactor core holds an alien artifact holding inertia driven energy production: as more energy gets accumulated, more energy is produced in it. As long as energy is stored in the artifact, more instability is also accumulated. Interestingly, an unstable artifact will also produces drastically more power. Needless to say, at 0% stability, design team incorporated a self-destruction system to prevent full blown explosion that would eat your whole ship in the next few seconds.
 
 Thankfully our scientists have been able to design a 'core' to keep this artifact stable while it's not used, so, hopefully, it won't blow up on you while it's off or simply dismounted.
 
