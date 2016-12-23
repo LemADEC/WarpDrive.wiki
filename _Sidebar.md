@@ -30,6 +30,9 @@
 \* [Force field relay](Force field relay)  
 \* [Force field upgrades](Force field upgrades)  
 
+**Atomic**  
+\* [Large Hadron Collider](Large Hardron Collider)  
+
 **Energy**  
 \* [IC2 Reactor Laser](IC2 Reactor Laser)  
 \* [Subspace Capacitor](Subspace Capacitor)  
