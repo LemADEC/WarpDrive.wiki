@@ -1,29 +1,62 @@
 # Introduction
 
-Particle accelerators were used initially to study the laws of physics and the supposed Big bang theory. Over time, we've very efficient at building those and use them to produce raw materials for constructs, and weapons systems.
+Particle accelerators were used initially to study the laws of physics and some pretty big theories. Over time, we've become very efficient at building those and use them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
-A full Large Hadron Collider (LHC) setup requires a number of different blocks and stages to reach it's full potential.
-Provided you've enough energy for it, you can transmute scraps resources into various matter and antimatter particles with numerous applications.
+A Large Hadron Collider (LHC) setup requires typically several accelerator stages and lots of space to reach it's full potential.
+Provided you've enough energy for it, you can transmute scraps resources into various matter and antimatter particles with numerous applications (wip).
 
 # General principles
 
-The first LHC was built on Earth, a long time ago. While the technology have greatly evolved and allowed much smaller designs, the general principle remains the same, split in different progressives acceleration rings.
-The most basic 'Normal' ring is used for initial acceleration up to 94% of the speed of light.
-The intermediary 'Advanced' ring increased the particles even further to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase it's energy level, up to 400 times.
-The ultimate 'Superior' ring is the actual LHC, increasing particles up to 50 TeV nowadays.
+The first LHC was built on Earth, a long time ago. While the technology have greatly evolved and allowed much smaller designs, the general principle remains the same, split in different progressives acceleration lines or rings injecting into each others.
 
-Each ring uses different technologies, with different magnets and related working temperature. Cooling is very important for proper operation of the accelerators, and it'll take a bit of time for your rings to reach operating temperatures.
-Particles are transferred between rings in a void circuit named 'Void shell'.
-xxx injectors xxx
+Due to the extremely energy level reached, different technologies are used for the different acceleration stages:
+- The initial 'Normal' accelerator is used for ionization and initial acceleration up to 80% of the speed of light. 
+- Intermediary 'Advanced' accelerators can further increased the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
+- Final 'Superior' ring is the actual LHC, increasing particles up to 50 TeV nowadays.
 
+The core of each accelerator is made of 'Electromagnets' placed around the beam trajectory. Particles are transferred between accelerators through 'Injectors' and void pipes made of 'Void shells'. The particle beam is a empty block surrounded by 4 accelerator components, typically Electromagnets or Void shells.
 
-# Cooling
+Cooling is very important for proper operation of the accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one 'Cooler' per accelerator for normal operation.
+
+Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one 'Subspace capacitor', supporting a lot of different energy production units.
+
+The main use for our setup is to create new particles though collision at high energy in a 'Collider' shell placed around the beam.
+
+# Accelerator slice
+
+An accelerator is a sequence of 3x3 vertical slices of blocks:
+- the central block is for the beam, it can be air or injector, nothing else.
+- the 4 blocks immediately above or below the beam maintain the beam in the void and orient/accelerate particles. It can be Void shells or Electromagnets. A same slice can neither mix Void shells and Electromagnets, nor mix different tiers. However it can mix plain and glass variants of the same.
+- the 4 corner blocks are optional. This is where 'Subspace capacitors', 'Cooler' and 'Collider' are placed.
+
+# Injector
+
+xxx
+This is the only block that shall be placed in the beam trajectory.
+
+# Collider
 
 xxx
 
-# Energy input
+# Void shells
 
 xxx
+
+# Electromagnets
+
+xxx
+
+# Cooler
+
+xxx
+
+# Subspace capacitor
+
+xxx
+
+
+
+
 
 # Usage
 
