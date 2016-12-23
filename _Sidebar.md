@@ -31,7 +31,7 @@
 \* [Force field upgrades](Force field upgrades)  
 
 **Atomic**  
-\* [Large Hadron Collider](Large Hardron Collider)  
+\* [Large Hadron Collider](Large Hadron Collider)  
 
 **Energy**  
 \* [IC2 Reactor Laser](IC2 Reactor Laser)  
