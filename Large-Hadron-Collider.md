@@ -14,25 +14,39 @@ Due to the extremely energy level reached, different technologies are used for t
 - Intermediary 'Advanced' accelerators can further increased the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
 - Final 'Superior' ring is the actual LHC, increasing particles up to 50 TeV nowadays.
 
-The core of each accelerator is made of 'Electromagnets' placed around the beam trajectory. Particles are transferred between accelerators through 'Injectors' and void pipes made of 'Void shells'. The particle beam is a empty block surrounded by 4 accelerator components, typically Electromagnets or Void shells.
+The core of each accelerator is made of 'Electromagnets' placed around the particles trajectory. Particles are transferred between accelerators through 'Injectors' and void pipes made of 'Void shells'. The particle beams are an empty block surrounded by 4 accelerator components, typically Electromagnets or Void shells.
 
 Cooling is very important for proper operation of the accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one 'Cooler' per accelerator for normal operation.
 
 Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one 'Subspace capacitor', supporting a lot of different energy production units.
 
-The main use for our setup is to create new particles though collision at high energy in a 'Collider' shell placed around the beam.
+The main use for our setup is to create new particles though collision at high energy in a 'Collider'.
 
 # Accelerator slice
 
 An accelerator is a sequence of 3x3 vertical slices of blocks:
-- the central block is for the beam, it can be air or injector, nothing else.
-- the 4 blocks immediately above or below the beam maintain the beam in the void and orient/accelerate particles. It can be Void shells or Electromagnets. A same slice can neither mix Void shells and Electromagnets, nor mix different tiers. However it can mix plain and glass variants of the same.
-- the 4 corner blocks are optional. This is where 'Subspace capacitors', 'Cooler' and 'Collider' are placed.
+- the central block is for the 2 beams of particles, it can be air or injector, nothing else.
+- the 4 blocks immediately above or below the beams maintain them in the void and orient/accelerate particles. It can be Void shells or Electromagnets. A same slice can neither mix Void shells with Electromagnets, nor mix different tiers. However it can mix plain and glass variants of the same.
+- the 4 corner blocks are optional. This is where 'Subspace capacitors', 'Cooler' and 'Collider' are placed. Other blocks will be ignored.
+
+. | model | .
+---- | ---- | ---- | ---- 
+Corner | Shell | Corner
+Shell | Beams | Shell
+Corner | Shell | Corner
+
+
+# Accelerator controller
+
+The controller is the heart of your setup, directly connected to one of the electromagnets.
+There can be only one for all your connected accelerators. Adding another one will jam the system until one remains.
+
+As the name implies, the controller is where you can start and adjust the accelerators.
 
 # Injector
 
 xxx
-This is the only block that shall be placed in the beam trajectory.
+This is the only block that can be placed in the beams trajectory.
 
 # Collider
 
