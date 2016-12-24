@@ -7,20 +7,20 @@ Provided you've enough energy for it, you can transmute scraps resources into va
 
 # General principles
 
-The first LHC was built on Earth, a long time ago. While the technology have greatly evolved and allowed much smaller designs, the general principle remains the same, split in different progressives acceleration lines or rings injecting into each others.
+The first LHC was built on Earth, a long time ago. While the technology have greatly evolved and allowed much smaller designs, the general principle remains the same: progressives acceleration lines or rings injecting into each others.
 
-Due to the extremely energy level reached, different technologies are used for the different acceleration stages:
+Due to the extreme energy level reached, different technologies are used for the different acceleration stages:
 - The initial 'Normal' accelerator is used for ionization and initial acceleration up to 80% of the speed of light. 
 - Intermediary 'Advanced' accelerators can further increased the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
 - Final 'Superior' ring is the actual LHC, increasing particles up to 50 TeV nowadays.
 
-The core of each accelerator is made of 'Electromagnets' placed around the particles trajectory. Particles are transferred between accelerators through 'Injectors' and void pipes made of 'Void shells'. The particle beams are an empty block surrounded by 4 accelerator components, typically Electromagnets or Void shells.
+The core of each accelerator is made of 'Electromagnets' placed around the particles trajectory. Particles are transferred between accelerators through 'Injectors' and void pipes made of 'Void shells'. Injectors are oriented and will only take particles from the clockwise or anticlockwise orientation; they'll also inject only in one direction.
 
-Cooling is very important for proper operation of the accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one 'Cooler' per accelerator for normal operation.
+Cooling is very important for proper operation of accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one 'Cooler' per accelerator for normal operation.
 
 Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one 'Subspace capacitor', supporting a lot of different energy production units.
 
-The main use for our setup is to create new particles though collision at high energy in a 'Collider'.
+The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite opposite directions. This can be from 2 linear accelerator, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
 
 # Accelerator slice
 
@@ -46,7 +46,7 @@ As the name implies, the controller is where you can start and adjust the accele
 # Injector
 
 xxx
-This is the only block that can be placed in the beams trajectory.
+This is the only block that can be placed in the particles trajectory.
 
 # Collider
 
