@@ -1,6 +1,6 @@
 # Introduction
 
-Particle accelerators were used initially to study the laws of physics and some pretty big theories. Over time, we've become very efficient at building those and use them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
+Particle accelerators were used initially to study the laws of physics, medical application and energy production. Over time, we've become very efficient at building those and use them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
 A Large Hadron Collider (LHC) setup requires typically several accelerator stages and lots of space to reach it's full potential.
 Provided you've enough energy for it, you can transmute scraps resources into various matter and antimatter particles with numerous applications (wip).
