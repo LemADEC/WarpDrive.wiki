@@ -1,15 +1,15 @@
 # Introduction
 
-Particle accelerators were used initially to study the laws of physics, medical application and energy production. Over time, we've become very efficient at building those and use them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
+Particle accelerators were used initially to study the laws of physics, medical applications and energy production. Over time, we've become very efficient at building them and using them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
-A Large Hadron Collider (LHC) setup requires typically several accelerator stages and lots of space to reach it's full potential.
-Provided you've enough energy for it, you can transmute scraps resources into various matter and antimatter particles with numerous applications (wip).
+A Large Hadron Collider (LHC) setup typically requires several accelerator stages and lots of space to reach its full potential.
+Provided you've enough energy for it, you can transmute scrap resources into various matter and antimatter particles with numerous applications (wip).
 
 # General principles
 
-The first LHC was built on Earth, a long time ago. While the technology have greatly evolved and allowed much smaller designs, the general principle remains the same: progressives acceleration lines or rings injecting into each others.
+The first LHC was built on Earth, a long time ago. While the technology has greatly evolved and allowed much smaller designs, the general principle remains the same: progressive acceleration lines or rings, injecting into each others.
 
-Due to the extreme energy level reached, different technologies are used for the different acceleration stages:
+Due to the extreme energy levels reached, different technologies are used for the different acceleration stages:
 - The initial 'Normal' accelerator is used for ionization and initial acceleration up to 80% of the speed of light. 
 - Intermediary 'Advanced' accelerators can further increased the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
 - Final 'Superior' ring is the actual LHC, increasing particles energy up to 50 TeV nowadays.
@@ -22,55 +22,115 @@ Even with the uses of superconducting technologies, an accelerator does consume 
 
 The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite opposite directions. This can be from 2 linear accelerators, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
 
+
 # Void shell
 
-Void shells are the pipes of your accelerated particles. xxxx
+Void shells can be seen as highways for your accelerated particles: they are very happy as long as they fly through the void and you do want them to always be happy.
+Practically, without main electromagnets, particles will remain at the same speed but slowly deviate from their trajectory. Hence you want to add a few electromagnets every now and then for good measure.
 
-# Accelerator slice xxx
+Following the Scientist headache reduction act, vertical particle movement is no longer supported (and never was officially). Consequently, void shells will only connect horizontally to each others.
 
-An accelerator is a sequence of 3x3 vertical slices of blocks:
-- the central block is for the 2 beams of particles, it shall be only made of 'Void shell', nothing else.
-- the 4 blocks immediately above or below the beams are the main 'Electromagnets'. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It can be Void shells or Electromagnets, anything else will be ignored.
-- the 4 corner blocks are optional. This is where 'Subspace capacitors', 'Cooler' and 'Collider' are placed. Other blocks will be ignored.
-A same slice can neither mix Void shells with Electromagnets, nor mix different tiers. However it can mix plain and glass variants of the same.
+Only 3 void shells can connect directly to each other at any time. This is mostly because nobody has found an electromagnet design for a full cross section to work efficiently.
+
+Both plain and glass variant exists, they're functionally equivalent.
+
+
+# Accelerator slice
+
+In its simplest form an accelerator is a sequence of 3x3 vertical slices of blocks:
+- the central block is to create a void space for the particles, it shall be only made of 'Void shell', nothing else.
+- the 4 blocks immediately connected to the center are the main 'Electromagnets'. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells or Electromagnets, anything else will be ignored.
+- the 4 corner blocks are optional. This is where additional 'Electromagnets', 'Subspace capacitors', 'Cooler' and 'Collider' are placed. Other blocks will be ignored.
 
 . | model | .
 ---- | ---- | ---- | ---- 
-Corner | Shell | Corner
-Shell | Beams | Shell
-Corner | Shell | Corner
+Corner | Main | Corner
+Main | Shell | Main
+Corner | Main | Corner
+
+Top and bottom electromagnets are working together. You need both at the same tier for them to have any effect.
+Left and right electromagnets respect the same principle.
 
 
-# Accelerator controller
+# Accelerator nodes
 
-The controller is the heart of your setup, directly connected to one of the electromagnets.
-There can be only one for all your connected accelerators. Adding another one will jam the system until one remains.
+A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached 'Accelerator control point'. The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique video channel for remote control from the core.
 
-As the name implies, the controller is where you can start and adjust the accelerators.
+There's 4 different types of nodes: turn, input, output and collider.
 
-# Injector
+In a node, all the 12 main electromagnets shall be present and of the same tier. However, input and output nodes may replace 1 or 2 main electromagnets with void shells.
 
-xxx
 
-# Accelerator input/output
+# Accelerator turns
 
-An accelerator output is oriented and will only take particles from the clockwise or anticlockwise orientation; similarly, an accelerator input only inserts in one direction.
+A turn node happens when the 3 void shells are not in a line.
+All corner blocks are reserved for an optional input or output node setup.
 
-# Collider
+Higher particle energy requires longer acceleration, so we need to change the trajectory from a straight line into a ring and use turning node. However, higher particle energy are also harder to turn around, hence requiring larger acceleration rings.
+When turns are too close to each others (typically less than 2 seconds), electromagnets will actively reduce the particle energy so they can still turn.
 
-xxx
+A turn node doesn't need a control point.
 
-# Void shells
 
-xxx
+# Accelerator output node
+
+An output node can happen on a straight line or a turn.
+Up to 2 main electromagnets are replaced with void shells to transfer the particles.
+All corners shall be made of 12 electromagnets of exactly 1 higher tier than the main ones.
+
+Particles will follow their general current trajectory, even when outputting in a turn. In other words, you can't extract from the same output node particles travelling in both directions.
+
+Through the accelerator core and the node control point, you may adjust the condition to activate the corner magnets and eject particles.
+
+
+# Accelerator input node
+
+An input node can happen on a straight line or a turn.
+Up to 2 main electromagnets are replaced with void shells to transfer the particles.
+All corners shall be made of 12 electromagnets of exactly 1 higher lower than the main ones.
+
+Particles will follow their general current trajectory, even when inserted in a turn.
+
+
+# Accelerator core
+
+As the name implies, the core is the heart of your setup, directly connected to one of the main electromagnets.
+There can be only one for all your connected accelerators. Adding another one will randomly activate one or another depending on mother nature randomness (a.k.a. chunkloading).
+
+This is where you can start/stop accelerators and adjust their nodes.
+
+
+# Accelerator injector
+
+An injector will use connected inventories for input materials and create particles from them. An injector is controlled remotely from the Accelerator core through its unique video channel.
+
+
+# Accelerator collider
+
+A collider node can only happen on a straight line.
+All corners shall be made of 12 collider blocks.
+
+Through the accelerator core and the node control point, you may adjust the conditions required to trigger a collision. You can double the collision energy when colliding 2 particles moving in opposite direction at the same time in the node.
+
+Collider node control point will use connected inventories to store collision leftovers, including ions, antimatter and strange matter.
+
 
 # Electromagnets
 
-xxx
+Electromagnets are used to focus and turn particles. They also include RF chambers that are used for actual acceleration.
+
+There's 3 tiers of electromagnets, each with their own characteristics. Notably, there's a minimum and maximum supported particle energy for each tier: using the wrong tier will have no effect on particles.
+
 
 # Cooler
 
-xxx
+Coolers are placed in corners.
+
+They are used for cooling the main magnets. The latest need an initial cooldown before they can start operating.
+Adding more coolers will accelerate the cooling while increasing power conception during cooldown and normal operation.
+
+A cooler doesn't accept direct power connection, instead it draws its energy from the Subspace capacitors of the related accelerator.
+
 
 # Subspace capacitor
 
