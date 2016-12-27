@@ -12,22 +12,27 @@ The first LHC was built on Earth, a long time ago. While the technology have gre
 Due to the extreme energy level reached, different technologies are used for the different acceleration stages:
 - The initial 'Normal' accelerator is used for ionization and initial acceleration up to 80% of the speed of light. 
 - Intermediary 'Advanced' accelerators can further increased the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
-- Final 'Superior' ring is the actual LHC, increasing particles up to 50 TeV nowadays.
+- Final 'Superior' ring is the actual LHC, increasing particles energy up to 50 TeV nowadays.
 
-The core of each accelerator is made of 'Electromagnets' placed around the particles trajectory. Particles are transferred between accelerators through 'Injectors' and void pipes made of 'Void shells'. Injectors are oriented and will only take particles from the clockwise or anticlockwise orientation; they'll also inject only in one direction.
+An 'Injector' is used to insert particles at initial low speed. To avoid friction on their trajectory, particles are encased in 'Void shells', allowing them to reach extreme speeds. Their trajectory, acceleration and focusing are controlled through the main 'Electromagnets' (*) placed right around the 'Void shells'. Adding 'Electromagnets' of higher or lower tiers will change particles trajectories and transfer them between accelerators through 'Accelerator output' and 'Accelerator input' nodes. Once the target speed is reached, particles are deviated into a collision course in a 'Collider' node.
 
 Cooling is very important for proper operation of accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one 'Cooler' per accelerator for normal operation.
 
 Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one 'Subspace capacitor', supporting a lot of different energy production units.
 
-The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite opposite directions. This can be from 2 linear accelerator, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
+The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite opposite directions. This can be from 2 linear accelerators, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
 
-# Accelerator slice
+# Void shell
+
+Void shells are the pipes of your accelerated particles. xxxx
+
+# Accelerator slice xxx
 
 An accelerator is a sequence of 3x3 vertical slices of blocks:
-- the central block is for the 2 beams of particles, it can be air or injector, nothing else.
-- the 4 blocks immediately above or below the beams maintain them in the void and orient/accelerate particles. It can be Void shells or Electromagnets. A same slice can neither mix Void shells with Electromagnets, nor mix different tiers. However it can mix plain and glass variants of the same.
+- the central block is for the 2 beams of particles, it shall be only made of 'Void shell', nothing else.
+- the 4 blocks immediately above or below the beams are the main 'Electromagnets'. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It can be Void shells or Electromagnets, anything else will be ignored.
 - the 4 corner blocks are optional. This is where 'Subspace capacitors', 'Cooler' and 'Collider' are placed. Other blocks will be ignored.
+A same slice can neither mix Void shells with Electromagnets, nor mix different tiers. However it can mix plain and glass variants of the same.
 
 . | model | .
 ---- | ---- | ---- | ---- 
@@ -46,7 +51,10 @@ As the name implies, the controller is where you can start and adjust the accele
 # Injector
 
 xxx
-This is the only block that can be placed in the particles trajectory.
+
+# Accelerator input/output
+
+An accelerator output is oriented and will only take particles from the clockwise or anticlockwise orientation; similarly, an accelerator input only inserts in one direction.
 
 # Collider
 
