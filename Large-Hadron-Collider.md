@@ -117,7 +117,7 @@ Collider node control point will use connected inventories to store collision le
 
 # Electromagnets
 
-Electromagnets are used to focus and turn particles. They also include RF chambers that are used for actual acceleration.
+Electromagnets are used to focus and turn particles. They also include Radiofrequency (RF) cavities that are used for actual acceleration.
 
 There's 3 tiers of electromagnets, each with their own characteristics. Notably, there's a minimum and maximum supported particle energy for each tier: using the wrong tier will have no effect on particles.
 
