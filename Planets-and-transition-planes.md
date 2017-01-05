@@ -40,4 +40,7 @@ transitionplane {
 ```
 In this example, Overworld world border is 3k radius (6k diameter) centered around 0;0 in space, while the Galacticraft moon is 4k x 4k centered in space at 7000;1000. In other words, there's 2k of void space between both dimensions.
 
+For a more visual help, check that google sheet which propose planet positions for AoA: https://docs.google.com/spreadsheets/d/11JG4dTQOPe95q5DGIgLOdS9PK6qNxMMJEamXtDwdFfQ
+
+
 Note: this feature was added by LemADEC, hence it's only available in WorldWarMinecraft version of the mod for 1.6.4 (1.2.7.0) and later version for 1.7.10.
