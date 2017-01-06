@@ -12,7 +12,7 @@ Using the Computer, Core, and Controller, build the engine like this:
 
 ![](http://s12.postimg.org/6uuth2zwt/2016_02_06_16_08_50.png)
 
-This is the _correct_ way to build your engine. In this design, the computer faces the front of the ship. Remember, the front of your ship is always the direction of your Ship Controller. 
+This is the _correct_ way to build your engine. In this example, the ship front is on the left of the picture: the front of your ship is always the direction of your Ship Controller. 
 
 Make sure to connect your Ship Core to some sort of power generation; no power, no Warp.
 
