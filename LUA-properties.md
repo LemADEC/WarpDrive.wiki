@@ -85,13 +85,13 @@ Type: Number
 Range: 0 to 6
 
 Set the current mode for the ship core. You'll need to call 'jump' to actually start anything.
-IDLE(0) is just that.
-BASIC_JUMP(1) allows precise directional jumps (moving x blocks on Front/Right/Up axis)
-LONG_JUMP(2) is deprecated since 1.3.19. It was used to de-multiply your jump distance in hyperspace. You can now use mode 1 for more precise positioning in hyperspace.
--reserved-(3) is deprecated. It was a prototype idea, don't use it.
-BEACON_JUMP(4) enables jumping to a specific beacon. A beacon is the ship core with a player standing on top of it.
-HYPERSPACE(5) controls the warp field to transition in and out of hyperspace.
-GATE_JUMP(6) uses a jumpgate to transition in and out of hyperspace.
+IDLE(0) is just that.  
+BASIC_JUMP(1) allows precise directional jumps (moving x blocks on Front/Right/Up axis).  
+LONG_JUMP(2) is deprecated since 1.3.19. It was used to de-multiply your jump distance in hyperspace. You can now use mode 1 for more precise positioning in hyperspace.  
+-reserved-(3) is deprecated. It was a prototype idea, don't use it.  
+BEACON_JUMP(4) enables jumping to a specific beacon. A beacon is the ship core with a player standing on top of it.  
+HYPERSPACE(5) controls the warp field to transition in and out of hyperspace.  
+GATE_JUMP(6) uses a jumpgate to transition in and out of hyperspace.  
 
 
 ## distance, direction (ship controller)
