@@ -2,6 +2,8 @@ Welcome to the WarpDrive wiki!
 
 Check the menu on the right to navigate the wiki --->
 
+Check the official forum [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2510855).
+
 
 # How to play?
 Your ship is centered around a **Ship core** with a **Ship controller**. Both needs to be placed horizontally next to each others. The Ship core receives both EU and RF power. The Ship controller defines the front of your ship and connects with a ComputerCraft Advanced computer or OpenComputer equivalent.  
