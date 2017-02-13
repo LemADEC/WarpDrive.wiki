@@ -39,8 +39,8 @@ Both plain and glass variant exists, they're functionally equivalent.
 
 In its simplest form an accelerator is a sequence of 3x3 vertical slices of blocks:
 - the central block is to create a void space for the particles, it shall be only made of 'Void shell', nothing else.
-- the 4 blocks immediately connected to the center are the main 'Electromagnets'. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells or Electromagnets, anything else will be ignored.
-- the 4 corner blocks are optional. This is where additional 'Electromagnets', 'Subspace capacitors', 'Cooler' and 'Collider' are placed. Other blocks will be ignored.
+- the 4 blocks immediately connected to the center are the main 'Electromagnets'. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells, 'Particle Injectors' or Electromagnets, anything else will be ignored.
+- the 4 corner blocks are optional. This is where additional 'Electromagnets', 'Subspace capacitors', 'Cooler' and 'Particle Collider' are placed. Other blocks will be ignored.
 
 . | model | .
 ---- | ---- | ---- | ---- 
@@ -54,7 +54,7 @@ Left and right electromagnets respect the same principle.
 
 # Accelerator nodes
 
-A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached 'Accelerator control point'. The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique video channel for remote control from the core.
+A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached 'Accelerator Control Point'. The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique video channel for remote control from the 'Accelerator Controller'.
 
 There's 4 different types of nodes: turn, input, output and collider.
 
@@ -87,12 +87,12 @@ Through the accelerator core and the node control point, you may adjust the cond
 
 An input node can happen on a straight line or a turn.
 Up to 2 main electromagnets are replaced with void shells to transfer the particles.
-All corners shall be made of 12 electromagnets of exactly 1 higher lower than the main ones.
+All corners shall be made of 12 electromagnets of exactly 1 lower tier than the main ones.
 
 Particles will follow their general current trajectory, even when inserted in a turn.
 
 
-# Accelerator core
+# Accelerator controller
 
 As the name implies, the core is the heart of your setup, directly connected to one of the main electromagnets.
 There can be only one for all your connected accelerators. Adding another one will randomly activate one or another depending on mother nature randomness (a.k.a. chunkloading).
@@ -102,7 +102,9 @@ This is where you can start/stop accelerators and adjust their nodes.
 
 # Accelerator injector
 
-An injector will use connected inventories for input materials and create particles from them. An injector is controlled remotely from the Accelerator core through its unique video channel.
+An injector will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
+
+An injector is controlled remotely from the Accelerator controller through its unique video channel.
 
 
 # Accelerator collider
@@ -121,20 +123,26 @@ Electromagnets are used to focus and turn particles. They also include Radiofreq
 
 There's 3 tiers of electromagnets, each with their own characteristics. Notably, there's a minimum and maximum supported particle energy for each tier: using the wrong tier will have no effect on particles.
 
+Electromagnets only work below a minimum temperature. Cooling is done through 'Coolers' placed in the corner.
+
+Electromagnets doesn't accept direct power connection, instead they draw energy from the Subspace capacitors of the accelerator.
+
+Both plain and glass variant exists, they're functionally equivalent.
+
 
 # Cooler
 
 Coolers are placed in corners.
 
-They are used for cooling the main magnets. The latest need an initial cooldown before they can start operating.
-Adding more coolers will accelerate the cooling while increasing power conception during cooldown and normal operation.
+They are used for cooling the main magnets. The latest need to reach to their nominal temperature (or lower) before they can start operating.
+Adding more coolers will accelerate the cooling while increasing power consumption during cooling and normal operation.
 
 A cooler doesn't accept direct power connection, instead it draws its energy from the Subspace capacitors of the related accelerator.
 
 
 # Subspace capacitor
 
-xxx
+Subspace capacitors provide energy to the accelerator provided they're in a corner position. It's recommended to keep those close to the Accelerator controller for easier maintenance.
 
 
 
