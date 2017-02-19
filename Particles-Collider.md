@@ -1,5 +1,5 @@
 # Introduction
-Particles Collider collide Particles Bunch in your [Large Hadron Collider](Large Hadron Collider) setup. They are part of the [Collider Node](Large Hadron Collider#accelerator-collider) and work with an [Accelerator Control Point](Accelerator Control Point) which collect results from the collision in [Electromagnetic Cells](Electromagnetic Cells).
+Particles Collider are used to collide Particles Bunch in your [Large Hadron Collider](Large Hadron Collider) setup. They are part of the [Collider Node](Large Hadron Collider#accelerator-collider) and work with an [Accelerator Control Point](Accelerator Control Point) which collect results from the collision in [Electromagnetic Cells](Electromagnetic Cells).
 
 # Placement
 Particles Colliders are used in an Collider Accelerator Node to redirect a Particle Bunche against a target or another Particles Bunch. You need exactly 12 of them to make single Collider Node.
