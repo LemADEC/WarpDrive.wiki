@@ -8,7 +8,7 @@ Main electromagnets works by pairs placed vertically or horizontally directly ar
 
 Main electromagnets are also used in horizontal corners when turning in accelerator ring corner.  
 
-Corner electromagnets are used in an Input or Output [Accelerator node](Large Hadron Collider#accelerator-nodes) to redirect the Particle Bunches from/to another tier.  
+Corner electromagnets are used in an Input or Output [Accelerator Node](Large Hadron Collider#accelerator-nodes) to redirect the Particle Bunches from/to another tier.  
 
 # Tiers and placement
 Electromagnets have specialized tiers. Notably, you can't use a higher in place of a lower one and will have no effect on Particle Bunches outside their operating range.
