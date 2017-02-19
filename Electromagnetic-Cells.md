@@ -7,7 +7,10 @@ Depending on other mods installed, Steel can be replaced with Iron (no steel).
 
 # Usage
 Different particles can be stored, ranging from simple ions, protons, antimatter and strange matter. Only one kind of particles can be hold at same time in a given Electromagnetic Cell.  
-Once emptied, an Electromagnetic Cell can be used another kind of particles.
+
+Initially, an Electromagnetic Cell is completely empty, as visible with the 'green' covers. At that point, it can be used to store any kind of particles.  
+As soon as it's partially filled, covers change to 'yellow' and the Electromagnetic Cell can be used to store more of the same particles.  
+Once it's full, Electromagnetic Cell covers are turning 'red'.  
 
 Electromagnetic Cells are filled at a [Collider Node](Large Hadron Collider#accelerator-collider) by placing them in an inventory next to the [Accelerator Control Point](Accelerator Control Point).
 
