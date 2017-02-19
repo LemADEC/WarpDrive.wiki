@@ -39,6 +39,7 @@
 \* [Particles Collider](Particles Collider)  
 \* [Particles Injector](Particles Injector)  
 \* [Void Shells](Void Shells)  
+\* [Electromagnetic Cells](Electromagnetic Cells)
 
 **Energy**  
 \* [IC2 Reactor Laser](IC2 Reactor Laser)  
