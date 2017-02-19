@@ -25,4 +25,6 @@ It's defined relative to the current tier (basic, advanced, superior) maximum en
 Injection sequencing parameters can be adjusted to change the injection delay and accelerator capacity.  
 Injection delay is the minimum time we wait between 2 injections, measured in ticks.  
 Accelerator capacity is the maximum number of Particles Bunches are allowed in the accelerator before adding new ones.  
+
+# Tips and tricks
 While it's possible to have multiple injectors in the same accelerator, the current technology prevents us to inject from all of them at the same tick.
