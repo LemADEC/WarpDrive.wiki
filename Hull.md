@@ -1,5 +1,5 @@
 # Introduction
-Ship hull is an important of your ship appearance and defense.
+Ship hull is an important part of your ship appearance and defense.
 They provide different type of direct and indirect damage absorption. Higher grade will effectively sustain multiple before causing breach in your ship.
 
 # Variations
