@@ -25,22 +25,20 @@ The main use for our setup is to create new particles though collision at high e
 
 # Void shell
 
-Void shells can be seen as highways for your accelerated particles: they are very happy as long as they fly through the void and you do want them to always be happy.
+[Void Shells](Void Shells) can be seen as highways for your accelerated particles: they are very happy as long as they fly through the void and you do want them to always be happy.
 Practically, without main electromagnets, particles will remain at the same speed but slowly deviate from their trajectory. Hence you want to add a few electromagnets every now and then for good measure.
 
 Following the Scientist headache reduction act, vertical particle movement is no longer supported (and never was officially). Consequently, void shells will only connect horizontally to each others.
 
-Only 3 void shells can connect directly to each other at any time. This is mostly because nobody has found an electromagnet design for a full cross section to work efficiently.
-
-Both plain and glass variant exists, they're functionally equivalent.
+Only 3 Void Shells can connect directly to each other at any time. This is mostly because nobody has found an electromagnet design for a full cross section to work efficiently.
 
 
 # Accelerator slice
 
 In its simplest form an accelerator is a sequence of 3x3 vertical slices of blocks:
-- the central block is to create a void space for the particles, it shall be only made of 'Void shell', nothing else.
-- the 4 blocks immediately connected to the center are the main 'Electromagnets'. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells, 'Particle Injectors' or Electromagnets, anything else will be ignored.
-- the 4 corner blocks are optional. This is where additional 'Electromagnets', 'Subspace capacitors', 'Cooler' and 'Particle Collider' are placed. Other blocks will be ignored.
+- the central block is to create a void space for the particles, it shall be only made of [Void Shells](Void Shells), nothing else.
+- the 4 blocks immediately connected to the center are the main [Electromagnets](Electromagnets). They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells, [Particles Injector](Particles Injector) or Electromagnets, anything else will be ignored.
+- the 4 corner blocks are optional. This is where additional Electromagnets, [Subspace Capacitor](Subspace Capacitor), [Chillers](Chillers) and [Particles Collider](Particles Collider) are placed. Other blocks will be ignored.
 
 . | model | .
 ---- | ---- | ---- | ---- 
@@ -54,11 +52,11 @@ Left and right electromagnets respect the same principle.
 
 # Accelerator nodes
 
-A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached 'Accelerator Control Point'. The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique video channel for remote control from the 'Accelerator Controller'.
+A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached [Accelerator Control Point](Accelerator Control Point). The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique control channel for remote control from the [Accelerator Controller](Accelerator Controller).
 
 There's 4 different types of nodes: turn, input, output and collider.
 
-In a node, all the 12 main electromagnets shall be present and of the same tier. However, input and output nodes may replace 1 or 2 main electromagnets with void shells.
+In a node, all the 12 main Electromagnets shall be present and of the same tier. However, input and output nodes may replace 1 or 2 main Electromagnets with Void Shells.
 
 
 # Accelerator turns
@@ -67,7 +65,7 @@ A turn node happens when the 3 void shells are not in a line.
 All corner blocks are reserved for an optional input or output node setup.
 
 Higher particle energy requires longer acceleration, so we need to change the trajectory from a straight line into a ring and use turning node. However, higher particle energy are also harder to turn around, hence requiring larger acceleration rings.
-When turns are too close to each others (typically less than 2 seconds), electromagnets will actively reduce the particle energy so they can still turn.
+When turns are too close to each others (typically less than 2 seconds), Electromagnets will actively reduce the particle energy so they can still turn.
 
 A turn node doesn't need a control point.
 
@@ -91,10 +89,11 @@ All corners shall be made of 12 electromagnets of exactly 1 lower tier than the 
 
 Particles will follow their general current trajectory, even when inserted in a turn.
 
+An input node doesn't need an Accelerator Control Point.
 
 # Accelerator controller
 
-As the name implies, the core is the heart of your setup, directly connected to one of the main electromagnets.
+As the name implies, the controller is the heart of your setup, directly connected to one of the main Electromagnets.
 There can be only one for all your connected accelerators. Adding another one will randomly activate one or another depending on mother nature randomness (a.k.a. chunkloading).
 
 This is where you can start/stop accelerators and adjust their nodes.
@@ -102,60 +101,42 @@ This is where you can start/stop accelerators and adjust their nodes.
 
 # Accelerator injector
 
-An injector will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
+An [Particles Injector](Particles Injector) will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
 
-An injector is controlled remotely from the Accelerator controller through its unique video channel.
+An injector is controlled remotely from the Accelerator controller through its unique control channel.
 
 
 # Accelerator collider
 
 A collider node can only happen on a straight line.
-All corners shall be made of 12 collider blocks.
+All corners shall be made of 12 [Particles Collider](Particles Collider) blocks.
 
-Through the accelerator core and the node control point, you may adjust the conditions required to trigger a collision. You can double the collision energy when colliding 2 particles moving in opposite direction at the same time in the node.
+Through the accelerator controller and the control point, you may adjust the conditions required to trigger a collision. You can double the collision energy when colliding 2 particles moving in opposite direction at the same time in the node.
 
-Collider node control point will use connected inventories to store collision leftovers, including ions, antimatter and strange matter.
+Collider node control point will use connected inventories to store collision leftovers, including ions, antimatter and strange matter. [Electromagnetic Cells](Electromagnetic Cells) are used for storage.
 
 
 # Electromagnets
 
-Electromagnets are used to focus and turn particles. They also include Radiofrequency (RF) cavities that are used for actual acceleration.
+[Electromagnets](Electromagnets) are used to focus and turn particles. They also include Radiofrequency (RF) cavities that are used for actual acceleration.
 
-There's 3 tiers of electromagnets, each with their own characteristics. Notably, there's a minimum and maximum supported particle energy for each tier: using the wrong tier will have no effect on particles.
+There's 3 tiers of Electromagnets, each with their own characteristics. Notably, there's a minimum and maximum supported particle energy for each tier: using the wrong tier will have no effect on particles.
 
-Electromagnets only work below a minimum temperature. Cooling is done through 'Coolers' placed in the corner.
+Electromagnets only work below a minimum temperature. Cooling is done through [Chillers](Chillers) placed in the corners.
 
-Electromagnets doesn't accept direct power connection, instead they draw energy from the Subspace capacitors of the accelerator.
-
-Both plain and glass variant exists, they're functionally equivalent.
+Electromagnets doesn't accept direct power connection, instead they draw energy from the [Subspace Capacitors](Subspace Capacitor) of the accelerator.
 
 
-# Cooler
+# Chiller
 
-Coolers are placed in corners.
+[Chillers](Chillers) are placed in corners.
 
 They are used for cooling the main magnets. The latest need to reach to their nominal temperature (or lower) before they can start operating.
-Adding more coolers will accelerate the cooling while increasing power consumption during cooling and normal operation.
+Adding more chillers will accelerate the cooling while increasing power consumption during cooling and normal operation.
 
-A cooler doesn't accept direct power connection, instead it draws its energy from the Subspace capacitors of the related accelerator.
+A chiller doesn't accept direct power connection, instead it draws its energy from the Subspace capacitors of the related accelerator.
 
 
 # Subspace capacitor
 
-Subspace capacitors provide energy to the accelerator provided they're in a corner position. It's recommended to keep those close to the Accelerator controller for easier maintenance.
-
-
-
-
-
-# Usage
-
-_When placing a single sided force field projector, keep the projected area behind you._
-_The projecting side is visible on the block texture, representing the current shape modification._
-
-_Right click a projector with a shape in hand to apply it. Existing shape will be returned. You'll need 2 shape modification to change a double sided projector._
-
-_Right click a projector with an upgrade in hand to apply it._
-_Shift-right click a projector to dismount an upgrade. You might need an empty hand for that._
-
-_Projectors keep their shape, upgrade and Beam frequency when broken._
+[Subspace Capacitors](Subspace Capacitor) provide energy to the accelerator provided they're in a corner position. It's recommended to keep those close to the Accelerator controller for easier maintenance.
