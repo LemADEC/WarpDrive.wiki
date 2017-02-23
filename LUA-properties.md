@@ -105,6 +105,20 @@ Range: (no specific constrains)
 Name of the beacon for this ship core if another ship tries to reach it in BEACON mode.
 
 
+## beamFrequency
+Type: Number
+Range: 0 to 65000
+
+Set the beam frequency of your weapon system. Keep it secret or your enemy may turn it against you!
+
+
+## controlChannel
+Type: Number
+Range: 0 to 999999999
+
+Set the control channel used to link blocks together. Keep it secret or your enemy may jam your machines!
+
+
 ## coreFrequency
 Type: String
 Range: (no specific constrains)
