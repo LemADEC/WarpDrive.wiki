@@ -2,7 +2,7 @@
 **[Dependencies](Dependencies)**  
 
 **Tutorials**  
-\* [Getting Started: The Basics](https://github.com/LemADEC/WarpDrive/wiki/Getting-Started:-Part-One,-The-Basics)
+\* [Getting Started: The Basics](https://github.com/LemADEC/WarpDrive/wiki/Getting-Started:-Part-One,-The-Basics)  
 \* [Tuning Tools](Tuning tools)  
 \* [Lasers - Basic Tutorial](Laser setup (basic))  
 \* [Lasers - Advanced Boosting](Laser setup (advanced))   
