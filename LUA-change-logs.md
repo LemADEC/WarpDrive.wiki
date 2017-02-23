@@ -48,3 +48,8 @@ Ship controller | - | rotationSteps | Added
 Machines | Legacy API | Current equivalent | Comment
 ---- | ---- | ---- | ---- | ---- 
 Ship controller | summonAll | summon_all | General consistency
+
+## changed in 1.3.31
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- | ---- 
+Accelerator Control Point, Particles Injector | - | controlChannel | Added
