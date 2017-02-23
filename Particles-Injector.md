@@ -13,6 +13,8 @@ When placed at an invalid position or without a Control Channel set, the Particl
 A Particles Injector is produced from 1 Piston, 4 Basic Plain Electromagnets, 2 Void Shells and an [Accelerator Control Point](Accelerator Control Point).
 
 # Usage
+You can modify the Control Channel use a Tuning Fork or the LUA controlChannel() method.  
+
 Particles Injector consumes blocks from the attached inventory to produces Particle Bunches with an initial motion directly towards the first connected Void Shell.  
 
 The injection period is defined by the [Accelerator Controller](Accelerator Controller) through the injector's Control channel.  
