@@ -4,9 +4,8 @@ When combined with a laser, they are used to target and fire the weapon. You may
 
 
 # Video channel
-Cameras and monitors are linked through a wireless communication. Since we can have multiple camera operating at the same time, each of them needs to use a different Video channel to emit their signal.
+Cameras and monitors are linked through a wireless communication. Since we can have multiple camera operating at the same time, each of them needs to use a different [Video channel](Tuning%20tools#video-channel) to emit their signal.
 To view a specific camera on a monitor, ones needs to tune it to that Camera's Video channel.
-A Video channel value can be any integer number from -2147483648 to 2147483647, included.
 
 Multiple monitors can read from the same Video Channel, so you can share the view voluntarily, or not...
 Multiple camera with the same Video Channel will jam each others; with a bit of luck, your monitor will catch the closest Camera on that Video Channel, but there's no guarantee about that.
