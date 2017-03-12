@@ -29,7 +29,7 @@ warpdriveRadar
 warpdriveShipController (not documented yet)
 warpdriveShipCore
 warpdriveShipScanner
-warpdriveTransporter (not documented yet)
+warpdriveTransporter
 ```
 
 # Functional methods
