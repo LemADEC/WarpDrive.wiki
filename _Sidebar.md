@@ -51,8 +51,8 @@
 \* [Lasers - Basic Tutorial](Laser setup (basic))  
 \* [Lasers - Advanced Boosting](Laser setup (advanced))   
 
-**Movement**
-\* [Transporters](Transporter)
+**Movement**  
+\* [Transporters](Transporter)   
 
 **[Programmable blocks](Programmable blocks)**  
 \* [LUA API](LUA API)   
