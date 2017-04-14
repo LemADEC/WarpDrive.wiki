@@ -14,6 +14,13 @@
 \* [Warp Jump Checklist](Warp jump checklist)  
 \* [Hyperspace and Jumpgates](Hyperspace and Jumpgates)  
 
+**Breathing**  
+\* [Breathing](Breathing)
+\* [Air generator](Air generator)
+\* [Air canister](Air canister)
+\* [Breathing helmet](Breathing helmet)
+\* [Warp armor](Warp armor)
+
 **Detection**  
 \* [Camera and Monitor](Camera and Monitor)  
 \* [Cloaking](Cloaking)  
