@@ -1,5 +1,5 @@
 # Introduction
-Particles Injector are mini linear accelerators used to create Particles Bunch in your [[Large Hadron Collider]] setup.
+Particles Injectors are mini linear accelerators used to create Particles Bunch in your [[Large Hadron Collider]] setup.
 
 # Placement
 Particles Injector are placed horizontally aligned with a [[Void Shells]] line that'll receive the initial Particle Bunch. This can be the beginning of a Linear Accelerator or the turning corner of an Accelerator Ring.  
