@@ -1,5 +1,5 @@
 # Introduction
-Electromagnetic Cells are used to store and consume low energy particles produced from your [Large Hadron Collider](Large Hadron Collider) setup.
+Electromagnetic Cells are used to store and consume low energy particles produced from your [[Large Hadron Collider]] setup.
 
 # Crafting
 You can produce 2 Electromagnetic Cells with 6 Steel bars, 1 Redstone Dust and 1 Capacitive Crystal.
@@ -12,7 +12,7 @@ Initially, an Electromagnetic Cell is completely empty, as visible with the 'gre
 As soon as it's partially filled, covers change to 'yellow' and the Electromagnetic Cell can be used to store more of the same particles.  
 Once it's full, Electromagnetic Cell covers are turning 'red'.  
 
-Electromagnetic Cells are filled at a [Collider Node](Large Hadron Collider#accelerator-collider) by placing them in an inventory next to the [Accelerator Control Point](Accelerator Control Point).
+Electromagnetic Cells are filled at a [[Collider Node|Large Hadron Collider#accelerator-collider]] by placing them in an inventory next to the [[Accelerator Control Point]].
 
 Electromagnetic Cells can be used in crafting recipes, where they'll be returned minus the consumed particles.
 
