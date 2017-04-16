@@ -1,5 +1,5 @@
 # Introduction
-Air Canisters are used to store and consume breathable air produced from an [[Air generator]].
+Air Canisters are used to store and consume breathable air produced from an [[Air Generator]].
 
 # Crafting
 You can produce 4 Air Canisters with 4 Steel bars, 2 Yellow wools, 2 Rubber plates and 1 Glass Tank.
