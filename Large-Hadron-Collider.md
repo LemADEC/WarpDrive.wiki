@@ -5,6 +5,7 @@ Particle accelerators were used initially to study the laws of physics, medical 
 A Large Hadron Collider (LHC) setup typically requires several accelerator stages and lots of space to reach its full potential.
 Provided you've enough energy for it, you can transmute scrap resources into various matter and antimatter particles with numerous applications (wip).
 
+
 # General principles
 
 The first LHC was built on Earth, a long time ago. While the technology has greatly evolved and allowed much smaller designs, the general principle remains the same: progressive acceleration lines or rings, injecting into each others.
@@ -25,7 +26,7 @@ The main use for our setup is to create new particles though collision at high e
 
 # Void shell
 
-[Void Shells](Void Shells) can be seen as highways for your accelerated particles: they are very happy as long as they fly through the void and you do want them to always be happy.
+[[Void Shells]] can be seen as highways for your accelerated particles: they are very happy as long as they fly through the void and you do want them to always be happy.
 Practically, without main electromagnets, particles will remain at the same speed but slowly deviate from their trajectory. Hence you want to add a few electromagnets every now and then for good measure.
 
 Following the Scientist headache reduction act, vertical particle movement is no longer supported (and never was officially). Consequently, void shells will only connect horizontally to each others.
@@ -36,9 +37,9 @@ Only 3 Void Shells can connect directly to each other at any time. This is mostl
 # Accelerator slice
 
 In its simplest form an accelerator is a sequence of 3x3 vertical slices of blocks:
-- the central block is to create a void space for the particles, it shall be only made of [Void Shells](Void Shells), nothing else.
-- the 4 blocks immediately connected to the center are the main [Electromagnets](Electromagnets). They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells, [Particles Injector](Particles Injector) or Electromagnets, anything else will be ignored.
-- the 4 corner blocks are optional. This is where additional Electromagnets, [Subspace Capacitor](Subspace Capacitor), [Chillers](Chillers) and [Particles Collider](Particles Collider) are placed. Other blocks will be ignored.
+- the central block is to create a void space for the particles, it shall be only made of [[Void Shells]], nothing else.
+- the 4 blocks immediately connected to the center are the main [[Electromagnets]]. They are used to maintain the particles in the void (focusing), accelerate them and orient them. It should be Void shells, [[Particles Injector]] or Electromagnets, anything else will be ignored.
+- the 4 corner blocks are optional. This is where additional Electromagnets, [[Subspace Capacitor]], [[Chillers]] and [[Particles Collider]] are placed. Other blocks will be ignored.
 
 . | model | .
 ---- | ---- | ---- | ---- 
@@ -52,7 +53,7 @@ Left and right electromagnets respect the same principle.
 
 # Accelerator nodes
 
-A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached [Accelerator Control Point](Accelerator Control Point). The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique control channel for remote control from the [Accelerator Controller](Accelerator Controller).
+A node is a set of 3 consecutive slices forming a 3x3x3 area with an attached [[Accelerator Control Point]]. The latest shall be aligned with the center of the node, directly connected to a main electromagnet. Each control point as a unique control channel for remote control from the [[Accelerator Controller]].
 
 There's 4 different types of nodes: turn, input, output and collider.
 
@@ -101,7 +102,7 @@ This is where you can start/stop accelerators and adjust their nodes.
 
 # Accelerator injector
 
-An [Particles Injector](Particles Injector) will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
+An [[Particles Injector]] will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
 
 An injector is controlled remotely from the Accelerator controller through its unique control channel.
 
@@ -109,27 +110,27 @@ An injector is controlled remotely from the Accelerator controller through its u
 # Accelerator collider
 
 A collider node can only happen on a straight line.
-All corners shall be made of 12 [Particles Collider](Particles Collider) blocks.
+All corners shall be made of 12 [[Particles Collider]] blocks.
 
 Through the accelerator controller and the control point, you may adjust the conditions required to trigger a collision. You can double the collision energy when colliding 2 particles moving in opposite direction at the same time in the node.
 
-Collider node control point will use connected inventories to store collision leftovers, including ions, antimatter and strange matter. [Electromagnetic Cells](Electromagnetic Cells) are used for storage.
+Collider node control point will use connected inventories to store collision leftovers, including ions, antimatter and strange matter. [[Electromagnetic Cells]] are used for storage.
 
 
 # Electromagnets
 
-[Electromagnets](Electromagnets) are used to focus and turn particles. They also include Radiofrequency (RF) cavities that are used for actual acceleration.
+[[Electromagnets]] are used to focus and turn particles. They also include Radiofrequency (RF) cavities that are used for actual acceleration.
 
 There's 3 tiers of Electromagnets, each with their own characteristics. Notably, there's a minimum and maximum supported particle energy for each tier: using the wrong tier will have no effect on particles.
 
-Electromagnets only work below a minimum temperature. Cooling is done through [Chillers](Chillers) placed in the corners.
+Electromagnets only work below a minimum temperature. Cooling is done through [[Chillers]] placed in the corners.
 
-Electromagnets doesn't accept direct power connection, instead they draw energy from the [Subspace Capacitors](Subspace Capacitor) of the accelerator.
+Electromagnets doesn't accept direct power connection, instead they draw energy from the [[Subspace Capacitors]] of the accelerator.
 
 
 # Chiller
 
-[Chillers](Chillers) are placed in corners.
+[[Chillers]] are placed in corners.
 
 They are used for cooling the main magnets. The latest need to reach to their nominal temperature (or lower) before they can start operating.
 Adding more chillers will accelerate the cooling while increasing power consumption during cooling and normal operation.
@@ -139,4 +140,4 @@ A chiller doesn't accept direct power connection, instead it draws its energy fr
 
 # Subspace capacitor
 
-[Subspace Capacitors](Subspace Capacitor) provide energy to the accelerator provided they're in a corner position. It's recommended to keep those close to the Accelerator controller for easier maintenance.
+[[Subspace Capacitors]] provide energy to the accelerator provided they're in a corner position. It's recommended to keep those close to the Accelerator controller for easier maintenance.
