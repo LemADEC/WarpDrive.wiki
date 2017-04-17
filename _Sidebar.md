@@ -16,8 +16,8 @@
 
 **Breathing**  
 \* [[Breathing]]  
-\* [[Air canister]]  
-\* [[Air generator]]  
+\* [[Air Canister]]  
+\* [[Air Generator]]  
 \* [[Breathing helmet]]  
 \* [[Warp armor]]  
 
