@@ -42,12 +42,12 @@
 \* [[Large Hadron Collider|Large Hadron Collider]]  
 \* [[Accelerator Controller|Accelerator Controller]]  
 \* [[Accelerator Control Point|Accelerator Control Point]]  
-\* [[Chillers|Chillers]]  
-\* [[Electromagnets|Electromagnets]]  
+\* [[Chiller|Chiller]]  
+\* [[Electromagnet|Electromagnet]]  
 \* [[Particles Collider|Particles Collider]]  
 \* [[Particles Injector|Particles Injector]]  
-\* [[Void Shells|Void Shells]]  
-\* [[Electromagnetic Cells|Electromagnetic Cells]]
+\* [[Void Shell|Void Shell]]  
+\* [[Electromagnetic Cell|Electromagnetic Cell]]
 
 **Energy**  
 \* [[IC2 Reactor Laser|IC2 Reactor Laser]]  
