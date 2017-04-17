@@ -28,7 +28,7 @@ Depending on other mods installed, Coil can be replaced with Copper or Iron ingo
 
 You can produce 4 Glass ones by adding 4 glasses to 4 Basic Plain Electromagnets.
 
-Basic Electromagnets are used to craft [Particles Injector](Particles Injector) and [Basic Chillers](Chillers).
+Basic Electromagnets are used to craft [[Particles Injector]] and [[Basic Chillers|Chiller]].
 
 # Advanced Electromagnet
 Advanced Electromagnet only works with mid-tier energy Particle bunches.  
