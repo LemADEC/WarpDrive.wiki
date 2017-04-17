@@ -12,7 +12,7 @@ Due to the heavy radiation emitted in the area, it's strongly to shutdown the ac
 # Crafting
 You can produce an Accelerator Control Point with 2 vanilla hoppers, a Diamond Crystal, a Void Shell, a Computer Interface and an Emerald Crystal.
 
-It's used to craft [[Particles Injectors|Particle Injector]] and [[Accelerator Controller]].
+It's used to craft [[Particles Injectors|Particles Injector]] and [[Accelerator Controller]].
 
 # Usage
 You can modify the Control Channel use a Tuning Fork or the LUA controlChannel() method.
