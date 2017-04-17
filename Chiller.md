@@ -1,9 +1,9 @@
 # Introduction
-Chillers are used to cool down [Electromagnets](Electromagnets) as part of your [Large Hadron Collider](Large Hadron Collider) setup. Higher tiers are more efficient and can reach lower temperatures.
+Chillers are used to cool down [[Electromagnets]] as part of your [[Large Hadron Collider]] setup. Higher tiers are more efficient and can reach lower temperatures.
 
 # Placement
-A Chiller is placed in a corner directly next to 1 or 2 main [Electromagnet](Electromagnets) of the same tier. In other words, a void shell should be exactly found exactly 1 block in diagonal above or below it.  
-When placed at an invalid position, the chiller has no effect and remains offline with a dimmed color. Once the [Accelerator Controller](Accelerator Controller) is enabled, the chiller will light up and animates.  
+A Chiller is placed in a corner directly next to 1 or 2 main [[Electromagnet]] of the same tier. In other words, a void shell should be exactly found exactly 1 block in diagonal above or below it.  
+When placed at an invalid position, the chiller has no effect and remains offline with a dimmed color. Once the [[Accelerator Controller]] is enabled, the chiller will light up and animates.  
 
 # Basic Chiller
 Basic Chillers are you all around water cooling system, reaching 0 °C in best cases. It's good enough for your Basic Electromagnets to work efficiently and will help to kick-start higher tiers.  
@@ -21,7 +21,7 @@ They are produced from 2 Packed Ice blocks, a Ghast tear, 2 Emeralds, a HV motor
 Depending on other mods installed, Steel can be replaced with Iron (no steel), and Packed Ice replaced with Cryotheum dust.
 
 # Usage
-Chillers are automatically handled by the Accelerator Controller. They draw power from the accelerator itself, through it's [Subspace Capacitors](Subspace Capacitor).  
+Chillers are automatically handled by the Accelerator Controller. They draw power from the accelerator itself, through it's [[Subspace Capacitor]].  
 
 Chillers have different efficiency and power consumption depending on their tier and current temperature:
 - a Basic Chiller only works above 0 °C but still consume a bit of power below that temperature
