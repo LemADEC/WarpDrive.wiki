@@ -1,14 +1,14 @@
 # Introduction
-Electromagnets are used to accelerate and focalize Particle Bunches as part of your [Large Hadron Collider](Large Hadron Collider) setup. Higher tiers give access to higher energy while requiring bigger setup with lower operating temperature.
+Electromagnets are used to accelerate and focalize Particle Bunches as part of your [[Large Hadron Collider]] setup. Higher tiers give access to higher energy while requiring bigger setup with lower operating temperature.
 
 Depending on their 'Main' or 'Corner' placements, electromagnets have different effect on your setup.
 
 # Placement
-Main electromagnets works by pairs placed vertically or horizontally directly around a [Void Shell](Void Shell). An electromagnet without its counter part on the opposing side of the void shell is considered 'alone' and will have no effects whatsoever. Placing 4 electromagnets will provide twice more acceleration to the Particle Bunches than a single pair.  
+Main electromagnets works by pairs placed vertically or horizontally directly around a [[Void Shell]]. An electromagnet without its counter part on the opposing side of the void shell is considered 'alone' and will have no effects whatsoever. Placing 4 electromagnets will provide twice more acceleration to the Particle Bunches than a single pair.  
 
 Main electromagnets are also used in horizontal corners when turning in accelerator ring corner.  
 
-Corner electromagnets are used in an Input or Output [Accelerator Node](Large Hadron Collider#accelerator-nodes) to redirect the Particle Bunches from/to another tier.  
+Corner electromagnets are used in an Input or Output [[Accelerator Node|Large Hadron Collider#accelerator-nodes]] to redirect the Particle Bunches from/to another tier.  
 
 # Tiers and placement
 Electromagnets have specialized tiers. Notably, you can't use a higher in place of a lower one and will have no effect on Particle Bunches outside their operating range.
@@ -41,9 +41,9 @@ Superior Electromagnet only works with higher energy Particle bunches.
 You can produce 6 Plain ones from 4 Advanced Plain Electromagnets, 1 Glass tank, 2 Superconductors, 1 HV Motor, and 24 units of protons.  
 
 # Usage
-Electromagnets draw power from the accelerator itself, through it's [Subspace Capacitors](Subspace Capacitor). They consume mostly energy depending on the number of accelerating Particle Bunches.  
+Electromagnets draw power from the accelerator itself, through it's [[Subspace Capacitor]]. They consume mostly energy depending on the number of accelerating Particle Bunches.  
 
-Electromagnets need to be cooled down through [Chillers](Chillers), they will have no effect until they reach their operating temperature.  
+Electromagnets need to be cooled down through [[Chillers]], they will have no effect until they reach their operating temperature.  
 
 Due to high energy involved, standing next to operating electromagnets may have side effect to electronic equipment and armors: proceed with caution while standing next to a powered accelerator!
 
