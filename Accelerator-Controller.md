@@ -1,14 +1,14 @@
 # Introduction
-Accelerator Controller is the heart of your [Large Hadron Collider](Large Hadron Collider) setup. This is where you can enable the system, define injection, transfer and collision parameters.
+Accelerator Controller is the heart of your [[Large Hadron Collider]] setup. This is where you can enable the system, define injection, transfer and collision parameters.
 
 # Placement
-An Accelerator Controller are placed directly next to an [Electromagnet](Electromagnets) or a [Void Shell](Void Shells).  
-When placed at an invalid position or against an excessively wrong setup, the Accelerator Controller will remains offline with a dimmed color. This happens typically when another Accelerator Controller already connects to the same Large Hadron Collider, or the latest no [Chillers](Chillers) nor [Subspace Capacitor](Subspace Capacitor) could be detected.
+An Accelerator Controller are placed directly next to an [[Electromagnet]] or a [[Void Shell]].  
+When placed at an invalid position or against an excessively wrong setup, the Accelerator Controller will remains offline with a dimmed color. This happens typically when another Accelerator Controller already connects to the same Large Hadron Collider, or the latest no [[Chillers|Chiller]] nor [[Subspace Capacitor]] could be detected.
 
 It's strongly advised to place the Subspace Capacitors close the controller to avoid power lost while moving away from your base.
 
 # Crafting
-You can produce an Accelerator Controller block with 4 Basic Plain Electromagnets, 4 Memory Crystals and an [Accelerator Control Point](Accelerator Control Point).
+You can produce an Accelerator Controller block with 4 Basic Plain Electromagnets, 4 Memory Crystals and an [[Accelerator Control Point]].
 
 # Usage
 As soon as power is provided, the [cooling procedure](Chillers) will starts. Once cooled down, [particle injection](Particles Injector) are initiated and will their acceleration until they [collides](Particles Collider).
