@@ -1,5 +1,5 @@
 # Introduction
-Chillers are used to cool down [[Electromagnets]] as part of your [[Large Hadron Collider]] setup. Higher tiers are more efficient and can reach lower temperatures.
+Chillers are used to cool down [[Electromagnets|Electromagnet]] as part of your [[Large Hadron Collider]] setup. Higher tiers are more efficient and can reach lower temperatures.
 
 # Placement
 A Chiller is placed in a corner directly next to 1 or 2 main [[Electromagnet]] of the same tier. In other words, a void shell should be exactly found exactly 1 block in diagonal above or below it.  
