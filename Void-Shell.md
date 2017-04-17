@@ -1,5 +1,5 @@
 # Introduction
-Void Shells are highways for Particles Bunches in your [Large Hadron Collider](Large Hadron Collider) setup.
+Void Shells are highways for Particles Bunches in your [[Large Hadron Collider]] setup.
 
 # Placement
 Void Shells are placed next to each other along the horizontal trajectory of Particles Bunches.  
