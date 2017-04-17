@@ -1,5 +1,5 @@
 # Introduction
-Particles Collider are used to collide Particles Bunch in your [Large Hadron Collider](Large Hadron Collider) setup. They are part of the [Collider Node](Large Hadron Collider#accelerator-collider) and work with an [Accelerator Control Point](Accelerator Control Point) which collect results from the collision in [Electromagnetic Cells](Electromagnetic Cells).
+Particles Collider are used to collide Particles Bunch in your [[Large Hadron Collider]] setup. They are part of the [[Collider Node|Large Hadron Collider#accelerator-collider]] and work with an [[Accelerator Control Point]] which collect results from the collision in [[Electromagnetic Cells]].
 
 # Placement
 Particles Colliders are used in an Collider Accelerator Node to redirect a Particle Bunche against a target or another Particles Bunch. You need exactly 12 of them to make single Collider Node.
@@ -10,7 +10,7 @@ Each Particles Collider is produced from 4 Basic Plain Hull blocks, 4 Obsidian b
 # Usage
 Particles Colliders are automatically handled by the attached Accelerator Control Point and work with any tiers of energy.
 
-They affect only Particles Bunch within the 3 [Void Shells](Void Shells) of the node that are above the energy threshold parameter of the attached Accelerator Control Point. 2 Particles Bunches moving in opposite direction can be used to reach higher energy levels.  
+They affect only Particles Bunch within the 3 [[Void Shells]] of the node that are above the energy threshold parameter of the attached Accelerator Control Point. 2 Particles Bunches moving in opposite direction can be used to reach higher energy levels.  
 
 Particles Collision are creating a lot of irradiation, remember to stay a few blocks away when it's happening.
 
