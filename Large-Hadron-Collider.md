@@ -111,6 +111,7 @@ An [[Particles Injector]] will use connected inventories for input materials and
 
 An injector is controlled remotely from the Accelerator controller through its unique control channel.
 
+![Accelerator Injector](https://cloud.githubusercontent.com/assets/4776032/25555619/bef7d00e-2ceb-11e7-8b25-cb025e2ee9d2.png)
 
 # Accelerator collider
 
