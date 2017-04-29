@@ -27,6 +27,6 @@ Sealing is pretty obvious and can be split in several categories:
 - horizontal leaker: an horizontal slab will only stop air flowing vertically. Air will flow through it horizontally.
 - vertical leaker: a glass panel or a vertical slab will only stop air flowing horizontally. Air will flow through it vertically.
 
-Airlocks are used to move in and out of a pressurized area. When space exploration was still young, a small confined space was used with 2 consecutive doors. While this is still a valid technique, nowadays, most ships are equipped with Energy Air Shield]].
+Airlocks are used to move in and out of a pressurized area. When space exploration was still young, a small confined space was used with 2 consecutive doors. While this is still a valid technique, nowadays, most ships are equipped with [[Energy Air Shield]].
 
 Last but not least, due to the Ship hull decoration act, all stairs are equipped with integrated Air sealing technology and will stop air flow in all directions. Thanks to the [LDV foundation](https://upload.wikimedia.org/wikipedia/commons/b/ba/Leonardo_self.jpg), this technology is delivered free of charge to all legacy and newly crafted stairs.
