@@ -1,6 +1,8 @@
 # Introduction
 Energy Air Shields are used to seal air in an area while allowing humans or animals to pass through it.  
 
+![Energy Air Shield corner](https://cloud.githubusercontent.com/assets/4776032/25555260/71adb1a6-2ce1-11e7-8d75-a4a95a38920f.png)
+
 # Crafting
 You can produce 4 Energy Air Shield with 1 Coil crystal and 4 Basic Glass Panel Hulls.  
 
