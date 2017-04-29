@@ -74,7 +74,7 @@ tier | Number | 1 | 1 or 2 | Cloaking core
 videoChannel | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
 
-# Hints and tricks
+# Tips and tricks
 When writing LUA code, remember to use the interactive console to test code snippets. From the console, you can print values from variables and function call return with print() or = (only with OpenComputers), like so:
 ```lua
 lua
@@ -101,4 +101,3 @@ x = {1, 2, 3, {a=5, b=6}}
 =inspect(x)
 print(inspect(x))
 ```
-
