@@ -75,14 +75,24 @@ videoChannel | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
 
 # Hints and tricks
-When writing LUA code, remember to use the interactive console to test code snippets. From the console, you can print values from variables and function call return with =, like so:
+When writing LUA code, remember to use the interactive console to test code snippets. From the console, you can print values from variables and function call return with print() or = (only with OpenComputers), like so:
 ```lua
 lua
 x = 3.14159
-=x
+print(x)      -- works with ComputerCraft and OpenComputers
+=x            -- works only with OpenComputers
 ```
 
-LUA doesn't natively support printing objects like arrays. Instead you can use the [inspect method](https://github.com/kikito/inspect.lua), like so:
+LUA doesn't natively support printing objects like arrays.  
+With ComputerCraft you can use the [rPrint method](https://gist.github.com/stuby/5445834#file-rprint-lua), like so:
+```lua
+lua
+function rPrint(s, l, i) l = (l) or 100; i = i or ""; if (l<1) then print "ERROR: Item limit reached."; return l-1 end; local ts = type(s); if (ts ~= "table") then print (i,ts,s); return l-1 end print (i,ts); for k,v in pairs(s) do l = rPrint(v, l, i.."\t["..tostring(k).."]"); if (l < 0) then break end end return l; end
+x = {1, 2, 3, {a=5, b=6}}
+rPrint(x)
+```
+
+With OpenComputers you can use the [inspect method](https://github.com/kikito/inspect.lua), like so:
 ```lua
 lua
 local inspect = require("inspect")
