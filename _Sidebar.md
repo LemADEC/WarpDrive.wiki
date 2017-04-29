@@ -18,7 +18,7 @@
 \* [[Breathing]]  
 \* [[Air Canister]]  
 \* [[Air Generator]]  
-\* [[Breathing helmet]]  
+\* [[Energy Air Shield]]  
 \* [[Warp armor]]  
 
 **Detection**  
