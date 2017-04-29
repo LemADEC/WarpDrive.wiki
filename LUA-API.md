@@ -73,3 +73,22 @@ silktouch | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
 videoChannel | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
+
+# Hints and tricks
+When writing LUA code, remember to use the interactive console to test code snippets. From the console, you can print values from variables and function call return with =, like so:
+```lua
+lua
+x = 3.14159
+=x
+```
+
+LUA doesn't natively support printing objects like arrays. Instead you can use the [inspect method](https://github.com/kikito/inspect.lua), like so:
+```lua
+lua
+local inspect = require("inspect")
+x = {1, 2, 3, {a=5, b=6}}
+=x
+=inspect(x)
+print(inspect(x))
+```
+
