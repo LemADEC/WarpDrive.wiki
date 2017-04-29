@@ -9,7 +9,7 @@
 
 **Exploration**  
 \* [[World generation]]  
-\* [[Air in space]]  
+\* [[Air in space|Breathing]]  
 \* [[Planets and Transition Planes|Planets and transition planes]]  
 \* [[Warp Jump Checklist|Warp jump checklist]]  
 \* [[Hyperspace and Jumpgates|Hyperspace and Jumpgates]]  
