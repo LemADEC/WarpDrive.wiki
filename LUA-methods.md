@@ -1,13 +1,39 @@
 # Generic methods
 
+
+## interfaced()
+Returns a mod specific message.
+```lua
+message = xxx.interfaced()
+```
+- message is a mod specific string, mostly for mod debug purpose
+
+
+## position()
+Returns a mod specific message.
+```lua
+x, y, z = xxx.position()
+```
+- x, y, z are the block coordinates in the current dimension
+
+
+## version()
+Returns a mod specific message.
+```lua
+major, minor, build = xxx.version()
+```
+- major, minor, build are the version numbers for the mod. For example 1.3.31 will return respectively 1, 3 and 31.
+
+
 ## energy()
 Returns the current energy state of this block. All values are returned in EU.
 ```lua
 current, capacity, outputRate = xxx.energy()
 ```
-* current is the current energy quantity stored
-* capacity is the maximum storage capacity
-* outputRate is the average energy output per tick or nil (depending on the block)
+- current is the current energy quantity stored
+- capacity is the maximum storage capacity
+- outputRate is the average energy output per tick or nil (depending on the block)
+
 
 ## start()
 Starts the operation.
@@ -73,10 +99,11 @@ success, filename = xxx.fileName()
 ## deploy()
 Start building a ship from the provided schematic at the given coordinates.
 ```lua
-index, message = xxx.deploy(fileName, offsetX, offsetY, offsetZ)
+index, message = xxx.deploy(fileName, offsetX, offsetY, offsetZ, rotation)
 ```
 - fileName is the schematic to use, as provided during the initial scan
 - offsetX/Y/Z is the relative coordinate of the new ship core relative to the scanner block
+- rotation is the number 90 deg steps of rotation
 
 
 # Mining laser specific methods
@@ -91,6 +118,19 @@ index, message = xxx.deploy(fileName, offsetX, offsetY, offsetZ)
 
 # Radar specific methods
 
+
+## getResults
+Returns all the scan results or nil if scan is not started or still ongoing.
+```lua
+results = { radar.getResults() }
+countResults = #results
+type, name, x, y, z, mass = results[1]
+```
+- results is an array, each line is similar to getResult().
+
+Note: due to CC limitation, you might need to use getResult() instead of this method.
+
+
 ## getResultsCount
 Returns the number of results from the scan or -1 if scan is not started or still ongoing.
 ```lua
@@ -101,26 +141,18 @@ count = radar.getResultsCount()
 ## getResult
 Returns one of the result from the scan.
 ```lua
-name, x, y, z = radar.result(index)
+success, type, name, x, y, z, mass = radar.result(index)
 ```
-* index starts from 0 for the first result
+- index starts from 0 for the first result
 
-
-## pos
-Returns the coordinate of the radar in space.
-```lua
-x, y, z = radar.pos()
-```
 
 # Enantiomorphic reactor specific methods
-
 
 ## instability
 Returns the 4 instability values (100 is the point when the reactor explodes)
 ```lua
 inst0, inst1, inst2, inst3 = reactor.instability()
 ```
-
 
 ## release
 Sets the reactor to output all energy or disables outputting of energy.
@@ -177,11 +209,13 @@ Returns true if the laser can see a reactor and false otherwise
 hasReactor = laser.hasReactor()
 ```
 
+
 ## side
 Returns 0-3 depending on which side of the reactor its on
 ```lua
 laserSide = laser.side()
 ```
+
 
 ## sendLaser
 Sends a laser of that much energy to stabilize the reactor
@@ -190,6 +224,7 @@ laser.sendLaser(amount)
 ```
 
 # Ship controller specific methods
+
 ## summon
 Summon a specific player
 Returns true if the arguments are correct.
