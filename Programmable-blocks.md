@@ -1,13 +1,15 @@
-# Computers with no programming
-Most machines include pre-loaded scripts for ComputerCraft and OpenComputers: just place a computer next to the block to start using it. You may also connect remotely using Wired modems or Cables.  
+# Using Computers  
+Most machines include pre-loaded scripts for ComputerCraft and OpenComputers: just place a computer next to the block to start using it. You may also connect them remotely using Wired modems or Cables.  
 
 Right click the computer to open it's console.  
 
 For major machines like Ship controller, Weapon controller and Enantiomorphic reactor core, a 'startup' script will automatically boot and show a user interface.  
 For others, scripts are listed on the respective machine's wiki page.  
 
+Remote control is also possible using custom scripts.  
 
-## Usage with ComputerCraft
+## Usage with ComputerCraft  
+
 To check the pre-loaded scripts type the following command:
 ```lua
 ls
