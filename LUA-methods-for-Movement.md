@@ -72,3 +72,9 @@ Returns the status for the current ship position.
 Type: Boolean
 
 Reports if a ship core was found. Use it to confirm the ship is ready during boot time/chunk loading.
+
+
+## getMaxJumpDistance
+Type: Integer
+
+Reports the maximum jump distance for current dimension.
