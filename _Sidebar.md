@@ -14,30 +14,6 @@
 \* [[Planets and Transition Planes]]  
 \* [[Warp Jump Checklist]]  
 
-**Breathing**  
-\* [[Breathing]]  
-\* [[Air Canister]]  
-\* [[Air Generator]]  
-\* [[Energy Air Shield]]  
-\* [[Warp armor]]  
-
-**Detection**  
-\* [[Camera and Monitor]]  
-\* [[Cloaking]]  
-\* [[Radar]]  
-\* [[Siren]]  
-\* [[Warp Field Isolation Block]]  
-
-**Collection**  
-\* [[Laser Tree Farm]]  
-\* [[Mining Laser]]  
-
-**Protection**  
-\* [[Hull]]  
-\* [[Force field projector]]  
-\* [[Force field relay]]  
-\* [[Force field upgrades]]  
-
 **Atomic**  
 \* [[Large Hadron Collider]]  
 \* [[Accelerator Controller]]  
@@ -49,17 +25,42 @@
 \* [[Void Shell]]  
 \* [[Electromagnetic Cell]]
 
+**Breathing**  
+\* [[Breathing]]  
+\* [[Air Canister]]  
+\* [[Air Generator]]  
+\* [[Energy Air Shield]]  
+\* [[Warp armor]]  
+
+**Collection**  
+\* [[Laser Tree Farm]]  
+\* [[Mining Laser]]  
+
+**Detection**  
+\* [[Camera and Monitor]]  
+\* [[Cloaking]]  
+\* [[Radar]]  
+\* [[Siren]]  
+\* [[Warp Field Isolation Block]]  
+
 **Energy**  
 \* [[IC2 Reactor Laser]]  
 \* [[Subspace Capacitor]]  
 \* [[Enantiomorphic Reactor]]  
 
+**Movement**  
+\* [[Lift]]   
+\* [[Transporters|Transporter]]   
+
+**Protection**  
+\* [[Hull]]  
+\* [[Force field projector]]  
+\* [[Force field relay]]  
+\* [[Force field upgrades]]  
+
 **Weapons**  
 \* [[Lasers - Basic Tutorial|Laser setup (basic)]]  
 \* [[Lasers - Advanced Boosting|Laser setup (advanced)]]   
-
-**Movement**  
-\* [[Transporters|Transporter]]   
 
 **[[LUA API]]**  
 \* [[LUA methods]]  
