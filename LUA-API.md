@@ -12,24 +12,31 @@ As a server/modpack owner, you may disable the default scripts and provide them 
 All machine names on the network are prefix with the mod name 'warpdrive'.
 Here's a non-exhaustive list of those names:
 ```
-warpdriveAirGenerator (no API)
+warpdriveAccelerator
+warpdriveAcceleratorControlPoint
+warpdriveAirGenerator
 warpdriveCamera
 warpdriveChunkloader (not documented yet)
 warpdriveCloakingCore
 warpdriveEnanReactorCore
 warpdriveEnanReactorLaser
 warpdriveEnergyBank
+warpdriveForceFieldProjector
+warpdriveForceFieldRelay
 warpdriveLaser (not documented yet)
-warpdriveLaserTreefarm
+warpdriveLaserCamera
+warpdriveLaserTreeFarm
 warpdriveLift
 warpdriveMiningLaser
 warpdriveMonitor
 warpdriveLaserMedium
+warpdriveParticlesInjector
 warpdriveRadar
 warpdriveShipController (not documented yet)
 warpdriveShipCore
 warpdriveShipScanner
 warpdriveTransporter
+warpdriveWeaponController (no API)
 ```
 
 # Functional methods
@@ -38,9 +45,6 @@ The following table gives you which method is available for each block. You may 
 Functional methods | Description | Machines
 ---- | ---- | ---- 
 energy | Return the current and max energy | All energy blocks
-_scan*_ | Create a schematic from a ship | Scanner
-_fileName*_ | Return the schematic filename | Scanner
-_deploy*_ | Build a ship from a schematic | Scanner
 state | Return the current state of the machine | Mining laser, Laser tree farm, Scanner
 start | Start a new operation | Mining laser, Laser tree farm
 stop | Stop the current operation | Mining laser, Laser tree farm
@@ -49,7 +53,6 @@ laserMediumCount | Returns number of medium connected | Mining laser, Laser tree
 _isAssemblyValid*_ | Return whether cloaking multiblock is valid | Cloaking device
 getResultsCount | Return the number of results | Radar
 getResult | Return one of the result | Radar
-active | Enable/disable the machine | Enantiomorphic reactor core
 energy | Returns energy, max energy, energy rate | Enantiomorphic reactor core
 instability | Returns the 4 instability values (100 is the point when the reactor explodes) | Enantiomorphic reactor core
 release | Sets the reactor to output all energy or disables outputting of energy | Enantiomorphic reactor core
@@ -58,6 +61,9 @@ releaseAbove | Releases any energy above arg0 amount | Enantiomorphic reactor co
 hasReactor | Returns true if the laser can see a reactor and false otherwise | Enantiomorphic reactor laser
 side | Returns 0-3 depending on which side of the reactor its on | Enantiomorphic reactor laser
 sendLaser | Sends a laser of that much energy to stabilize the reactor | Enantiomorphic reactor laser
+_scan*_ | Create a schematic from a ship | Scanner
+_fileName*_ | Return the schematic filename | Scanner
+_deploy*_ | Build a ship from a schematic | Scanner
 
 # Get/set methods (pseudo-properties)
 The following table gives you which property get/set methods are available for each block. You may refer to the [LUA properties page](LUA properties) for details.
@@ -73,6 +79,7 @@ silktouch | boolean | false | - | Laser tree farm
 tier | Number | 1 | 1 or 2 | Cloaking core
 videoChannel | Number | -1 | ±INF | Camera, Monitor
 mode | String | redstone | up, down, redstone | Lift
+active | boolean | true | Enable/disable the machine | Enantiomorphic reactor core
 
 # Tips and tricks
 When writing LUA code, remember to use the interactive console to test code snippets. From the console, you can print values from variables and function call return with print() or = (only with OpenComputers), like so:
