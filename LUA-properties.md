@@ -146,3 +146,10 @@ Type: Number
 Range: 0 to 3
 
 Number of 90 deg rotations to the right of the ship. 0 means no rotation.
+
+
+## getMaxJumpDistance
+Type: Number
+Range: 1+
+
+Number of meters that the current ship can go in one jump in current dimension.
