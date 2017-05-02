@@ -17,5 +17,15 @@ A radar needs power and a computer to operate. For power, any EU or RF power sou
 
 As you increase scan radius, scan duration will take longer, and energy requirement will increase exponentially.
 
+There's 2 pre-loaded scripts for you to use:
+- 'ping' does a single sweep in the provided range
+```lua
+ping 500
+```
+- 'scan' continuously sweeps 500m around and shows results in a GUI. You need to reboot to exit.
+```lua
+scan
+```
+
 # History
 As of 1.3.x, ship cores and radars can be detected up to 10k radius.
