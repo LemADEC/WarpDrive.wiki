@@ -56,3 +56,33 @@ All WarpDrive machines comes with a [[LUA API]] to program them using ComputerCr
 Pre-loaded scripts are a good way to get started. You can read them in-game or directly check them on repository for both [ComputerCraft](https://github.com/LemADEC/WarpDrive/tree/MC1.7/src/main/resources/assets/warpdrive/lua.ComputerCraft) and [OpenComputers](https://github.com/LemADEC/WarpDrive/tree/MC1.7/src/main/resources/assets/warpdrive/lua.OpenComputers).  
 
 To boot with your own startup script, create it before connecting the computer to a WarpDrive machine.  
+
+
+# Tips and tricks
+When writing LUA code, remember to use the interactive console to test code snippets. From this console, you can print variables and function call return values with print() or = (only with OpenComputers), like so:
+```lua
+lua
+x = 3.14159
+x             -- works only with ComputerCraft
+print(x)      -- works with ComputerCraft and OpenComputers
+=x            -- works only with OpenComputers
+```
+
+LUA doesn't natively support printing objects like arrays.  
+With ComputerCraft you can use the [rPrint method](https://gist.github.com/stuby/5445834#file-rprint-lua), like so:
+```lua
+lua
+function rPrint(s, l, i) l = (l) or 100; i = i or ""; if (l<1) then print "ERROR: Item limit reached."; return l-1 end; local ts = type(s); if (ts ~= "table") then print (i,ts,s); return l-1 end print (i,ts); for k,v in pairs(s) do l = rPrint(v, l, i.."\t["..tostring(k).."]"); if (l < 0) then break end end return l; end
+x = {1, 2, 3, {a=5, b=6}}
+rPrint(x)
+```
+
+With OpenComputers you can use the [inspect method](https://github.com/kikito/inspect.lua), like so:
+```lua
+lua
+local inspect = require("inspect")
+x = {1, 2, 3, {a=5, b=6}}
+=x
+=inspect(x)
+print(inspect(x))
+```
