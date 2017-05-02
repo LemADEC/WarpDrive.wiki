@@ -4,14 +4,15 @@
 **Tutorials**  
 \* [[Getting Started: The Basics|Getting-Started:-Part-One,-The-Basics]]  
 \* [[Tuning Tools]]  
+\* [[Programmable blocks]]  
 \* [[Lasers - Basic Tutorial|Laser setup (basic)]]  
 \* [[Lasers - Advanced Boosting|Laser setup (advanced)]]   
 
 **Exploration**  
 \* [[World generation]]  
 \* [[Air in space|Breathing]]  
-\* [[Planets and Transition Planes|Planets and transition planes]]  
-\* [[Warp Jump Checklist|Warp jump checklist]]  
+\* [[Planets and Transition Planes]]  
+\* [[Warp Jump Checklist]]  
 
 **Breathing**  
 \* [[Breathing]]  
@@ -32,26 +33,26 @@
 \* [[Mining Laser]]  
 
 **Protection**  
-\* [[Hull|Hull]]  
-\* [[Force field projector|Force field projector]]  
-\* [[Force field relay|Force field relay]]  
-\* [[Force field upgrades|Force field upgrades]]  
+\* [[Hull]]  
+\* [[Force field projector]]  
+\* [[Force field relay]]  
+\* [[Force field upgrades]]  
 
 **Atomic**  
-\* [[Large Hadron Collider|Large Hadron Collider]]  
-\* [[Accelerator Controller|Accelerator Controller]]  
-\* [[Accelerator Control Point|Accelerator Control Point]]  
-\* [[Chiller|Chiller]]  
-\* [[Electromagnet|Electromagnet]]  
-\* [[Particles Collider|Particles Collider]]  
-\* [[Particles Injector|Particles Injector]]  
-\* [[Void Shell|Void Shell]]  
-\* [[Electromagnetic Cell|Electromagnetic Cell]]
+\* [[Large Hadron Collider]]  
+\* [[Accelerator Controller]]  
+\* [[Accelerator Control Point]]  
+\* [[Chiller]]  
+\* [[Electromagnet]]  
+\* [[Particles Collider]]  
+\* [[Particles Injector]]  
+\* [[Void Shell]]  
+\* [[Electromagnetic Cell]]
 
 **Energy**  
-\* [[IC2 Reactor Laser|IC2 Reactor Laser]]  
-\* [[Subspace Capacitor|Subspace Capacitor]]  
-\* [[Enantiomorphic Reactor|Enantiomorphic reactor]]  
+\* [[IC2 Reactor Laser]]  
+\* [[Subspace Capacitor]]  
+\* [[Enantiomorphic Reactor]]  
 
 **Weapons**  
 \* [[Lasers - Basic Tutorial|Laser setup (basic)]]  
@@ -60,9 +61,11 @@
 **Movement**  
 \* [[Transporters|Transporter]]   
 
-**[[Programmable blocks|Programmable blocks]]**  
-\* [[LUA API|LUA API]]   
-\* [[LUA methods|LUA methods]]  
-\* [[LUA properties|LUA properties]]   
-\* [[LUA events|LUA events]]   
-\* [[LUA change logs|LUA change logs]]   
+**[[LUA API]]**  
+\* [[LUA methods]]  
+ \- [[for Detection|LUA methods for Detection]]  
+ \- [[for Energy|LUA methods for Energy]]  
+ \- [[for Movement|LUA methods for Movement]]  
+\* [[LUA properties]]   
+\* [[LUA events]]   
+\* [[LUA change logs]]   
