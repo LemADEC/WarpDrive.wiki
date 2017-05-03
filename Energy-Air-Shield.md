@@ -4,7 +4,7 @@ Energy Air Shields are used to seal air in an area while allowing humans or anim
 ![Energy Air Shield corner](https://cloud.githubusercontent.com/assets/4776032/25555260/71adb1a6-2ce1-11e7-8d75-a4a95a38920f.png)
 
 # Crafting
-You can produce 4 Energy Air Shield with 1 Coil crystal and 4 Basic Glass Panel Hulls.  
+You can produce 4 Energy Air Shield with 1 Coil crystal, 4 Glowstones and 4 Basic Hull Omnipanels.  
 
 # Usage
 Energy Air Shields are placed next to each others to form a frame between walls. They automatically connect horizontally and vertically to seal an area, effectively stopping the air flow.  
