@@ -2,13 +2,18 @@
 Ship hull is an important part of your ship appearance and defense.
 They provide different type of direct and indirect damage absorption. Higher grade will effectively sustain multiple before causing breach in your ship.
 
+![A small slab and omnipanels ship](https://cloud.githubusercontent.com/assets/4776032/25740328/5b991d02-3186-11e7-8fbc-9ab5b65615f0.png)
+
 # Variations
 16 different styles of ship hulls are provided, covering metal, mineral and biological style in large palette of colors.
 You can change your style at any time using dyes from vanilla or other mods by crafting 8 hull blocks around 1 dye.
 
-Variations are also provided with opaque (plain) or transparent (glass) hulls blocks.
-While transparent hulls offer the same protection as plain ones, they do add bit of light to your ship. Also, keep in mind glass hull blocks can't be upgraded to higher tier.
-Glass hull is obtained by adding glass blocks (any) and glowstone dust to any hull.
+Variations are also provided with opaque (plain or tiled), transparent (glass or omnipanel), cut (slab or stairs) hulls blocks.  
+While transparent hulls offer the same protection as plain ones, they do add a bit of light to your ship. Also, keep in mind glass hull blocks can't be upgraded to higher tier.  
+Slabs can be placed vertically.  
+Omnislab will connect in all directions.  
+Glass hull is obtained by adding glass blocks (any) and glowstone dust to any hull.  
+Tiled, slab, omnipanel or stairs hull is obtained the same as vanilla.  
 
 # Basic hull
 Basic hull blocks are merely a mix of metal and stone.
