@@ -7,7 +7,7 @@ The first mining laser was made by one of our (lazy) geology research interns wh
 The laser itself is produced by a Laser medium attached to the mining block. The latest scan a layer before mining it.
 As usual, any EU or RF energy source can be used for charging your Laser medium. 
 
-To activate the laser you will need to attach a ComputerCraft or OpenComputers router and wire it to a computer. When no computer is available, mining laser will automatically operate.
+To activate the laser you will need to attach a ComputerCraft or OpenComputers router and wire it to a computer. When no computer mod is available, mining laser will automatically operate.
 
 A Mining laser is packed with optical systems and computing power, so you'll need to use an external container to hold mined blocks. Any chest or assimilated container placed next to it can be used. As part of the "Galactical energy conservation act", mining operation will automatically stop when no more storage is available. However, the overflowing items will be dropped on the ground, so ones will have to cleanup the mess before nature does its work.
 
@@ -85,3 +85,6 @@ The preloaded script will automatically detect all connected Mining lasers and c
 
 # Programming your mining laser
 There's no specific events to program the mining laser; you may refer to the LUA API for the commands to use.
+
+# Tips and tricks
+You can choose the starting level, or mine only ores through the script parameters.  
