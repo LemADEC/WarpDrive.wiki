@@ -5,7 +5,7 @@ Here's a picture of a landing ship with it's 2 lifts:
 ![A landing ship](https://cloud.githubusercontent.com/assets/4776032/25626180/f7de57ec-2f5e-11e7-9aaf-7dabd1e30430.png)
 
 # Placement
-A Lift is usually placed at the bottom of your ship, with a basic energy source. Standing on it will move you down to the first solid block bellow it.  
+A Lift is usually placed at the bottom of your ship, with a basic energy source. It projects a beam below it that can quickly move entities up (by default) above the lift, or down (with redstone) to the first solid block bellow it.  
 
 Like a door, you can place a pressure plate on the block right next to the lift to inverse the direction.  
 
@@ -24,6 +24,6 @@ You can disable/enable its operation using the LUA enable() method.
 You can also change the direction using the LUA mode() method.
 
 # Tips and tricks
-Anti-gravity is the easiest way to go back to your ship, never underestimate it's lifting power!
+Anti-gravity is the easiest way to go back to your ship, never underestimate its lifting power!
 
 The LUA mode takes priority over redstone, allowing to force a constant Up or Down operation.
