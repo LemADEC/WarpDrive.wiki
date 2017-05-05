@@ -23,7 +23,8 @@ On each side of the core, you need to place 2 coils.
 The first coil needs to be exactly 2 blocks away from the core (i.e. leaving 1 block in between the core and the coil), it's known as a channeling coil. Here's a picture of the 6 channeling coils around a core (glass is just for visual aid):  
 ![image](https://cloud.githubusercontent.com/assets/4776032/25617472/cf012df2-2f42-11e7-8dea-7385d95b68e7.png)
 
-The second coil on each sides defines the cloaking area dimension. They are known as projecting coils. The actual cloaking area is in fact 5 blocks bigger then each projecting coil position. Here's a picture of a full cloaking setup (glass is just for visual aid, lapis blocks are the first visible blocks when the cloak is enabled):  
+The second coil on each sides defines the cloaking area dimension. They are known as projecting coils. The actual cloaking area is in fact 5 blocks bigger then each projecting coil position.  
+Here's a picture of a full cloaking setup (glass is just for visual aid, lapis blocks are the first visible blocks when the cloak is enabled):  
 ![image](https://cloud.githubusercontent.com/assets/4776032/25617968/2777246c-2f45-11e7-8674-6c853b4687f9.png)
 
 Right clicking the cloaking core or trying to start/enable cloaking will report the status of those 12 cloaking coils.
