@@ -86,3 +86,7 @@ The preloaded script will automatically detect all connected Laser tree farms an
 
 # Programming your farming laser
 There's no specific events to program the farming laser; you may refer to the LUA API for the commands to use.
+
+# tips and tricks
+Script parameters allows to only collect rubber instead of mining those logs.  
+You can choose to mine leaves or not too.  
