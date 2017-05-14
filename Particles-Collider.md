@@ -8,11 +8,13 @@ Particles Colliders are used in an Collider Accelerator Node to redirect a Parti
 Each Particles Collider is produced from 4 Basic Plain Hull blocks, 4 Obsidian blocks and 1 Diamond.  
 
 # Usage
-Particles Colliders are automatically handled by the attached Accelerator Control Point and work with any tiers of energy.
+Particles Colliders are automatically handled by the attached Accelerator Control Point and work with any tiers of energy.  
 
-They affect only Particles Bunch within the 3 [[Void Shells]] of the node that are above the energy threshold parameter of the attached Accelerator Control Point. 2 Particles Bunches moving in opposite direction can be used to reach higher energy levels.  
+They affect only Particles Bunch within the 3 [[Void Shells|Void Shell]] of the node that are above the energy threshold parameter of the attached Accelerator Control Point. 2 Particles Bunches moving in opposite direction can be used to reach higher energy levels.  
 
 Particles Collision are creating a lot of irradiation, remember to stay a few blocks away when it's happening.
 
 # Tips and tricks
-An accelerator without a Collider Node is only good to consume energy, unless you're making a Particles Cannon...
+An accelerator without a Collider Node is only good to consume energy, unless you're making a Particles Cannon...  
+
+Colliders are prone to explosion when running out of [[Electromagnetic Cells|Electromagnetic Cell]].
