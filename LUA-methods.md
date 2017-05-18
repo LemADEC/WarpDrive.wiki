@@ -9,7 +9,7 @@ message = xxx.interfaced()
 
 
 ## position()
-Returns a mod specific message.
+Returns ship blocks position in current dimension.
 ```lua
 x, y, z = xxx.position()
 ```
@@ -17,7 +17,7 @@ x, y, z = xxx.position()
 
 
 ## version()
-Returns a mod specific message.
+Returns the mod version numbers.
 ```lua
 major, minor, build = xxx.version()
 ```
