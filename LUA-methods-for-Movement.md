@@ -4,9 +4,11 @@
 Summon a specific player
 Returns true if the arguments are correct.
 ```lua
-shipController.summon(playerIndex)
+success, namePlayer = shipController.summon(indexPlayer)
 ```
-- playerIndex is a 1 based index in the array returned by getAttachedPlayers()
+- indexPlayer is a 0 based index in the array returned by getAttachedPlayers()
+- success is true if the arguments are correct. In the opposite, second return value is the error message
+- namePlayer is the name of the player that will be considered for summoning
 - player summoning will happen after the return from this call
 - player will be teleported in front of the ship core as of 1.3.20
 
