@@ -14,9 +14,10 @@ To check the pre-loaded scripts type the following command:
 ```lua
 ls
 ```
-If you see only "rom", your computer couldn't see a machine: check that it's actually right next to the machine you want to interface with.  
+If you see only "rom", your computer couldn't connect to a machine: check that it's actually right next to the machine you want to interface with, or check the Networking cables are not cut and Wired modem are red/online.  
 
-You can reset the computer by holding Ctrl-R for a few seconds.
+You can reset the computer by holding Ctrl-R for a few seconds.  
+You can exit the program by holding Ctrl-T for a few seconds.  
 
 You can redirect a program to an attached ComputerCraft monitor like so:
 ```lua
@@ -31,21 +32,31 @@ help
 
 # Usage with OpenComputers
 
-When using OpenComputers, remember to mount an floppy or HDD in /disk or you'll loose your configuration at next boot. You may refer to their wiki [here](http://ocdoc.cil.li/tutorial:oc3_hard_drives).
-
 To check your connection and the WarpDrive machine mount name, type the following command to see a list of connected devices:
-```lua
+```
 df
 ```
 
 You should see a line starting with "warpdrive". At the end of this line, there's the mount name "/mnt/xxx" where xxx is a set of hexadecimal digits. Change to that mount by typing the following:
-```lua
+```
 cd /mnt/xxx
 ```
 
 If you can't find a line starting with "warpdrive", your computer couldn't see a machine: check that it's actually right next to the machine you want to interface with.  
 
-You can reset the computer by holding Ctrl-R for a few seconds.
+
+OpenComputers is a bit more 'old school', so you need to mount an floppy or HDD to save your configurations. You may refer to their wiki [here](http://ocdoc.cil.li/tutorial:oc3_hard_drives).  
+
+When using OpenComputers 1.6.1 or later, you can use the install script, as such:
+1- boot with an OpenOS floppy and a new HDD.  
+2- type ```install```, select OpenOS, wait a bit, reboot and remove the floppy.  
+3- type ```install```, select the machine you want, wait a bit, reboot.  
+4- enjoy!  
+
+For older version, you'll have to do it manually.  
+
+You can reset the computer by holding Ctrl-R for a few seconds.  
+You can interrupt the running program using Ctrl-C.  
 
 To learn more, check the mod wiki [here](http://ocdoc.cil.li/).
 
