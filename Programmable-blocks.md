@@ -9,6 +9,7 @@ For others, scripts are listed on the respective machine's wiki page.
 Remote control is also possible using custom scripts.  
 
 ## Usage with ComputerCraft  
+![Sample GUI for ComputerCraft](https://cloud.githubusercontent.com/assets/4776032/26274800/82db347c-3d52-11e7-9026-ffc27925e5b7.png)
 
 To check the pre-loaded scripts type the following command:
 ```lua
@@ -31,6 +32,7 @@ help
 ```
 
 # Usage with OpenComputers
+![Sample GUI for OpenComputers](https://cloud.githubusercontent.com/assets/4776032/26274786/452ccdb6-3d52-11e7-8546-815837819b03.png)
 
 To check your connection and the WarpDrive machine mount name, type the following command to see a list of connected devices:
 ```
