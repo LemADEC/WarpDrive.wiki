@@ -92,6 +92,14 @@ statusString, isActive, energyLevel, isValid, isEnabled, mode = lift.state()
 - isEnabled is true when the lift operation is authorized
 - mode is the current computer control mode
 
+For a Enantiomorphic reactor:
+```lua
+statusString, isActive, energyContained, releaseMode, releaseThreshold = reactor.state()
+```
+- statusString is a humanly readable status of the machine
+- isActive is true when reactor is producing energy
+- releaseMode and releaseThreshold are the current energy output configuration of the reactor
+
 
 # Scanner specific methods
 
