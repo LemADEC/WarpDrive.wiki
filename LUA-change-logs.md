@@ -61,5 +61,10 @@ Accelerator Controller | - | getParameters | Added
 Accelerator Controller | - | getParametersControlChannels | Added
 Accelerator Controller | - | parameter | Added
 Accelerator Controller | - | injectionPeriod | Added
+Enantiomorphic reactor core | active | enable | General consistency
+Enantiomorphic reactor core | - | state | Added
+Lift | active | enable | General consistency
+Lift | - | state | Added
 Radar | - | getResults | Added
+Radar | position | position | Extended
 Ship controller | - | getMaxJumpDistance | Added
