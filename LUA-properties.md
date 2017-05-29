@@ -66,9 +66,11 @@ Sets the current lift direction mode. In redstone mode, an active signal means '
 
 ## videoChannel
 Type: Number
-Range: -2^31 to 2^31-1
+Range: 0 to 268435455
 
 Set the video channel used to link blocks together. Keep it secret or your enemy may spy on your network!
+
+Previous to 1.3.31, range was unlimited (-2^31 to 2^31-1).
 
 
 ## dim_positive, dim_negative
