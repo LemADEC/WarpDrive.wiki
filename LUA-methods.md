@@ -15,6 +15,14 @@ x, y, z = xxx.position()
 ```
 - x, y, z are the block coordinates in the current dimension
 
+When used on a radar, you can also get the universal coordinates of the block.
+```lua
+x, y, z, celestialName, universalX, universalY, universalZ, galaxyName = xxx.position()
+```
+- x, y, z are the block coordinates in the current dimension
+- celestialName is the name of the celestial object you're in, or the dimension name if you're 'outside charted space'.
+- universalX/Y/Z are the block coordinates in the current galaxy, or in the current dimension if you're 'outside charted space'.
+
 
 ## version()
 Returns the mod version numbers.
