@@ -75,12 +75,22 @@ statusString, isActive, energyLevel, currentLayer, mined, mineCount = miner.stat
 
 For a laser tree farm:
 ```lua
-statusString, isActive, energyLevel, totalHarvested, harvested, harvestCount
+statusString, isActive, energyLevel, totalHarvested, harvested, harvestCount = farm.state()
 ```
 - statusString is a humanly readable status of the machine
 - isActive is true when scanning or mining is ongoing
 - totalHarvested is the number of items collected
 - harvested and harvestCount gives the progression of current harvest (in blocks)
+
+For a lift:
+```lua
+statusString, isActive, energyLevel, isValid, isEnabled, mode = lift.state()
+```
+- statusString is a humanly readable status of the machine
+- isActive is true when lift is ready to transfer entities
+- isValid is true when enough space is available above and below the lift
+- isEnabled is true when the lift operation is authorized
+- mode is the current computer control mode
 
 
 # Scanner specific methods
