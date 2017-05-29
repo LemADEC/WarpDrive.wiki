@@ -1,3 +1,13 @@
+# Cloaking core specific methods
+
+## isAssemblyValid
+Check if the current assembly is valid.
+```lua
+isValid = cloakingCore.isAssemblyValid()
+```
+- isValid is a boolean. It's true if and only if all the necessary Cloaking coil could be found.
+
+
 # Radar specific methods
 
 ## getResults
