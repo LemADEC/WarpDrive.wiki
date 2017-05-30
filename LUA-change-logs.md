@@ -61,6 +61,7 @@ Accelerator Controller | - | getParameters | Added
 Accelerator Controller | - | getParametersControlChannels | Added
 Accelerator Controller | - | parameter | Added
 Accelerator Controller | - | injectionPeriod | Added
+Cloaking core | isAssemblyValid | isAssemblyValid | Extended
 Enantiomorphic reactor core | active | enable | General consistency
 Enantiomorphic reactor core | - | state | Added
 Lift | active | enable | General consistency
