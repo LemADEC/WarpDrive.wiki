@@ -21,11 +21,11 @@ For each tier, the power requirement is function of the number of blocks cloaked
 Cloaking an area requires exactly 1 cloaking core and 12 cloaking coils, along with a computer and a steady power source.
 On each side of the core, you need to place 2 coils.  
 The first coil needs to be exactly 2 blocks away from the core (i.e. leaving 1 block in between the core and the coil), it's known as a channeling coil. Here's a picture of the 6 channeling coils around a core (glass is just for visual aid):  
-![image](https://cloud.githubusercontent.com/assets/4776032/25617472/cf012df2-2f42-11e7-8dea-7385d95b68e7.png)
+![Channeling coils](https://cloud.githubusercontent.com/assets/4776032/26600156/3ef40ef6-457b-11e7-83d0-7c4bbf297cc8.png)
 
 The second coil on each sides defines the cloaking area dimension. They are known as projecting coils. The actual cloaking area is in fact 5 blocks bigger then each projecting coil position.  
-Here's a picture of a full cloaking setup (glass is just for visual aid, lapis blocks are the first visible blocks when the cloak is enabled):  
-![image](https://cloud.githubusercontent.com/assets/4776032/25617968/2777246c-2f45-11e7-8674-6c853b4687f9.png)
+Here's a picture of a full cloaking setup (glass is just for visual aid, redstone blocks are inside the field, lapis blocks are the first visible blocks when the cloak is enabled):  
+![Full setup](https://cloud.githubusercontent.com/assets/4776032/26601301/acd6a524-457f-11e7-900b-e2198614545c.png)
 
 Right clicking the cloaking core or trying to start/enable cloaking will report the status of those 12 cloaking coils.
 
