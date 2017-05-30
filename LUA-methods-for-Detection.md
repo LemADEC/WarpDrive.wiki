@@ -3,9 +3,10 @@
 ## isAssemblyValid
 Check if the current assembly is valid.
 ```lua
-isValid = cloakingCore.isAssemblyValid()
+isValid, message = cloakingCore.isAssemblyValid()
 ```
 - isValid is a boolean. It's true if and only if all the necessary Cloaking coil could be found.
+- message is a string describing the system integrity.
 
 
 # Radar specific methods
