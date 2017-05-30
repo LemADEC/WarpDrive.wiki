@@ -24,7 +24,7 @@ You can redirect a program to an attached ComputerCraft monitor like so:
 ```lua
 monitor <connection side> <program to execute>
 ```
-where <connection side> is the monitor position relative to the computer (top, bottom, left, right, back).  
+where \<connection side> is the monitor position relative to the computer (top, bottom, left, right, back).  
 
 To learn more, check the mod wiki [here](http://www.computercraft.info/wiki/Main_Page) or simply type
 ```lua
