@@ -68,5 +68,6 @@
  \- [[for Energy|LUA methods for Energy]]  
  \- [[for Movement|LUA methods for Movement]]  
 \* [[LUA properties]]   
+ \- [[for Movement|LUA properties for Movement]]  
 \* [[LUA events]]   
 \* [[LUA change logs]]   
