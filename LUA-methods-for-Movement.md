@@ -1,5 +1,6 @@
 # Ship controller specific methods
 
+
 ## summon
 Summon a specific player
 Returns true if the arguments are correct.
@@ -10,7 +11,7 @@ success, namePlayer = shipController.summon(indexPlayer)
 - success is true if the arguments are correct. In the opposite, second return value is the error message
 - namePlayer is the name of the player that will be considered for summoning
 - player summoning will happen after the return from this call
-- player will be teleported in front or around of the ship core as of 1.3.20
+- player will be teleported in front or around of the ship core since 1.3.20
 
 
 ## summon_all
@@ -20,15 +21,7 @@ shipController.summon_all()
 ```
 - player summoning will happen after the return from this call
 - player will be teleported in front of the ship core as of 1.3.20
-- this method has been removed as of 1.3.31. You can just loop through attached players to get the same behavior.
-
-
-## jump
-Trigger the jump sequence based on previously set properties.
-```lua
-shipController.jump()
-```
-- remember to setup your parameters before triggering the jump, after that it's too late
+- this method has been removed as of 1.3.31. You can loop through attached players to get a similar behavior.
 
 
 ## getAttachedPlayers
@@ -56,8 +49,8 @@ Returns the x,y,z vector for the ship front.
 ```lua
 dx, dy, dz = shipController.getOrientation()
 ```
+- dx and dz are -1, 0 or +1 depending on ship controller position relative to ship core. They're nil is ship core wasn't detected
 - dy is always 0, obviously :)
-- dx and dz are -1, 0 or +1 depending on ship controller position relative to ship core
 
 
 ## getEnergyRequired
@@ -65,9 +58,16 @@ Returns energy required for jumping with current parameters
 ```lua
 shipController.command(...)
 shipController.movement(...)
-energyRequired = shipController.getEnergyRequired()
+success, energyRequired = shipController.getEnergyRequired()
 ```
-- the distance parameter was removed on 1.3.31
+- success is true if the arguments are correct. In the opposite, second return value is the error message
+- energyRequired is the estimated energy required for a single jump with current parameters. By default, it depends on the current position and mass of the ship.
+
+Previously to 1.3.31, the syntax was:
+```lua
+energyRequired = shipController.getEnergyRequired(distance)
+```
+
 
 ## isInSpace, isInHyperspace
 Type: Boolean
@@ -75,14 +75,27 @@ Type: Boolean
 Returns the status for the current ship position.
 
 
-## isAssemblyValid, isAttached
-Type: Boolean
-
-Reports if a ship core was found. Use it to confirm the ship is ready during boot time/chunk loading.
-isAttached() was renamed to isAssemblyValid() as of 1.3.31.
-
-
 ## getMaxJumpDistance
-Type: Integer
-
 Reports the maximum jump distance for current dimension and command.
+```lua
+shipController.command(...)
+shipController.movement(...)
+success, distance = shipController.getMaxJumpDistance()
+```
+- success is true if the arguments are correct. In the opposite, second return value is the error message
+- distance is the maximum movement of the ship in a single jump. It depends on the current position and mass of the ship.
+
+Previously to 1.3.31, the syntax was:
+```lua
+distance = shipController.getMaxJumpDistance()
+```
+
+
+## isAttached (deprecated)
+This was used to report if a ship core was found. Use it to confirm the ship is ready during boot time/chunk loading.
+isAttached() was replaced to isAssemblyValid() as of 1.3.31, allowing to get a status message.
+
+
+## jump (deprecated)
+This was used to trigger the jump sequence based on previously set properties.
+jump() was replaced by enable(true) as of 1.3.31, allowing to disable an ongoing command.
