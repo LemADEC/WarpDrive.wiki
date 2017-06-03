@@ -53,7 +53,7 @@ Ship controller | summonAll | summon_all | General consistency
 ## changed in 1.3.31
 Machines | Legacy API | Current equivalent | Comment
 ---- | ---- | ---- | ----
-Accelerator Control Point, Particles Injector | - | controlChannel | Added
+Accelerator Control Point | - | controlChannel | Added
 Accelerator Controller | - | getControlPoints | Added
 Accelerator Controller | - | getControlPointsCount | Added
 Accelerator Controller | - | getControlPoint | Added
@@ -66,6 +66,18 @@ Enantiomorphic reactor core | active | enable | General consistency
 Enantiomorphic reactor core | - | state | Added
 Lift | active | enable | General consistency
 Lift | - | state | Added
+Particles Injector | - | controlChannel | Added
 Radar | - | getResults | Added
 Radar | position | position | Extended
+Ship controller | getEnergyRequired | getEnergyRequired | Extended
 Ship controller | - | getMaxJumpDistance | Added
+Ship controller | isAttached | isAssemblyValid | General consistency
+Ship controller | mode | command | Accessibility
+Ship controller | jump | enable | General consistency
+Ship controller | getShipSize | getShipSize | Extended
+Ship controller | beaconFrequency | targetName | API simplification
+Ship controller | targetJumpgate | targetName | API simplification
+Ship controller | summon | command, targetName & enable | General consistency
+Ship controller | summon_all | command, targetName & enable | General consistency
+Ship controller | distance | - | Cleanup, see movement()
+Ship controller | direction | - | Cleanup, see movement()
