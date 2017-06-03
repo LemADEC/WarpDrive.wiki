@@ -1,29 +1,6 @@
 # Ship controller specific methods
 
 
-## summon
-Summon a specific player
-Returns true if the arguments are correct.
-```lua
-success, namePlayer = shipController.summon(indexPlayer)
-```
-- indexPlayer is a 0 based index in the array returned by getAttachedPlayers()
-- success is true if the arguments are correct. In the opposite, second return value is the error message
-- namePlayer is the name of the player that will be considered for summoning
-- player summoning will happen after the return from this call
-- player will be teleported in front or around of the ship core since 1.3.20
-
-
-## summon_all
-Summon all attached players back to the ship.
-```lua
-shipController.summon_all()
-```
-- player summoning will happen after the return from this call
-- player will be teleported in front of the ship core as of 1.3.20
-- this method has been removed as of 1.3.31. You can loop through attached players to get a similar behavior.
-
-
 ## getAttachedPlayers
 Returns the list of attached players.
 ```lua
@@ -99,3 +76,26 @@ isAttached() was replaced to isAssemblyValid() as of 1.3.31, allowing to get a s
 ## jump (deprecated)
 This was used to trigger the jump sequence based on previously set properties.
 jump() was replaced by enable(true) as of 1.3.31, allowing to disable an ongoing command.
+
+
+## summon (deprecated)
+Summon a specific player
+Returns true if the arguments are correct.
+```lua
+success, namePlayer = shipController.summon(indexPlayer)
+```
+- indexPlayer is a 0 based index in the array returned by getAttachedPlayers()
+- success is true if the arguments are correct. In the opposite, second return value is the error message
+- namePlayer is the name of the player that will be considered for summoning
+- player summoning will happen after the return from this call
+- player will be teleported in front or around of the ship core since 1.3.20
+
+
+## summon_all (deprecated)
+Summon all attached players back to the ship.
+```lua
+shipController.summon_all()
+```
+- player summoning will happen after the return from this call
+- player will be teleported in front of the ship core as of 1.3.20
+- this method has been removed as of 1.3.31. You can loop through attached players to get a similar behavior.
