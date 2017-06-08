@@ -159,7 +159,7 @@ By adding a Weapon controller to your wired network of Lasers and Laser camera, 
 
 For more information on Advanced Laser uses, check the following video
 
-[![WarpDrive Lasers](http://img.youtube.com/vi/O_8Ki8z-Jbc/0.jpg)](http://www.youtube.com/watch?v=O_8Ki8z-Jbc "WarpDrive lasers)!]
+![WarpDrive Lasers](http://img.youtube.com/vi/O_8Ki8z-Jbc/0.jpg)](http://www.youtube.com/watch?v=O_8Ki8z-Jbc "WarpDrive lasers)
 
 # More info
 for the laser battery/laser station you need:
