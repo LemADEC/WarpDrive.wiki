@@ -159,7 +159,7 @@ By adding a Weapon controller to your wired network of Lasers and Laser camera, 
 
 For more information on Advanced Laser uses, check the following video
 
-![WarpDrive Lasers](http://img.youtube.com/vi/O_8Ki8z-Jbc/0.jpg)](http://www.youtube.com/watch?v=O_8Ki8z-Jbc "WarpDrive lasers)
+[![WarpDrive Lasers](http://img.youtube.com/vi/O_8Ki8z-Jbc/0.jpg)](http://www.youtube.com/watch?v=O_8Ki8z-Jbc "WarpDrive lasers")
 
 # More info
 for the laser battery/laser station you need:
@@ -170,7 +170,7 @@ for the laser battery/laser station you need:
 - laser+camera
 - monitor
 (- tuning fork if you run into camera not detected by weapon controller bug)
-- modem (dont need modem for OC)
+- modem (don't need modem for OC)
 - networking cable (just a cable for OC)
 - laser mediums
 
@@ -181,5 +181,5 @@ for the laser battery/laser station you need:
 4. make a new battery and configure all lasers and set their frequency's
 5. configure the boosting lasers and the laser getting boosted
 6. make a laser station and set the battery
-7. if the camera doesnt get detected set "video channel" to 100 and right click the laser+camera with the tuning fork that sets beam frequency to 100
+7. if the camera doesn't get detected set "video channel" to 100 and right click the laser+camera with the tuning fork that sets beam frequency to 100
 8. enter the camera and enjoy!
