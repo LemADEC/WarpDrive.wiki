@@ -163,7 +163,7 @@ For more information on Advanced Laser uses, check the following video
 
 # More info
 for the laser battery/laser station you need:
--w eapon controller
+- weapon controller
 - advanced computer from CC (just computer from OC)
 - rf or eu power source
 - laser
