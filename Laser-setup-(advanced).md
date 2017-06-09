@@ -174,7 +174,7 @@ for the laser battery/laser station you need:
 - networking cable (just a cable for OC)
 - laser mediums
 
-#Config
+# Config
 1. place down the lasers and mediums with modems on them and cables towards the computer and weapon controller
 2. open the computer
 3. press 1 for laser batteries (if im correct)
