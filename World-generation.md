@@ -12,7 +12,8 @@ While travelling through space, many smaller structures can be found, including:
 - asteroids
 - gas clouds
 - planetoids of various size and type
-- derelicts
+- derelicts  
+
 Most of those are generating randomly, or through the /generate admin command.  
 
 ![Derelict](https://cloud.githubusercontent.com/assets/4776032/25555358/0d5bd12a-2ce5-11e7-981f-5b1de25dcbac.png)
@@ -33,11 +34,13 @@ Needless to say, you don't want to stand near a star, especially outside your sh
 
 ![Giant red star](https://cloud.githubusercontent.com/assets/4776032/25555351/a03c3d96-2ce4-11e7-8322-e75b8352dcdb.png)
 
-# Planets and dimensions
+# Planets
 Large structures like planets can be orbited and, in most cases you can even land with your ship on it.  
 Due to fuel costs, only smaller ships (up to 1200 m³) are used when landing or exploring planets.  
 
 Some celestial objects are too dangerous to be explored: you can see and orbit them, but landing isn't option. Those are known a dimensionless planets.  
+
+![Distant planets as seen from space](https://user-images.githubusercontent.com/4776032/29250211-be2973ca-803e-11e7-9ea7-58c04f7f77f5.png)
 
 # Hyperspace
 Solar systems are excessively large for us humans. Space travelling is greatly accelerated when using hyperspace, an alternate dimension reachable by the largest ships (more than 3000 m³).  
