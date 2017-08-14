@@ -18,6 +18,12 @@ Depending on its frequency, the force field color will change, along with its la
 
 Beam frequency is set through tuning forks. To fine tune your beam frequency, you will need to attach a ComputerCraft or OpenComputers router and wire it to a computer.
 
+# Tiers
+
+Relays exists in different tiers and can be used with projector independently of their relative tiers. 
+
+Higher tier relays have stronger effect from their mounted upgrade, applying this bonus to all connected projectors.
+
 # Usage
 
 Simply right click a relay with an upgrade in hand to apply it.
