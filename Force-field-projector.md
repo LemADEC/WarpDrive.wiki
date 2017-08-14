@@ -7,11 +7,11 @@ At the heart, force field is shaped by Force field projector holding 1 or 2 Elec
 
 The first Electromagnetic projector was installed in a tritium mine on the 5th moon of Klapson II. Protecting the site from meteor showers, it allowed the use of open sky mining, hence drastically reducing operation costs. It didn't take long for its creator, Phlem'WYOM, to create a more portable version to mount aboard ships. It quickly became a standard ordinance on all ships, making the fortune of its parent company, the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
-Many upgrades exists to customize your Force fields. Upgrade effets depends on the projector or relay tier.
+Many upgrades exists to customize your Force fields.
 
-Double sided projectors requires 2 Electromagnetic projectors and 2 Shape items. They are slightly faster and more energy efficients, hence in most cases, they're preferred to single sided projectors.
+Double sided projectors requires 2 Electromagnetic projectors and 2 Shape items. They are slightly faster and more energy efficient, hence in most cases, they're preferred to single sided projectors.
 
-Force field is produced from energy (wip: ionized dust), stored in the projector itself (wip). Higher tier provides bigger energy/ionized dust storage.
+Force field is produced from energy (wip: ionized dust), stored in the projector itself (wip).
 
 # Beam frequency
 
@@ -35,6 +35,13 @@ Translation and rotation values are adjusted using a computer from ComputerCraft
 When rotating your shape, you might want to consider adding a few thickness upgrades too.
 
 For bigger ships, you can increase the range using the related Range upgrade.
+
+# Tiers
+
+Force field tier is defined by the related projector tier; it'll increase its durability and explosion resistance.
+When it's damaged, a force field downgrade to a lower tier until it disappears.
+
+Higher tier projectors can hold more energy and have stronger effect from directly mounted upgrades.
 
 # Usage
 
