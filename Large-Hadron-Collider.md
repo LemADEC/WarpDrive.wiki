@@ -1,9 +1,9 @@
 # Introduction
 
-Particle accelerators were used initially to study the laws of physics, medical applications and energy production. Over time, we've become very efficient at building them and using them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
+Particle accelerators were used initially to study the laws of physics, for medical applications and energy production. Over time, we've become very efficient at building them and using them to produce raw materials for constructs. Nowadays, they're mostly used in 'Defence' systems by the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
 A Large Hadron Collider (LHC) setup typically requires several accelerator stages and lots of space to reach its full potential.
-Provided you've enough energy for it, you can transmute scrap resources into various matter and antimatter particles with numerous applications (wip).
+Provided you've enough energy for it, you can transmute scrap resources into various matter and antimatter particles with numerous applications.
 
 Here's an example of the smallest possible LHC setup:  
 ![LHC minimum size](https://cloud.githubusercontent.com/assets/4776032/25555498/395b6c56-2ce8-11e7-8894-dee61675dfc8.png)
@@ -23,7 +23,7 @@ Cooling is very important for proper operation of accelerators. Due to the extre
 
 Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one 'Subspace capacitor', supporting a lot of different energy production units.
 
-The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite opposite directions. This can be from 2 linear accelerators, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
+The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite directions. This can be from 2 linear accelerators, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
 
 
 # Void shell
@@ -107,7 +107,7 @@ This is where you can start/stop accelerators and adjust their nodes.
 
 # Accelerator injector
 
-An [[Particles Injector]] will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
+A [[Particles Injector]] will use connected inventories for input materials and inject them as particle bunches in the connected Void shell.
 
 An injector is controlled remotely from the Accelerator controller through its unique control channel.
 
