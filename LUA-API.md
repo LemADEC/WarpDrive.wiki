@@ -40,7 +40,7 @@ warpdriveWeaponController (no API)
 ```
 
 # Functional methods
-The following table gives you which method is available for each block. You may refer to the [LUA methods page](LUA methods) for details.
+The following table gives you which method is available for each block. You may refer to the [[LUA methods page|LUA methods]] for details.
 
 Functional methods | Description | Machines
 ---- | ---- | ---- 
@@ -66,7 +66,7 @@ _fileName*_ | Return the schematic filename | Scanner
 _deploy*_ | Build a ship from a schematic | Scanner
 
 # Get/set methods (pseudo-properties)
-The following table gives you which property get/set methods are available for each block. You may refer to the [LUA properties page](LUA properties) for details.
+The following table gives you which property get/set methods are available for each block. You may refer to the [[LUA properties page|LUA properties]] for details.
 
 Get/set method | Type | Default value | Range | Machines
 ---- | ---- | ---- | ---- | ---- 
