@@ -10,7 +10,7 @@ When orbiting a planet, a radar can also detect objects in that planet, from spa
 
 When flying or landed on a planet, you can detect objects in space and on that planet.
 
-Objects can hide themselves by absorbing the ping energy instead of reflecting it, this is typically done with a [Warp field isolation block](Warp field isolation block).
+Objects can hide themselves by absorbing the ping energy instead of reflecting it, this is typically done with a [[Warp field isolation block|Warp field isolation block]].
 
 # Usage
 A radar needs power and a computer to operate. For power, any EU or RF power source is accepted. With ComputerCraft, an Advanced computer is required. With OpenComputer's, any computer will work.
@@ -26,6 +26,11 @@ ping 500
 ```lua
 scan
 ```
+
+# Universal coordinates
+Radar can get echo from other dimensions, hence it's using universal coordinates which are defined relative to hyperspace. In other words, for a given echo, universal coordinates are always the same whatever your current dimension is.  
+The X/Z coordinates are taken from hyperspace.  
+The Y coordinate gives you the dimension type: 0 to 255 is for planet, 256 to 511 is for space, and 512 to 767 is for hyperspace.
 
 # History
 As of 1.3.x, ship cores and radars can be detected up to 10k radius.
