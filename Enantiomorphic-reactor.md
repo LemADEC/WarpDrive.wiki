@@ -33,11 +33,11 @@ Every 20 ticks, a "reactorPulse" event happens and gives the current outputRate.
 
 There's also a "reactorActivation" and a "reactorDeactivation" events when actually changing state. Those 2 events have no parameters.
 
+![Reactor using EIO and OC, main view](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_front.png)
+![Reactor using EIO and OC, wiring](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_back.png)
+
 # Credits
 The Enantiomorphic reactor was originally created and textured by Darkholmetenk, code and equation were finalized by LemADEC for WarpDrive 1.2.7.0.  
 The name is a reference to Elder scroll.
 
 Original LUA controller script was created by LemADEC for WarpDrive 1.2.7.0.
-
-![Reactor using EIO and OC, main view](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_front.png)
-![Reactor using EIO and OC, wiring](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/EnanReactor_EIO_OC_back.png)
