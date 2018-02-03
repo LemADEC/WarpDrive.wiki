@@ -2,8 +2,8 @@
 
 
 ## dim_positive, dim_negative
-Type: 3 Numbers
-Range: 0 to 1024
+Type: 3 Numbers  
+Range: 0 to 1024  
 
 Those are ship dimensions on each axis. Ship core counts as 0, first block out as 1. Ship controller is front.
 dim_positive sets Front, Right, Up dimensions.
@@ -11,9 +11,9 @@ dim_negative sets Back, Left, Down dimensions.
 
 
 ## command
-Type: String
-Range: "OFFLINE", "IDLE", "MANUAL", "SUMMON", "HYPERDRIVE", "GATE", "MAINTENANCE"
-
+Type: String  
+Range: "OFFLINE", "IDLE", "MANUAL", "SUMMON", "HYPERDRIVE", "GATE", "MAINTENANCE"  
+ 
 Set the current mode for the ship core. You'll need to call 'enable(true)' to actually start anything.
 "OFFLINE" disable the core, allowing intersecting ships to move around.  
 "IDLE" is just that.  
@@ -25,39 +25,39 @@ Set the current mode for the ship core. You'll need to call 'enable(true)' to ac
 
 
 ## shipName, coreFrequency
-Type: String
-Range: (no specific constrains)
+Type: String  
+Range: (no specific constrains)  
 
 Name of this ship as reported in logs and to other players.
 coreFrequency was replaced by shipName as of 1.3.31.
 
 
 ## targetName, targetJumpgate
-Type: String
-Range: (any valid jumpgate, player or beacon name)
+Type: String  
+Range: (any valid jumpgate, player or beacon name)  
 
 Name of the target jumpgate, player or beacon affected by current command.
 targetJumpgate was replaced by targetName as of 1.3.31.
 
 
 ## movement
-Type: 3 Numbers
-Range: -2^31 to 2^31-1
+Type: 3 Numbers  
+Range: -2^31 to 2^31-1  
 
 Movement along Front, Up, and Right axis.
 0 means no movement on that axis. Negative means you're going backward.
 
 
 ## rotationSteps
-Type: Number
-Range: 0 to 3
+Type: Number  
+Range: 0 to 3  
 
 Number of 90 deg rotations to the right of the ship. 0 means no rotation.
 
 
 ## beaconFrequency (deprecated)
-Type: String
-Range: (no specific constrains)
+Type: String  
+Range: (no specific constrains)  
 
 Name of the beacon for this ship core if another ship tries to reach it in BEACON mode.
 The shipCore can no longer be used as beacon as of 1.3.31.
@@ -69,8 +69,8 @@ Those properties are obsolete. They were used to move your ship in BASIC and LON
 
 
 ## mode (deprecated)
-Type: Number
-Range: 0 to 6
+Type: Number  
+Range: 0 to 6  
 
 Set the current mode for the ship core. You'll need to call 'jump' to actually start anything.
 IDLE(0) is just that.  
