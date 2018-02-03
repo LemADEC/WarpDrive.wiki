@@ -81,3 +81,8 @@ Ship controller | summon | command, targetName & enable | General consistency
 Ship controller | summon_all | command, targetName & enable | General consistency
 Ship controller | distance | - | Cleanup, see movement()
 Ship controller | direction | - | Cleanup, see movement()
+
+## changed in 1.3.37
+Machines | Legacy API | Current equivalent | Comment
+---- | ---- | ---- | ---- 
+Enantiomorphic reactor core | - | instabilityTarget, stabilizerEnergy | Integrated reactor control
