@@ -3,7 +3,7 @@ Accelerator Controller is the heart of your [[Large Hadron Collider]] setup. Thi
 
 # Placement
 An Accelerator Controller are placed directly next to an [[Electromagnet]] or a [[Void Shell]].  
-When placed at an invalid position or against an excessively wrong setup, the Accelerator Controller will remains offline with a dimmed color. This happens typically when another Accelerator Controller already connects to the same Large Hadron Collider, or the latest no [[Chillers|Chiller]] nor [[Subspace Capacitor]] could be detected.
+When placed at an invalid position or against an excessively wrong setup, the Accelerator Controller will remains offline with a dimmed color. This happens typically when another Accelerator Controller already connects to the same Large Hadron Collider, or critical parts are missing (no [[Chillers|Chiller]] nor [[Subspace Capacitor]] could be detected).
 
 It's strongly advised to place the Subspace Capacitors close the controller to avoid power lost while moving away from your base.
 
