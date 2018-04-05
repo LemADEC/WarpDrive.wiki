@@ -31,4 +31,12 @@ Remote location
 
 Name 
 
+# Upgrades
+Adding up to 8 Ender Crystals to the core will increase the maximum range, up to 100% farther.
+
+Adding up to 8 Capacitive Crystals to the core will increase the energy storage, up to 400% more.  
+
+Adding up to 2 Emerald Crystals to the core will increase the locking speed, up to 50% faster.
+
 # Tips and tricks
+Remote upgrades are also accounted for when transporting between 2 transporter rooms.  
