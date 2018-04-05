@@ -7,7 +7,6 @@ Teleportation requires an advanced setup frequently referred as a 'Transporter r
 While the simplest configuration only transports one person at a time, provided with enough room and energy, many entities can be moved together, at once.
 
 # General principles
-
 Transportation technology is based on Kelaptron flux beams: an entity is scanned at one end of the beam, then rebuilt at the other end when energized. Those fluxes exist beyond the 5th dimension, making them extremely difficult to work with. Notably, it takes time to acquire and lock them on a remote location. When attuned to the same beam frequency, a Kelaptron flux beam will pass through force field blocks. However, unbreakable blocks like bedrock remain impermeable to it.  
 
 # Transporter Core
@@ -23,6 +22,19 @@ Once the beam is locked, it can be hold in place until entities are ready to be 
 
 Lock strength is measured in percent, 100 is your target. Exceeding it gives you some safety but it can quickly become a massive loss of energy. Insufficient lock strength may work, but when it doesn't the beam may collapse with catastrophic effects on transported entities (read: lucky ones will die quickly to it).  
 
+# Remote location
+Remote location aren't limited to the same dimension. It's possible to transport to/from a planet to its orbit. Ship captains likes to drop their scout team on a planet by transporter before actually moving the ship down. A boarding party can also be sent aboard that way, provided you've good coordinates...  
+
+Remote location can defined by:
+- entering direct universal coordinates (x y z). Warning: those are different from your world coordinates.
+- entering a player name while he has a [[Transporter Beacon]] in his hands.
+- placing a [[Transporter Beacon]] at the remote location.
+- using a [[Transporter Beacon]] on the local [[Transporter Core]].
+
+# Transporter Beacon
+Transporter Beacon can be attached to a [[Transporter Core]] by sneak-right clicking it. Once this is done, you can place the beacon to initiate transfer to that transporter, leaving the beacon behind. Doing so will also boost the lock allowing faster extraction.  
+Alternately, you can right click another [[Transporter Core]] to register the previous transporter as a remote location.  
+
 # Required blocks
 A transporter room requires:
 - exactly 1 [[Transporter Core]] with a connected computer (ComputerCraft or OpenComputers).
@@ -32,5 +44,6 @@ A transporter room requires:
 - a remote location to transport to/from.
 
 # Tips and tricks
-Due to matter/energy conservation law, entity transportation happens in both direction at the same time.  
+Due to matter/energy conservation law, transportation happens in both direction at the same time.  
 Human eyes hardly see beyond the 3rd dimension, as such, the Kelaptron flux beams are invisible to us.  
+Transporter will transport nearly any kind of entities, remember to clear both local and remote locations before energizing!  
