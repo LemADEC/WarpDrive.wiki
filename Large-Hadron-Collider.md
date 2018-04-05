@@ -14,7 +14,7 @@ The first LHC was built on Earth, a long time ago. While the technology has grea
 
 Due to the extreme energy levels reached, different technologies are used for the different acceleration stages:
 - The initial 'Normal' accelerator is used for ionization and initial acceleration up to 80% of the speed of light. 
-- Intermediary 'Advanced' accelerators can further increased the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
+- Intermediary 'Advanced' accelerators can further increase the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
 - Final 'Superior' ring is the actual LHC, increasing particles energy up to 50 TeV nowadays.
 
 An 'Injector' is used to insert particles at initial low speed. To avoid friction on their trajectory, particles are encased in 'Void shells', allowing them to reach extreme speeds. Their trajectory, acceleration and focusing are controlled through the main 'Electromagnets' (*) placed right around the 'Void shells'. Adding 'Electromagnets' of higher or lower tiers will change particles trajectories and transfer them between accelerators through 'Accelerator output' and 'Accelerator input' nodes. Once the target speed is reached, particles are deviated into a collision course in a 'Collider' node.
