@@ -1,5 +1,7 @@
+Warning: this page applies to the legacy Transporter system, up to version 1.3.36.
+
 # Introduction
-Instead of doing spacewalks or getting your ship very close to the ground/a space body, you can teleport there!
+Instead of doing spacewalks or getting your ship very close to the ground/a space body, you can teleport there!  
 Note: If relative coordinates enabled in config, enter relative coordinates.
 
 # What you'll need
