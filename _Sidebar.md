@@ -50,7 +50,11 @@
 
 **Movement**  
 \* [[Lift]]   
-\* [[Transporters|Transporter]]   
+\* [[Transporter Room]]   
+\* [[Transporter Core]]   
+\* [[Transporter Scanner]]   
+\* [[Transporter Containment]]   
+\* [[Transporter Beacon]]   
 
 **Protection**  
 \* [[Hull]]  
