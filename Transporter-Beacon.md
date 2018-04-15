@@ -1,7 +1,7 @@
 Warning: this page applies to an upcoming change in the mod, not publicly available (yet).
 
 # Introduction
-A Transporter Beacon has many uses, all related to [[Transporter Room]] setup(s). Safe exploration in unknown territory usually start by having a Transporter Beacon in your backpack for rapid extraction.  
+The Transporter Beacon has many uses, all related to the [[Transporter Room]] setup(s). Safe exploration in unknown territories usually start by having a Transporter Beacon in your backpack for rapid extraction.  
 
 A Transporter Beacon requires energy to operate, as shown in its durability bar. Energy is consumed while the beacon is held in hand or placed in the world. Once its energy has been depleted, the beacon will have no effect. You can recharge it using any RF or EU power source.  
 
