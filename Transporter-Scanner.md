@@ -18,4 +18,4 @@ A Transporter Scanner is only used through its [[Transporter Core]].
 
 # Tips and tricks
 There's no wire connection required between Transporter scanners and their Transporter Core.  
-While a scanner is a (relatively) safe place, your remote location be inside magma or the enemy reactor chamber.  
+While a scanner is a (relatively) safe place, your remote location might be inside magma or the enemy reactor chamber.  
