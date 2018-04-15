@@ -23,7 +23,7 @@ When Beam Frequency isn't defined, the core remains dimmed.
 A Transporter Core is produced from 1 HV Machine casing, 1 Emerald crystal, 1 Capacitive crystal, 1 Diamond crystal, 1 Power interface and 1 Computer interface.  
 
 # Usage
-You can define a remote location through coordinates. It can in the same dimension 
+You can define a remote location through coordinates. It can be in the same dimension or a planet while you're in its orbit, or right above your current planet.
 
 # Parameters
 Remote location
