@@ -1,7 +1,7 @@
 Warning: this page applies to an upcoming change in the mod, not publicly available (yet).
 
 # Introduction
-Transporter Containment are used to project a containment field around a scanner.  
+Transporter Containments are used to project a containment field around a scanner.  
 
 # Placement
 Transporter Containments are placed on the ground right next to a [[Transporter Scanner]], attached by a side or corner.  
