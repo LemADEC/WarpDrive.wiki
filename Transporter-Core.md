@@ -11,11 +11,12 @@ Each Transporter Core block has an adjustable beam frequency from 1 to 65000, in
 Beam frequency is set through tuning forks. To fine tune your beam frequency, you will need to attach a ComputerCraft or OpenComputers router and wire it to a computer.
 
 # Placement
-Transporter Core can be placed up to 8 blocks away along X/Z axis from the closest [[Transporter Scanner]]. The core can be right below or up to 2 blocks above a [[Transporter Scanner]].  
+A Transporter Core can be placed up to 8 blocks away along X/Z axis from all its [[Transporter Scanners|Transporter Scanner]].  
+A core can be placed up to 1 block below or 3 blocks above along the Y axis from all its [[Transporter Scanners|Transporter Scanner]].  
 
 Energy needs to be provided for its operation. This can be done from any side.  
 
-Computer needs to be connected for controls and user interface. This can be done from any side.  
+A ComputerCraft or OpenComputers computer needs to be connected for controls and user interface. This can be done from any side.  
 
 When Beam Frequency isn't defined, the core remains dimmed.  
 
