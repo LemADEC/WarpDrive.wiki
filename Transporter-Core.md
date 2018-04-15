@@ -6,9 +6,8 @@ Transporter Core is central to a [[Transporter Room]]. This is where the room is
 # Beam frequency
 Each Transporter Core block has an adjustable beam frequency from 1 to 65000, included. Default beam frequency is 0, which is invalid.
 
-Force field blocks will prevent transportation through them unless they share the same frequency as the Transporter Core. 
+[[Force field blocks|Force field projector]] will prevent transportation through them unless they share the same frequency as the Transporter Core. 
  
-
 Beam frequency is set through tuning forks. To fine tune your beam frequency, you will need to attach a ComputerCraft or OpenComputers router and wire it to a computer.
 
 # Placement
