@@ -47,10 +47,10 @@ When going long distance or without any player manning the user interface, you c
 First, you need to assign you target by right clicking your [[Transporter Beacon]] on the target Transporter Core. The room name and signature will appear in the beacon tooltip.  
 
 Later on, when you need to transport back to that room, you can place your [[Transporter Beacon]] on the ground. As long as it's powered, it'll take control of the Transporter Core to:
-- acquire a lock with a minimum factor of 400%,
-- energize when reaching 85% strength.
-Once transport has happened, the beacon disable itself. Break and place it again to reactive it.
-As long as the Transporter Core is enabled, a placed [[Transporter Beacon]] will always take priority over local controls.  
+- acquire a lock with a minimum factor of 400%,  
+- energize when reaching 85% strength.  
+
+Once transport has happened, the beacon disable itself. Break and place it again to reactive it.  
 
 # Upgrades
 Adding up to 8 Ender Crystals to the core will increase the maximum range, up to 100% farther.
