@@ -10,3 +10,5 @@
 
 ### To Run
 * ComputerCraft or OpenComputers or both
+* CoFH Core to enable RF power
+* IC2 to enable EU power
