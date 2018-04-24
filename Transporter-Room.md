@@ -1,5 +1,3 @@
-Warning: this page applies to an upcoming change in the mod, not publicly available (yet).
-
 # Introduction
 While ships can get you long distances, sometime it seems a bit overkill for just a few humans to travel short distances. For that, the Transporter was dreamed of for many generations, and finally came to life quite recently, thanks to the [Wyom Weapons Megacorp](http://worldwarminecraft.net).
 
@@ -46,4 +44,4 @@ A transporter room requires:
 # Tips and tricks
 Due to matter/energy conservation law, transportation happens in both direction at the same time.  
 Human eyes hardly see beyond the 3rd dimension, as such, the Kelaptron flux beams are invisible to us.  
-Transporter will transport nearly any kind of entities, remember to clear both local and remote locations before energizing!  
+A transporter room support nearly any kind of entities, remember to clear both local and remote locations before energizing!  
