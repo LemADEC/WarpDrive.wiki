@@ -1,5 +1,3 @@
-Warning: this page applies to an upcoming change in the mod, not publicly available (yet).
-
 # Introduction
 Transporter Containments are used to project a containment field around a scanner.  
 
