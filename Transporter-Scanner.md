@@ -1,5 +1,3 @@
-Warning: this page applies to an upcoming change in the mod, not publicly available (yet).
-
 # Introduction
 Each Transporter Scanner is an anchor for a Kelaptron flux beam in a [[Transporter Room]] setup. You need one scanner for each entity during a transfer. If too many entities are in the containment field, random ones will be selected by the [[Transporter Core]] when energizing.  
 
