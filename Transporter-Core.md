@@ -61,3 +61,4 @@ Adding up to 2 Emerald Crystals to the core will increase the locking speed, up 
 
 # Tips and tricks
 Remote upgrades are also accounted for when transporting between 2 transporter rooms.  
+Renaming the transporter room will also change its signature, effectively disconnecting all linked beacons and rooms.  
