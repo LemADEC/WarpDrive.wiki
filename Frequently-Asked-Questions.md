@@ -3,16 +3,46 @@
 ## Why is hyperspace red?
 As explained by Cr0s, in Babylon5, hyperspace is red ![Babylon 5 hyperspace](http://media.moddb.com/images/mods/1/12/11276/ss00101.jpg)
 (this picture is actually from a Babylon 5 mod for the game Homeworld 2)
+Since version 1.3.34, you can customize sky rendering including hyperspace color to match your modpack look and feel.  
+
+## Why is my reactor explosion going through bedrock?
+The Enantiomorphic reactors are based on matter/antimatter reaction. Letting antimatter loose in the world will consume any block, including bedrock.  
+
+## How can I customize my ship scripts?
+Refer to [[Programmable-blocks]] page.
+
+## Why is block X an anchor block?
+By default, anchor blocks are either creative, unbreakable or non-supported blocks. Ask your modpack author for details.  
+
+
+# Modpack support
+
+## How can I add more planets?
+Any mod adding new dimension can be used to add planets, simply modify the celestialObjects-*.xml file to your liking.
+
+## What are those XML files?
+XML is a file text format designed to store and transport data for both human and machine use. There's many tutorials available, a good one is available on [[W3C schools|https://www.w3schools.com/xml]].  
+
+## How to modify XML files?
+XML files can be edited with any text editor. We strongly advise to use an XML validating editor to save you from common syntax errors before restarting the game.  
+You can check for XML Notepad, XMLCopy editor or emacs, among many more. Most development editors also include XML validation support, we recommend the free Community Edition of [[IntelliJ IDEA|https://www.jetbrains.com/idea/]].  
+
+## How to test my configuration files?
+You can reload the configuration at any time using the ```/wreload``` command. This allows you to quickly test your changes without having to reboot the game.
+
+## Do I need the same configuration on client and server?
+Whenever a player connects to the server or change dimension, the server will re-synchronize its configuration with the client. So no, in most cases, you don't need to update your client when adding new planets or changing the dictionary. However, adding new Space or Hyperspace dimensions might require an client update.  
+
 
 # Ship and space stations
 ## What's the ship shown on Cr0s forum?
 Here are some picture of Cr0s ship, as you can find on his forum and tweeter pages:
 ![ship sideview](http://i.imgur.com/T0Wbfna.png)
 ![ship at angle](http://i.imgur.com/t8r0xzP.png.png)
-![ship from back](http://keepergames.ru/uploads/posts/2014-02/1393102093_nz96f3q.png)
+![ship from back](http://test.voidswrath.com/wp-content/uploads/1393102093_nz96f3q.png)
 
 There's also a few laser cannon design from Cr0s:
-![Laser cannon](http://keepergames.ru/uploads/posts/2014-02/1393102121_ahbkoo1.png)
+![Laser cannon](http://test.voidswrath.com/wp-content/uploads/1393102121_ahbkoo1.png)
 
 ## How can I build my mining ship?
 Here's a mining ship from an older version of the mod using IndustrialCraft 2 and Applied Energistics:
@@ -28,6 +58,7 @@ As found in the original forum thread ([source](http://www.minecraftforum.net/fo
 ## Space station by Novalar
 Novalar share his space station design wip
 ![Space station](http://media-minecraftforum.cursecdn.com/attachments/18/99/635424762173506702.png)
+
 
 # History & credits
 This were you can find older medias on the WarpDrive mod.
