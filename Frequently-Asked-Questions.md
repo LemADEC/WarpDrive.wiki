@@ -14,6 +14,14 @@ Refer to [[Programmable-blocks]] page.
 ## Why is block X an anchor block?
 By default, anchor blocks are either creative, unbreakable or non-supported blocks. Ask your modpack author for details.  
 
+## How to visit dimension X?
+In survival, you need a ship to land on a plant from it's orbit, take off to space, or reach hyperspace.  
+In creative, you can use the ```/space``` command to teleport yourself or a player between dimensions.  
+
+## How to make a space lift?
+In survival, you need a Transporter room.  
+In creative, you can use a command with the ```/space``` command.  
+
 
 # Modpack support
 
@@ -30,8 +38,48 @@ You can check for XML Notepad, XMLCopy editor or emacs, among many more. Most de
 ## How to test my configuration files?
 You can reload the configuration at any time using the ```/wreload``` command. This allows you to quickly test your changes without having to reboot the game.
 
+## Is mod X supported?
+Basic decoration mods are usually directly supported. For more advanced tech or magic mods, refer to the mod change logs for a full list. Worst case, your ship schematic is saved prior to each jump so you can restore it.  
+
+## Can you add rotation support for mod X?
+Sure, you'll have to open a support ticket and provide us with a reference ship design including all possible blocks with their different variations of the mod.  
+
+## Can you add breathing support for armor X?
+You can enable breathing with any helmet of your liking through the mod's dictionary configuration.  
+Simply type ```/wreload``` to apply the change without restarting your game.  
+
+## Entity X is not spawning in space? Entity is dying in space?
+Living entities needs air to breath by default. For android and machine, you can disable the breathing requirement in the mod's dictionary configuration.  
+Alternately, you can give them a breathing helmet. Only players requires air tanks and a full armor.  
+
+# Server support
+
 ## Do I need the same configuration on client and server?
 Whenever a player connects to the server or change dimension, the server will re-synchronize its configuration with the client. So no, in most cases, you don't need to update your client when adding new planets or changing the dictionary. However, adding new Space or Hyperspace dimensions might require an client update.  
+
+## A player lost their ship, where can I find it?
+You use the ```/wfind``` command to find ships by full or partial name.  
+Assuming player used their bed aboard the ship, you can try the experimental ```/wbed``` command to teleport them back to it. Bed locations are saved per dimension, so remember to switch dimension first with ```/space```.  
+
+## My ship is corrupted, can I fix it?
+Ships are saved before each jump in the warpDrive_schematics/auto folder with the ship name and date.  
+If your ship got corrupted for whatever reason (missing chunk, emptied chest, etc.), you can restore such schematic using a WarpDrive Ship scanner.  
+
+## How can I restore a ship from schematic?
+Copy the schematic into warpDrive_schematics folder. Use a simple name for it, like 'restore.schematic'.  
+* place a Ship scanner with a computer below it
+* open the computer and type ```lua``` to open the console
+* with ComputerCraft, type ```peripheral.call("top", "deploy", <shipName>, <x>, <y>, <z>, <rotation>)```
+* with OpenComputers, type ```component.warpdriveShipScanner.deploy(<shipName>, <x>, <y>, <z>, <rotation>)```
+- shipName is the schematic file name without extension. For example: "restore"
+- x, y, z are relative coordinates to the ship scanner. For example: 0, 50, 0
+- rotation is the number of 90 deg rotations to the left. For example: 0
+
+## How can I use a ship token?
+For single player, you can use the /generate ship command.  
+For multiplayer, you can assigns schematics to ship tokens by saving them in the warpDrive_schematics under the token name. For example, token 45 will use the 45.schematic file.  
+It's recommended to put a fresh computer on the ship before saving its schematic for a token. This will encourage its new owner to change its name.  
+To make a ship builder, place a ship scanner then restore a ship with it using the deploy command.  
 
 
 # Ship and space stations
