@@ -18,7 +18,7 @@ Set the current mode for the ship core. You'll need to call 'enable(true)' to ac
 "OFFLINE" disable the core, allowing intersecting ships to move around.  
 "IDLE" is just that.  
 "MANUAL" jump the ship manually (moving x blocks on Front/Right/Up axis, and rotation).  
-"SUMMON" teleport a nearby crew member aboard. Use the targetName property to define the player name.
+"SUMMON" teleport a nearby crew member aboard. Use the targetName property to define the player name.  
 "HYPERDRIVE" control the warp field to transition in and out of hyperspace.  
 "GATE" activate a jumpgate. Use the targetName property to define the target jumpgate name.
 "MAINTENANCE" is the same as IDLE (for now).
