@@ -6,10 +6,10 @@ They'll passively absorb the energy wave from the [Radar](Radar), provided you'v
 ![Warp core with full isolation](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/wiki/Isolation_max.png)
 
 # Detection probability
-You need at least 5 Warp-field isolation blocks to get an initial probability of being invisible.
+You need at least 2 Warp-field isolation blocks to get an initial probability of being invisible.
 The more isolation blocks you'll place, the more chance your core will be hidden.
 
-To be completely invisible from a radar, you'll need 60 isolation blocks: 24 on ground floor, 24 on top floor and 12 for the 4 columns.
+To be completely invisible from a radar, you'll need 16 isolation blocks.
 
 # Usage
 All isolation blocks needs to be within 3 blocks around the core top face. They do not require power to operate.
