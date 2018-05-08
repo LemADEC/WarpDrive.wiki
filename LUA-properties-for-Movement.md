@@ -83,6 +83,7 @@ GATE_JUMP(6) uses a jumpgate to transition in and out of hyperspace.
 
 This was replaced with the command() property as of 1.3.31.
 
+
 # Transporter core specific properties
 
 
@@ -125,24 +126,9 @@ Set the energy factor applied during locking and energizing. Increase the factor
 An emergency beacon will force a mini locking strength of 400 %.  
 
 
-## getLockStrength
-Type: Number  
-Range: 0.0 to 2.0  
- 
-Return the current lock strength.  
-
-
-## getEnergyRequired
-Type: 2 Numbers  
-Range: strictly positive  
- 
-Return the acquisition and energizing energy required per tick.  
-
-
 ## energize
 Type: Boolean  
 Range: true, false  
  
 Set the energizing request to the transporter room. Assuming the core is enabled, this will start energizing using the current locking strength.  
 An emergency beacon will force the energizing request, then disable it once at least one entity was transferred.  
-
