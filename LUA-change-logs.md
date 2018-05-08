@@ -82,7 +82,20 @@ Ship controller | summon_all | command, targetName & enable | General consistenc
 Ship controller | distance | - | Cleanup, see movement()
 Ship controller | direction | - | Cleanup, see movement()
 
-## changed in 1.3.37
+## changed in 1.3.39
 Machines | Legacy API | Updated API | Comment
 ---- | ---- | ---- | ---- 
 Enantiomorphic reactor core | - | instabilityTarget, stabilizerEnergy | Integrated reactor control
+Transporter beacon | -  | enable | Added
+Transporter beacon | -  | isActive | Added
+Transporter core | - | beamFrequency | Added
+Transporter core | - | transporterName | Added
+Transporter core | - | enable | Added
+Transporter core | - | state | Added
+Transporter core | - | remoteLocation | Added
+Transporter core | - | lock | Added
+Transporter core | - | energyFactor | Added
+Transporter core | - | getLockStrength | Added
+Transporter core | - | getEnergyRequired | Added
+Transporter core | - | energize | Added
+
