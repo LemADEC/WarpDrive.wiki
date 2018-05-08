@@ -82,3 +82,67 @@ HYPERSPACE(5) controls the warp field to transition in and out of hyperspace.
 GATE_JUMP(6) uses a jumpgate to transition in and out of hyperspace.  
 
 This was replaced with the command() property as of 1.3.31.
+
+# Transporter core specific properties
+
+
+## transporterName
+Type: String, UUID  
+Range: any  
+
+Set a player-friendly signature for this transporter room setup. Changing the name will renew the signature UUID.  
+Returns the player-friendly and internal signature.
+
+
+## remoteLocation
+Type: String  
+Range: a player name  
+or  
+Type: UUID  
+Range: a transporter room signature UUID  
+or  
+Type: 3 Numbers  
+Range: coordinates  
+ 
+Set the remote location for the transporter room. This can be a player name, or the signature UUID of another transporter room or x,y,z coordinates in current dimension.  
+An emergency beacon will always take priority without overwriting this value. In other words, this values are ignored during an emergency call, and you can't read the beacon location from LUA.  
+
+
+## lock
+Type: Boolean  
+Range: true, false  
+ 
+Set the locking request to the transporter room. Assuming the core is enabled, this will start locking on the previously defined remote location.  
+An emergency beacon will force the locking request.  
+
+
+## energyFactor
+Type: Number  
+Range: 1.0 to 10.0  
+ 
+Set the energy factor applied during locking and energizing. Increase the factor to lock with more strength and speed. 
+
+An emergency beacon will force a mini locking strength of 400 %.  
+
+
+## getLockStrength
+Type: Number  
+Range: 0.0 to 2.0  
+ 
+Return the current lock strength.  
+
+
+## getEnergyRequired
+Type: 2 Numbers  
+Range: strictly positive  
+ 
+Return the acquisition and energizing energy required per tick.  
+
+
+## energize
+Type: Boolean  
+Range: true, false  
+ 
+Set the energizing request to the transporter room. Assuming the core is enabled, this will start energizing using the current locking strength.  
+An emergency beacon will force the energizing request, then disable it once at least one entity was transferred.  
+
