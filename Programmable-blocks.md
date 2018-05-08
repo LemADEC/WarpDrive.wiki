@@ -57,7 +57,7 @@ help
 ```
 
 # **Usage with OpenComputers**  
-![Sample GUI for OpenComputers](https://cloud.githubusercontent.com/assets/4776032/26274786/452ccdb6-3d52-11e7-8546-815837819b03.png)
+![Sample GUI for OpenComputers](https://cloud.githubusercontent.com/assets/4776032/26274786/452ccdb6-3d52-11e7-8546-815837819b03.png)  
 To check your connection and the WarpDrive machine mount name, type the following command to see a list of connected devices:
 ```
 df
