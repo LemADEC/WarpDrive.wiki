@@ -35,7 +35,8 @@ warpdriveRadar
 warpdriveShipController (not documented yet)
 warpdriveShipCore
 warpdriveShipScanner
-warpdriveTransporter
+warpdriveTransporterBeacon
+warpdriveTransporterCore
 warpdriveWeaponController (no API)
 ```
 
