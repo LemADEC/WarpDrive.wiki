@@ -102,7 +102,8 @@ An input node doesn't need an Accelerator Control Point.
 As the name implies, the controller is the heart of your setup, directly connected to one of the main Electromagnets.
 There can be only one for all your connected accelerators. Adding another one will randomly activate one or another depending on mother nature randomness (a.k.a. chunkloading).
 
-This is where you can start/stop accelerators and adjust their nodes.
+This is where you can start/stop accelerators and adjust their nodes, using a computer from ComputerCraft or OpenComputers.  
+![Sample GUI for OpenComputers](https://cloud.githubusercontent.com/assets/4776032/26274786/452ccdb6-3d52-11e7-8546-815837819b03.png)  
 
 
 # Accelerator injector
