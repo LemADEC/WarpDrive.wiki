@@ -105,14 +105,17 @@ shipController.summon_all()
 
 
 ## getLockStrength
-Type: Number  
-Range: 0.0 to 2.0  
- 
-Return the current lock strength.  
+Returns the current lock strength.  
+```lua
+lockStrength = transporterCore.getLockStrength()
+```
+- lockStrength is a number from 0.0 (no lock) to 1.0 (perfect lock) or higher  
 
 
 ## getEnergyRequired
-Type: 2 Numbers  
-Range: strictly positive  
- 
-Return the acquisition and energizing energy required per tick.  
+Returns the acquisition and energizing energy required per tick.  
+```lua
+acquisitionEnergy, energizeEnergy = transporterCore.getEnergyRequired()
+```
+- acquisitionEnergy is the energy required per tick for locking on a remote location  
+- energizeEnergy is the energy required per tick for energizing  
