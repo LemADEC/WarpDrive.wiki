@@ -99,3 +99,20 @@ shipController.summon_all()
 - player summoning will happen after the return from this call
 - player will be teleported in front of the ship core as of 1.3.20
 - this method has been removed as of 1.3.31. You can loop through attached players to get a similar behavior.
+
+
+# Transporter core specific properties
+
+
+## getLockStrength
+Type: Number  
+Range: 0.0 to 2.0  
+ 
+Return the current lock strength.  
+
+
+## getEnergyRequired
+Type: 2 Numbers  
+Range: strictly positive  
+ 
+Return the acquisition and energizing energy required per tick.  
