@@ -16,11 +16,12 @@ By default, anchor blocks are either creative, unbreakable or non-supported bloc
 
 ## How to visit dimension X?
 In survival, you need a ship to land on a plant from it's orbit, take off to space, or reach hyperspace.  
-In creative, you can use the ```/space``` command to teleport yourself or a player between dimensions.  
+In creative, you can use the `/space` command to teleport yourself or a player between dimensions.  
 
 ## How to make a space lift?
 In survival, you need a Transporter room.  
-In creative, you can use a command with the ```/space``` command.  
+In creative, you can use a command with the `/space` command.  
+For custom map, you can use a command block with the `/space`.  
 
 
 # Modpack support
