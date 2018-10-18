@@ -6,20 +6,20 @@ We'll cover the parameters involved, along with Laser Camera, Laser Medium and M
 
 # Pre-requisites
 You need at least:
-- one [Laser Camera](Laser Camera) with at least one [Laser medium](Laser medium),
-- one [monitor](Camera and Monitor),
-- a power source (RF or EU based),
-- one temporary computer (ComputerCraft or OpenComputers), only used during build.
+- one [Laser Camera](Laser%20Camera) with at least one [Laser medium](Laser medium),
+- one [monitor](Camera%20and%20Monitor),
+- a power source (RF%20or%20EU based),
+- one temporary computer (ComputerCraft%20or%20OpenComputers), only used during build.
 
 ## Beam frequency
 Each laser has an adjustable beam frequency from 1 to 65000, included.
-Default beam frequency is 0, which is invalid. Be aware, that 1240 is a special beam frequency that will be covered in the [Advanced tutorial](Laser setup (advanced)].
+Default beam frequency is 0, which is invalid. Be aware, that 1240 is a special beam frequency that will be covered in the [Advanced tutorial](Laser%20setup%20(advanced)].
 
 Depending on its frequency, the beam color will change.
 More importantly, when two Laser or Laser Camera share the same frequency, the receiving block will absorb most of the beam energy, effectively boosting its own laser beam (see laser boosting in Advanced tutorial).
 
 ## Video channel
-Refer to [Camera and Monitor](Camera and Monitor) to learn the basics on video channel.
+Refer to [Camera and Monitor](Camera%20and%20Monitor) to learn the basics on video channel.
 
 
 # Building
