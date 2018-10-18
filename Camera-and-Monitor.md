@@ -1,6 +1,6 @@
 # Introduction
 Camera and Monitor blocks allow viewing other areas inside or outside your vessel.
-When combined with a laser, they are used to target and fire the weapon. You may refer to refer to [Laser setup (basic)](Laser setup (basic)) for an example of Monitor and Laser Camera.
+When combined with a laser, they are used to target and fire the weapon. You may refer to [Laser setup (basic)](Laser%20setup%20(basic)) for an example of Monitor and Laser Camera.
 
 
 # Video channel
