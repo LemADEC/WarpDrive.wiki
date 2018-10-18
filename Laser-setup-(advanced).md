@@ -8,12 +8,12 @@ The only difference is about networking, which isn't the object of this tutorial
 
 # Pre-requisites
 You need at least:
-- one [Laser Camera](Laser Camera) with a few [Laser mediums](Laser medium),
+- one [Laser Camera](Laser%20Camera) with a few [Laser mediums](Laser%20medium),
 - one monitor,
 - a power source (RF or EU based),
 - one computer (ComputerCraft or OpenComputers) per Laser or Laser Camera,
 - a temporary computer to setup the Monitor (see Basic tutorial).
-Ideally, you would use 1 Laser Camera with a few [Laser mediums](Laser medium) and a bunch of lasers setup with lots of [Laser mediums](Laser medium).
+Ideally, you would use 1 Laser Camera with a few [Laser mediums](Laser%20medium) and a bunch of lasers setup with lots of [Laser mediums](Laser%20medium).
 
 # Reminders
 Laser Camera is the head/output of the laser cannon. It's used to designate the target.
@@ -25,7 +25,7 @@ More laser medium provide more power and more range.
 Laser frequency 1420 is reserved for scanning. Any other frequency is for attacking or boosting.
 
 # Building
-For the non-geeky, non-amplified version, check the basic setup in the related [page](Laser setup (basic)).
+For the non-geeky, non-amplified version, check the basic setup in the related [page](Laser%20setup%20(basic)).
 Here's the geeky setup used by Cr0s:
 ## 1- Targeting laser
 Place a computer with modem next to your Laser Camera.
