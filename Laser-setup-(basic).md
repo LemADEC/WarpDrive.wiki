@@ -8,8 +8,8 @@ We'll cover the parameters involved, along with Laser Camera, Laser Medium and M
 You need at least:
 - one [Laser Camera](Laser%20Camera) with at least one [Laser medium](Laser medium),
 - one [monitor](Camera%20and%20Monitor),
-- a power source (RF%20or%20EU based),
-- one temporary computer (ComputerCraft%20or%20OpenComputers), only used during build.
+- a power source (RF or EU based),
+- one temporary computer (ComputerCraft or OpenComputers), only used during build.
 
 ## Beam frequency
 Each laser has an adjustable beam frequency from 1 to 65000, included.
