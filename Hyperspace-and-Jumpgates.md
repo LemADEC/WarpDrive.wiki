@@ -1,5 +1,5 @@
 Warp is fun and all that, but for true travel you need to reach hyperspace.
-Only the bigger ships can reach that on their own. They typically need 15k+ blocks (air/gases don't count).
+Only the bigger ships can reach that on their own. They typically need 3k+ blocks (air/gases don't count).
 Smaller ships need to board bigger ships or use Jumpgates to enter or exit hyperspace.
 
 Once in Hyperspace, your ship moves 100x faster than normal space, allowing to reach much further distance than usual.
