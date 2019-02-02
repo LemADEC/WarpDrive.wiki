@@ -20,7 +20,7 @@ Place your Mining laser block at the bottom of your ship.
 Laser beam energy is built through a laser medium. You need at least one to output a beam.
 Place a Laser medium on any horizontal side, or above the Mining Laser.
 
-Each laser medium contains a gaz that'll be ionized with an equivalent of up to 100kEU.
+Each laser medium contains a gas that'll be ionized with an equivalent of up to 100kEU.
 You'll to recharge the medium periodically to sustain continuous mining.
 
 ## 4- Power connection
