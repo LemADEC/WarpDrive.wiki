@@ -72,7 +72,7 @@ Copy the schematic into warpDrive_schematics folder. Use a simple name for it, l
 * open the computer and type ```lua``` to open the console
 * with ComputerCraft, type ```peripheral.call("top", "deploy", <shipName>, <x>, <y>, <z>, <rotation>)```
 * with OpenComputers, type ```component.warpdriveShipScanner.deploy(<shipName>, <x>, <y>, <z>, <rotation>)```
-- shipName is the schematic file name without extension. For example: "restore"
+- shipName is the schematic file name without extension. For example: ```"restore"```
 - x, y, z are relative coordinates to the ship scanner. For example: 0, 50, 0
 - rotation is the number of 90 deg rotations to the left. For example: 0
 
