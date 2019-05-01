@@ -14,7 +14,7 @@ While Green gold is no longer a thing those days, Subspace capacitors are still 
 
 # General principles
 A Subspace capacitor is very efficient energy storage able to retain its full power over nearly infinite duration. However, they do have an efficient loss when converting power to/from subspace form.
-Each side of the capacitor can be configured using any tuning fork or tuning driver to either:
+Each side of the capacitor can be configured using any [tuning tool](Tuning-Tools) to either:
 - input mode: consuming power in EU or RF form
 - output mode: providing power in EU and RF form
 - disabled mode: preventing any power transfer on that side
