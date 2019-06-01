@@ -128,4 +128,4 @@ index, message = xxx.deploy(fileName, offsetX, offsetY, offsetZ, rotation)
 ```
 - fileName is the schematic to use, as provided during the initial scan
 - offsetX/Y/Z is the relative coordinate of the new ship core relative to the scanner block
-- rotation is the number 90 deg steps of rotation
+- rotation is the number 90 deg steps of rotation to the right (0 = no rotation, 1 = rotate 90 deg right, etc.)
