@@ -10,7 +10,7 @@ The real solution came from a small research team from Parsylonia IV while they 
 
 Upon publishing their results, many hobbyists wanted to reproduce the original experiment in their basement, causing Peppermint to reach the status of "Green gold" (or "Leprechaun gold" depending on who you ask, since it's fairly easy to produce).  
 
-While Green gold is no longer a thing those days, Subspace capacitors are still fairly common and Parsylonia still produces the most efficient ones around.
+While Green gold is no longer a thing these days, Subspace capacitors are still fairly common and Parsylonia still produces the most efficient ones around.
 
 # General principles
 A Subspace capacitor is very efficient energy storage able to retain its full power over nearly infinite duration. However, they do have an efficient loss when converting power to/from subspace form.
