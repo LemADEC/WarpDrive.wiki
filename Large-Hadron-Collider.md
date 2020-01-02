@@ -17,11 +17,11 @@ Due to the extreme energy levels reached, different technologies are used for th
 - Intermediary 'Advanced' accelerators can further increase the particles up to 99.9% of light speed. At this point, the particle can no longer accelerate and will actually gain mass as we increase its energy level, up to 400 times.
 - Final 'Superior' ring is the actual LHC, increasing particles energy up to 50 TeV nowadays.
 
-An 'Injector' is used to insert particles at initial low speed. To avoid friction on their trajectory, particles are encased in 'Void shells', allowing them to reach extreme speeds. Their trajectory, acceleration and focusing are controlled through the main 'Electromagnets' (*) placed right around the 'Void shells'. Adding 'Electromagnets' of higher or lower tiers will change particles trajectories and transfer them between accelerators through 'Accelerator output' and 'Accelerator input' nodes. Once the target speed is reached, particles are deviated into a collision course in a 'Collider' node.
+An [[Injector|Particles Injector]] is used to insert particles at initial low speed. To avoid friction on their trajectory, particles are encased in [[Void Shells|Void Shell]], allowing them to reach extreme speeds. Their trajectory, acceleration and focusing are controlled through the main [[Electromagnets|Electromagnet]] placed right around the [[Void Shells|Void Shell]]. Adding [[Electromagnets|Electromagnet]] of higher or lower tiers will change particles trajectories and transfer them between accelerators through 'Accelerator output' and 'Accelerator input' nodes. Once the target speed is reached, particles are deviated into a collision course in a 'Collider' node.
 
-Cooling is very important for proper operation of accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one 'Cooler' per accelerator for normal operation.
+Cooling is very important for proper operation of accelerators. Due to the extreme accelerator size and low temperature involved, it'll take a bit of time for your rings to reach operating temperatures. You will need at least one [[Chiller|Chiller]] per accelerator for normal operation.
 
-Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one 'Subspace capacitor', supporting a lot of different energy production units.
+Even with the uses of superconducting technologies, an accelerator does consume a fair amount of energy. The latest is provided through at least one [[Subspace Capacitor|Subspace Capacitor]], supporting a lot of different energy production units.
 
 The main use for our setup is to create new particles though collision at high energy in a 'Collider'. For this, we need particles coming from 2 opposite directions. This can be from 2 linear accelerators, or a single ring shaped accelerator. In the latest, there's 2 trajectories of particles travelling in clockwise and anti-clockwise orientation.
 
@@ -133,7 +133,7 @@ There's 3 tiers of Electromagnets, each with their own characteristics. Notably,
 
 Electromagnets only work below a minimum temperature. Cooling is done through [[Chillers|Chiller]] placed in the corners.
 
-Electromagnets doesn't accept direct power connection, instead they draw energy from the [[Subspace Capacitors|Subspace Capacitor]] of the accelerator.
+Electromagnets don't accept direct power connection, instead they draw energy from the [[Subspace Capacitors|Subspace Capacitor]] of the accelerator.
 
 
 # Chiller
