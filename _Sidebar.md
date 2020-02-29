@@ -3,7 +3,7 @@
 [[Frequently Asked Questions]]  
 
 **Tutorials**  
-\* [[Getting Started: The Basics|Getting-Started:-Part-One,-The-Basics]]  
+\* [[First ship, first jump|First-ship,-first-jump]]  
 \* [[Tuning Tools]]  
 \* [[Programmable blocks]]  
 \* [[Lasers - Basic Tutorial|Laser setup (basic)]]  
