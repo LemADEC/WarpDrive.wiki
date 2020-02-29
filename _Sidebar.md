@@ -1,6 +1,6 @@
 **[[Home]]**  
-**[[Dependencies]]**  
-**[[Frequently Asked Questions]]**  
+[[Dependencies]]  
+[[Frequently Asked Questions]]  
 
 **Tutorials**  
 \* [[Getting Started: The Basics|Getting-Started:-Part-One,-The-Basics]]  
