@@ -1,28 +1,30 @@
-# **Using Computers**  
-Most machines include pre-loaded scripts for ComputerCraft and OpenComputers: just place a computer next to the block to start using it. You may also connect them remotely using Wired modems or Cables.  
+# Using Computers  
+Most machines include pre-loaded scripts for both ComputerCraft and OpenComputers: just place a computer next to the block to start using it. You may also connect them remotely using Wired modems or Cables.  
 
-Right click the computer to open it's console.  
+Right click the computer to open its console.  
 
 For major machines like Ship controller, Accelerator controller, Weapon controller and Enantiomorphic reactor core, a 'startup' script will automatically boot and show a user interface.  
-For others, scripts are listed on the respective machine's wiki page.  
+For simpler machines, scripts are listed on the respective machine's wiki page and you need to apply a Computer Interface upgrade.  
 
-Remote control is also possible using custom scripts.  
+Right click a WarpDrive machine or check its tooltips to see if it requires a Computer Interface upgrade.  
 
-# **Usage with ComputerCraft**  
+Wireless remote control is also possible using custom scripts.  
+
+# Usage with ComputerCraft  
 ![Sample GUI for ComputerCraft](https://cloud.githubusercontent.com/assets/4776032/26274800/82db347c-3d52-11e7-9026-ffc27925e5b7.png)
 
 To check the pre-loaded scripts type the following command:
 ```lua
 ls
 ```
-If you see only "rom", your computer couldn't connect to a machine: check that it's actually right next to the machine you want to interface with, or check the Networking cables are not cut and Wired modem are red/online.  
+If you see only "rom", your computer couldn't connect to a machine: check that it's actually right next to the machine you want to interface with, or check the Networking cables are not cut and Wired modem are red/online, check that you don't need to apply a Computer Interface upgrade by right-clicking the WarpDrive block.  
 
 ## Installation
 With ComputerCraft, you don't need to install: just connect your blocks and reboot!  
 
 ## Reset and terminate
 You can reset the computer by holding Ctrl-R for a few seconds.  
-You can exit the program by holding Ctrl-T for a few seconds.  
+You can exit the current program by holding Ctrl-T for a few seconds.  
 
 ## Screen redirection  
 You can redirect a program to an attached ComputerCraft monitor like so:
@@ -56,7 +58,7 @@ To learn more, check the mod wiki [here](http://www.computercraft.info/wiki/Main
 help
 ```
 
-# **Usage with OpenComputers**  
+# Usage with OpenComputers  
 ![Sample GUI for OpenComputers](https://cloud.githubusercontent.com/assets/4776032/26274786/452ccdb6-3d52-11e7-8546-815837819b03.png)  
 To check your connection and the WarpDrive machine mount name, type the following command to see a list of connected devices:
 ```
@@ -68,12 +70,12 @@ You should see a line starting with "warpdrive". At the end of this line, there'
 cd /mnt/xxx
 ```
 
-If you can't find a line starting with "warpdrive", your computer couldn't see a machine: check that it's actually right next to the machine you want to interface with.  
+If you can't find a line starting with "warpdrive", your computer couldn't see a machine: check that it's actually right next to the machine you want to interface with, check that you don't need to apply a Computer Interface upgrade by right-clicking the WarpDrive block.  
 
 OpenComputers is a bit more 'old school', so you need to mount an floppy or HDD to save your configurations. You may refer to their wiki [here](http://ocdoc.cil.li/tutorial:oc3_hard_drives).  
 
 ## Automated installation  
-When using OpenComputers 1.6.1 or later, you can use the install script, as such:
+When using OpenComputers 1.6.1 or later, you can use the install script, as such:  
 1- boot with an OpenOS floppy and a new HDD.  
 2- type ```install```, select OpenOS, wait a bit, reboot and remove the floppy.  
 3- type ```install```, select the machine you want, wait a bit, reboot.  
@@ -86,13 +88,13 @@ You can reset the computer by holding Ctrl-R for a few seconds.
 You can interrupt the running program using Ctrl-C.  
 
 ## Customization  
-Once the scripts are installed, you can directly customized them to your liking.  
+Once the scripts are installed, you can directly customize them to your liking.  
 
 ## References  
 To learn more, check the mod wiki [here](http://ocdoc.cil.li/).
 
 
-# **Programming with WarpDrive**  
+# Programming with WarpDrive  
 All WarpDrive machines comes with a [[LUA API]] to program them using ComputerCraft or OpenComputers. Use it to unlock the full potential of your setup or build a command center.  
 
 Pre-loaded scripts are a good way to get started. You can read them in-game or directly check them on repository for both [ComputerCraft](https://github.com/LemADEC/WarpDrive/tree/MC1.7/src/main/resources/assets/warpdrive/lua.ComputerCraft) and [OpenComputers](https://github.com/LemADEC/WarpDrive/tree/MC1.7/src/main/resources/assets/warpdrive/lua.OpenComputers).  
@@ -100,7 +102,7 @@ Pre-loaded scripts are a good way to get started. You can read them in-game or d
 To boot with your own startup script, create it before connecting the computer to a WarpDrive machine.  
 
 
-# **Tips and tricks**
+# Tips and tricks
 When writing LUA code, remember to use the interactive console to test code snippets. From this console, you can print variables and function call return values with print() or = (only with OpenComputers), like so:
 ```lua
 lua
