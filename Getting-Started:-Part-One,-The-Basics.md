@@ -1,34 +1,36 @@
 So you've downloaded Warp Drive! Well done! Now what? The world of the WarpDrive mod can be very confusing. This guide will help you get a grasp of the basics, so you can move onwards to conquering the stars. 
 
-**Building Your Ship**
+# Building your ship
 
-Y'know what, I'm not even going to go there. A ship is a ship.
+Y'know what, I'm not even going to go there. A ship is a ship. Almost any block can be used, even LittleTiles and such.  
 
-**Setting Up your Warp Drive**
+# Setting up your ship
 
-For starters, you'll need at least One Advanced Computer, One Ship Core, and One Ship Controller. To be able to use the built Warp Engine you'll need a power source.
+For starters, you'll need at least 1x Advanced Computer, 1x Ship Core and a power source.  
 
-Using the Computer, Core, and Controller, build the engine like this:
+Place the Ship Core so the its arrow points towards the front of your ship.  
+Place the computer right next to the Ship core, on any side.  
 
-![](http://s12.postimg.org/6uuth2zwt/2016_02_06_16_08_50.png)
+**!!! insert picture here !!!**  
+In this example, the ship front is on the left of the picture: the front of your ship is always the direction of your Ship Core arrow.  
 
-This is the _correct_ way to build your engine. In this example, the ship front is on the left of the picture: the front of your ship is always the direction of your Ship Controller. 
+Make sure to connect your Ship Core to some sort of power generation; no power, no movement.  
 
-Make sure to connect your Ship Core to some sort of power generation; no power, no Warp.
+Once you've completed these steps, well done! You've made your first flying ship! Let's move on to configuring it.
 
-Once you've completed these steps, well done! You've made a Warp Drive. Let's move on to configuring it.
+# Configuring your ship
 
-**Configuring Your Warp Drive** 
+To start configuring your ship, enter the computer terminal attached. You should see a screen like this:
 
-To start configuring your warp drive, enter the computer terminal attached. You should see a screen like this:
+**!!! insert picture here !!!**  ![](http://s15.postimg.org/wdiujvgxn/2016_02_06_16_10_09.png)
 
-![](http://s15.postimg.org/wdiujvgxn/2016_02_06_16_10_09.png)
+This is where you'll enter your Ship name, pick something appropriate. After you've chosen your name, the computer will boot into the main Control screen, here you'll see options to set your ship Dimensions, Name, and Movement parameters. There's also the Jump controls options, but we'll get to that later. The Ship Control screen should look something like this:
 
-This is where you'll enter your Ship name, pick something appropriate. After you've chosen your name, the computer will boot into the main Control screen, here you'll see options to set your ship Dimensions, Name, and warp direction. There's also the Jump controls and player summoning options, but we'll get to that later. The Control Screen should look something like this:
+**!!! insert picture here !!!**  ![](http://s24.postimg.org/hjmjqyfwl/2016_02_06_16_10_33.png)
 
-![](http://s24.postimg.org/hjmjqyfwl/2016_02_06_16_10_33.png)
+To jump your ship, first set the Ship Dimensions. Tap 'I' to access the Dimensions page, and enter the different distances from your ship core to the last block in the specified direction.  
+Hint: Sneak right-click the bounding box of your ship and adjust dimensions accordingly.  
 
-To jump your ship, first set the Ship Dimensions. Tap 'D' to access the Dimensions page, and enter the different distances from your ship core to the last block in the specified direction. 
-Next, Set your Warp Data. As this is likely your first jump, straight up should do nicely. Tap the 'S' key to access the Warp Direction page. Follow the prompts to set direction and distance of the Jump. 
+Next, set your Jump parameters. As this is likely your first jump, straight up should do nicely. Tap the 'M' key to access the Movement page. Follow the prompts to set motion along each axis, and the rotation of the Jump. Then, press N to just save those parameters for now.  
 
-Finally, to jump make sure you have enough power and then tap 'J'. The Pre-Warp diagnostics will run, before catapulting you on your first Jump!
+Finally, to jump make sure you have enough power and then tap 'J'. The Pre-Jump diagnostics will run, before catapulting you on your first Jump!
