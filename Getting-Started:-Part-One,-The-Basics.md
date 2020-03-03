@@ -1,1 +1,1 @@
-testing
+Deprecated, refer to https://github.com/LemADEC/WarpDrive/wiki/First-ship%2C-first-jump
