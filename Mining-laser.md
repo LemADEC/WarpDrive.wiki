@@ -31,7 +31,10 @@ The Mining Laser itself doesn't require power connection, it draws energy from t
 Mined items are stored in the first Storage container found next to the Mining Laser. The simplest of those container is a vanilla chest.
 Place a Chest (or equivalent) on any horizontal side, or above the Mining Laser.
 
-## 6- Computer for Mining control
+## 6- Computer Interface
+Right click the mining laser with the computer interface in your hand. This allows the mining laser to communicate with computers.
+
+## 7- Computer for Mining control
 To control the mining laser, we'll need a connection with computer.
 Place your Computer right next to the Mining laser, horizontally or on top of it.
 
@@ -42,7 +45,7 @@ To check the preloaded scripts type the following command:
 ```lua
 ls
 ```
-If you see only "rom", your computer couldn't see the mining laser: check that it's actually right next to the Mining Laser.
+If you see only "rom", your computer couldn't see the mining laser: check that it's actually right next to the Mining Laser, and that you have upgraded the mining laser with a computer interface.
 
 To start mining, type mine in the console. For help, type the following command:
 ```lua
