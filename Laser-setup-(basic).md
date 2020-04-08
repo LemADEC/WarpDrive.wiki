@@ -13,7 +13,7 @@ You need at least:
 
 ## Beam frequency
 Each laser has an adjustable beam frequency from 1 to 65000, included.
-Default beam frequency is 0, which is invalid. Be aware, that 1240 is a special beam frequency that will be covered in the [Advanced tutorial](Laser%20setup%20(advanced)).
+Default beam frequency is 0, which is invalid. Be aware, that 1420 is a special beam frequency that will be covered in the [Advanced tutorial](Laser%20setup%20(advanced)).
 
 Depending on its frequency, the beam color will change.
 More importantly, when two Laser or Laser Camera share the same frequency, the receiving block will absorb most of the beam energy, effectively boosting its own laser beam (see laser boosting in Advanced tutorial).
