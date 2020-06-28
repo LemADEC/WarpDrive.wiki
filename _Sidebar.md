@@ -1,6 +1,7 @@
 **[[Home]]**  
 [[Dependencies]]  
-[[Frequently Asked Questions]]  
+[[Frequently Asked Questions]] 
+[[Changelog]] 
 
 **Tutorials**  
 \* [[First ship, first jump|First-ship,-first-jump]]  
