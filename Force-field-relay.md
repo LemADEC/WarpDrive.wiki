@@ -5,10 +5,10 @@ Complex force fields are build by networking multiple projectors through relays.
 
 # General principles
 
-Force field relays can be used to network projectors together so you can merge and cover your whole ship. Force field blocks are linked as long as they share the same Beam frequency and stand less than 20 m away from each others.
-While projectors can also serves to propagate the network, relays can be closer to the core of the ship, giving some redundancy.
+Force field relays can be used to network projectors together so you can merge and cover your whole ship. Force field blocks are linked as long as they share the same Beam frequency and stand less than 20 m away from each others.  
+Projectors don't propagate the network. Relays can be used without an upgrade.  
 
-Force field relays are mostly used to customized your protection with upgrades. Each relay can hold a single upgrade but it's effect will be shared to all projectors sharing the same network. Higher tiers relays will boost the upgrade effect.
+Force field relays are also used to customized your protection with upgrades. Each relay can hold a single upgrade but it's effect will be shared to all projectors sharing the same network. Higher tiers relays will boost the upgrade effect.
 
 # Beam frequency
 
