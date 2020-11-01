@@ -41,3 +41,7 @@ Focusing plates can be Reinforced iridium plate, Frank'n'skull, Lumium or Emeral
 Once enough power has been provided, use one of the pre-loaded script to start the cloaking.  
 
 The Cloaking device core comes with 'cloak1', 'cloak2', and 'uncloack' programs. As the name implies, cloak1 is for Tier 1, cloak2 is for Tier 2.  
+
+# Using Cloak2 On warp drive 1.12
+if you are running the later version of warp drive, the method of cloak 2 or full cloaking is different.
+you need 6 diamond tuned crystal's and you use it on the cloak core. once installed. it will then be full cloak. witch can be removed by shift clicking right clicking
