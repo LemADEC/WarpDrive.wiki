@@ -1,5 +1,10 @@
 # Ship controller specific methods
 
+## getLocalPosition
+Returns the location of the ship controller.
+```lua
+x, y, z = shipController.getLocalPosition()
+```
 
 ## getAttachedPlayers
 Returns the list of attached players.
