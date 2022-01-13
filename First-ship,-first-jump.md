@@ -1,12 +1,12 @@
-So you've downloaded Warp Drive! Well done! Now what? The world of the WarpDrive mod can be very confusing. This guide will help you get a grasp of the basics, so you can move onwards to conquering the stars. 
+So you've downloaded Warp Drive! Well done! Now what? The world of the WarpDrive mod can be very confusing and intimidating, but this guide will help you get a grasp of the basics so you can move onwards to conquering the stars and start your yourney through space. 
 
 # Building your ship
 
-Y'know what, I'm not even going to go there. A ship is a ship. Almost any block can be used, even LittleTiles and such.  
+Y'know what, I'm not even going to go there. A ship is a ship. Almost any block can be used, even LittleTiles and such. As long as it doesnt have anchor blocks (Creative, unbreakable or unsupported blocks) your ship will be a valid ship.
 
 # Setting up your ship
 
-For starters, you'll need at least 1x Advanced Computer, 1x Ship Core and a power source.  
+For starters, you'll need at least 1x Advanced Computer, 1x Ship Core and a decent power source.  
 
 Place the Ship Core so the its arrow points towards the front of your ship.  
 Place the computer right next to the Ship core, on any side.  
