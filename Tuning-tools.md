@@ -35,8 +35,7 @@ Right click a block to adjust it's main parameter.
 Shift-right click a block to adjust it's secondary parameter.  
 
 
-# Tuning Driver ![Tuning Driver]
-(https://image.prntscr.com/image/dDHP95lNTeC6kiRUlVBN8A.png) 
+# Tuning Driver ![Tuning Driver](https://image.prntscr.com/image/dDHP95lNTeC6kiRUlVBN8A.png) 
 
 Ennemy has an hard time hacking your systems when you use custom values for your remote controls. This can be achieved using Tuning Driver, reconfigurable at will. It's also the Doctor best tool, but that's another story for you know Who.
 
