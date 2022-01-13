@@ -23,6 +23,7 @@ The related LUA property is [controlChannel](LUA%20properties#controlChannel).
 
 
 # Tuning Fork ![Tuning Fork](https://image.prntscr.com/image/q_bdzbn_REGL1WJEMXC_tA.png) 
+
 For early game, you can easily make a Tuning Fork to adjust your machines. Once crafted, the tool remains with one of the 16 predefined values.  
 
 ## Crafting
