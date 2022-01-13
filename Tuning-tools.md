@@ -24,7 +24,7 @@ The related LUA property is [controlChannel](LUA%20properties#controlChannel).
 
 # Tuning Fork ![Tuning Fork](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/tool/tuning_fork-red.png) 
 For early game, you can easily make a Tuning Fork to adjust your machines. Once crafted, the tool remains with one of the 16 predefined values.  
-
+![](https://image.prntscr.com/image/q_bdzbn_REGL1WJEMXC_tA.png)
 ## Crafting
 You can produce a Tuning Fork using 2 Iron ingots, a Dye and a Nether quartz.  
 
