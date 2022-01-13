@@ -58,6 +58,7 @@ Creative beings are known to retrieve cloud values for their Tuning Drivers whil
 
 # LUA scripts
 Using computers and basic LUA scripting, ones can connect to the block and adjust its value.
+![](https://image.prntscr.com/image/dDHP95lNTeC6kiRUlVBN8A.png)
 
 ## ComputerCraft
 Temporarily place a Computer right under the block to configure.
