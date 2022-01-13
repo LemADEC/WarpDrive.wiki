@@ -1,7 +1,7 @@
 # Introduction
-Tuning tools are used to link blocks together on different network parameters: Video channels, Beam frequencies and Control channels.
+Tuning tools are used to link certain blocks together on different network parameters: Video channels, Beam frequencies and Control channels.
 
-Those parameters can be adjusted through a static Tuning Fork, an adjustable Tuning Driver or general LUA scripting.
+Those parameters can be adjusted through a static Tuning Fork, an adjustable Tuning Driver or (like most things in the mod) general LUA methods.
 
 # Network parameters
 ## Video channel
@@ -10,7 +10,7 @@ Those parameters can be adjusted through a static Tuning Fork, an adjustable Tun
 The related LUA property is [videoChannel](LUA%20properties#videochannel).
 
 ## Beam frequency
-Energy based weapons like [Laser cannon](Laser%20setup%20(basic)) and [forcefields](Force%20field%20projector) have an adjustable beam frequency from 1 to 65000, included. Default beam frequency is 0, which is invalid. Be aware, that 1420 is a special beam frequency as explained in the [Advanced tutorial](Laser setup (advanced)].
+Energy based weapons like [Laser cannon](Laser%20setup%20(basic)) and [forcefields](Force%20field%20projector) have an adjustable beam frequency from 1 to 65000, included. Default beam frequency is 0, which is invalid. Be aware, that 1420 is a special beam frequency as explained in the [Advanced tutorial](Laser setup (advanced)]. To pass through a forcefield with either a [laser](Laser-setup-%28basic%29) or a [transporter room](Transporter-Room)
 
 Depending on its beam frequency and involved technology, the beam color will change.  
 
