@@ -6,7 +6,7 @@ As explained by Cr0s, in Babylon5, hyperspace is red ![Babylon 5 hyperspace](htt
 Since version 1.3.34, you can customize sky rendering including hyperspace color to match your modpack look and feel.  
 
 ## Why is my reactor explosion going through bedrock?
-The Enantiomorphic reactors are based on matter/antimatter reaction. Letting antimatter loose in the world will consume any block, including bedrock.  
+The Enantiomorphic reactors are based on matter/antimatter reaction. Letting antimatter loose in the world will consume any block, including bedrock. (antimatter + matter = no matter if not contained)  
 
 ## How can I customize my ship scripts?
 Refer to [[Programmable-blocks]] page.
