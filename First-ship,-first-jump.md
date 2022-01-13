@@ -11,7 +11,7 @@ For starters, you'll need at least 1x Advanced Computer, 1x Ship Core and a dece
 Place the Ship Core so the its arrow points towards the front of your ship.  
 Place the computer right next to the Ship core, on any side.  
 
-**!!! insert picture here !!!**  
+![ship](https://i.imgur.com/5rQyPDD.png)
 In this example, the ship front is on the left of the picture: the front of your ship is always the direction of your Ship Core arrow.  
 
 Make sure to connect your Ship Core to some sort of power generation; no power, no movement.  
