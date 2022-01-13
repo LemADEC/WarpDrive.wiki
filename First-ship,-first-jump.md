@@ -1,4 +1,4 @@
-So you've downloaded Warp Drive! Well done! Now what? The world of the WarpDrive mod can be very confusing and intimidating, but this guide will help you get a grasp of the basics so you can move onwards to conquering the stars and start your yourney through space. 
+So you've downloaded Warp Drive! Well done! Now what? The world of the WarpDrive mod can be very confusing and intimidating, but this guide will help you get a grasp of the basics so you can move onwards to conquering the stars and start your journey through space. 
 
 # Building your ship
 
