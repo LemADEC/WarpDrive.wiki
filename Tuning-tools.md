@@ -22,9 +22,9 @@ Large complex machines like the [Large Hadron Collider](Large Hadron Collider) s
 The related LUA property is [controlChannel](LUA%20properties#controlChannel).
 
 
-# Tuning Fork ![Tuning Fork](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/tool/tuning_fork-red.png) 
+# Tuning Fork ![Tuning Fork](https://image.prntscr.com/image/q_bdzbn_REGL1WJEMXC_tA.png) 
 For early game, you can easily make a Tuning Fork to adjust your machines. Once crafted, the tool remains with one of the 16 predefined values.  
-![](https://image.prntscr.com/image/q_bdzbn_REGL1WJEMXC_tA.png)
+
 ## Crafting
 You can produce a Tuning Fork using 2 Iron ingots, a Dye and a Nether quartz.  
 
@@ -35,9 +35,11 @@ Right click a block to adjust it's main parameter.
 Shift-right click a block to adjust it's secondary parameter.  
 
 
-# Tuning Driver ![Tuning Driver](https://raw.githubusercontent.com/LemADEC/WarpDrive/MC1.7/src/main/resources/assets/warpdrive/textures/items/tool/tuning_driver-yellow.png) 
+# Tuning Driver ![Tuning Driver]
+(https://image.prntscr.com/image/dDHP95lNTeC6kiRUlVBN8A.png) 
+
 Ennemy has an hard time hacking your systems when you use custom values for your remote controls. This can be achieved using Tuning Driver, reconfigurable at will. It's also the Doctor best tool, but that's another story for you know Who.
-![](https://prnt.sc/26dcumu)
+
 ## Crafting
 You can produce a Tuning Driver from an High pressure plate, a Diamond Crystal, a Memory Crystal and a Nether quartz.  
 
@@ -58,7 +60,7 @@ Creative beings are known to retrieve cloud values for their Tuning Drivers whil
 
 # LUA scripts
 Using computers and basic LUA scripting, ones can connect to the block and adjust its value.
-![](https://image.prntscr.com/image/dDHP95lNTeC6kiRUlVBN8A.png)
+
 
 ## ComputerCraft
 Temporarily place a Computer right under the block to configure.
