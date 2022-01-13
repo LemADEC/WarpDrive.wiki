@@ -22,7 +22,7 @@ Once you've completed these steps, well done! You've made your first flying ship
 
 To start configuring your ship, enter the computer terminal attached. You should see a screen like this:
 
-**!!! insert picture here !!!**  ![](http://s15.postimg.org/wdiujvgxn/2016_02_06_16_10_09.png)
+  ![](https://prnt.sc/26dcrmk)
 
 This is where you'll enter your Ship name, pick something appropriate. After you've chosen your name, the computer will boot into the main Control screen, here you'll see options to set your ship Dimensions, Name, and Movement parameters. There's also the Jump controls options, but we'll get to that later. The Ship Control screen should look something like this:
 
