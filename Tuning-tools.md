@@ -26,6 +26,7 @@ The related LUA property is [controlChannel](LUA%20properties#controlChannel).
 For early game, you can easily make a Tuning Fork to adjust your machines. Once crafted, the tool remains with one of the 16 predefined values.  
 
 ## Crafting
+![](https://image.prntscr.com/image/gyUsbjPyS3qedURszd-yVA.png)
 You can produce a Tuning Fork using 2 Iron ingots, a Dye and a Nether quartz.  
 
 The dye defines the parameter values which can no longer be changed after crafting.  
