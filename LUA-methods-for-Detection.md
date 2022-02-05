@@ -36,3 +36,11 @@ Returns one of the result from the scan.
 success, type, name, x, y, z, mass = radar.result(index)
 ```
 - index starts from 0 for the first result
+
+#Laser specific methods
+
+##getScanResult
+```lua
+  type, x, y, z, id, meta, res = laser.getScanResult()
+```
+ returns the block the laser is currently pointing at (maximum range of 500 blocks).
