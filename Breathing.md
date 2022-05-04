@@ -19,7 +19,7 @@ Wearing a breathing helmet is crucial but your body goes further than your head.
 
 # Area breathing
 
-Breathing equipment can be fairly limiting for your daily work aboard a space station. To save you from carrying a lot of Air Canisters around, most ships are equipped with an [[Air Generator]]. They need a bit or energy and a sealed area to work efficiently. When a leak happens, you want to close it as soon as possible. Larger volume take more time to fill up with air, and it's more susceptible to decompression; consequently, the [Wyom Weapons Megacorp](http://worldwarminecraft.net) engineering team strongly advised to segment your ship in smaller rooms.
+Breathing equipment can be fairly limiting for your daily work aboard a space station. To save you from carrying a lot of Air Canisters around, most ships are equipped with an [[Air Generator]]. They need a bit of energy and a sealed area to work efficiently. When a leak happens, you want to close it as soon as possible. Larger volume take more time to fill up with air, and it's more susceptible to decompression; consequently, the [Wyom Weapons Megacorp](http://worldwarminecraft.net) engineering team strongly advised to segment your ship in smaller rooms.
 
 Sealing is pretty obvious and can be split in several categories:
 - air: leaves, torches, ladders, crops, iron bars, open doors will all let air go through them.
