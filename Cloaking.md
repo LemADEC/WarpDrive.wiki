@@ -32,16 +32,21 @@ Right clicking the cloaking core or trying to start/enable cloaking will report 
 # Crafting
 You can produce a Cloaking Core block with 3 Cloaking Coils, 4 Iridium Blocks, 1 Ship Controller, and 1 Power Interface.
 
-You can produce a Cloaking coil block with 2 Reflective plates, 2 Coils, 4 Focusing plates, 1 EV Machine Casing.
+You can produce a Cloaking Coil block with 2 Reflective plates, 2 Coils, 4 Focusing plates, 1 EV Machine Casing.
 Reflective plates can be Titanium plate, Sunnarium, Dense steel, Vibrant alloy, Emerald, etc. depending on mods installed.
 Coils can be GT Nichrome Coil, IC2 Coil, TE Redstone conductance coil, IE HV wire coil, EIO Ender energy conduit, Gold, etc. depending on mods installed.
 Focusing plates can be Reinforced iridium plate, Frank'n'skull, Lumium or Emerald.
 		
-# Usage
-Once enough power has been provided, use one of the pre-loaded script to start the cloaking.  
 
-The Cloaking device core comes with 'cloak1', 'cloak2', and 'uncloack' programs. As the name implies, cloak1 is for Tier 1, cloak2 is for Tier 2.  
 
-# Using Cloak2 On warp drive 1.12
-if you are running the later version of warp drive, the method of cloak 2 or full cloaking is different.
-you need 6 diamond tuned crystal's and you use it on the cloak core. once installed. it will then be full cloak. witch can be removed by shift clicking right clicking
+# Cloaking on WarpDrive 1.12
+Once enough power has been provided, use one of the pre-loaded scripts to start the cloaking.  
+
+The Cloaking Core comes with 'enable' and 'disable' scripts. Using 'enable' will enable the Cloaking Core, and using 'disable' will disable it.
+
+The Cloaking Core will leave a dark shadow by default. Upgrading the Cloaking Core with a Diamond Tuned Crystal will make it completely invisible.
+
+# Cloaking on WarpDrive 1.7
+Once enough power has been provided, use one of the pre-loaded scripts to start the cloaking.  
+
+The Cloaking Core comes with 'cloak1', 'cloak2', and 'uncloak' programs. As the name implies, cloak1 is for Tier 1, cloak2 is for Tier 2.  
