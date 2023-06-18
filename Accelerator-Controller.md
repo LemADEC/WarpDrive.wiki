@@ -11,7 +11,7 @@ It's strongly advised to place the Subspace Capacitors close the controller to a
 You can produce an Accelerator Controller block with 4 Basic Plain Electromagnets, 4 Memory Crystals and an [[Accelerator Control Point]].
 
 # Usage
-As soon as power is provided, the [cooling procedure](Chillers) will starts. Once cooled down, [[particle injection|Particles Injector]] are initiated and will injected particle bunches. Those will get accelerated until they [[collides|Particles Collider]].
+As soon as power is provided, the [cooling procedure](Chiller) will starts. Once cooled down, [[particle injection|Particles Injector]] are initiated and will injected particle bunches. Those will get accelerated until they [[collides|Particles Collider]].
 Acceleration continues as long as the controller remains in your proximity, even while the rest of the Large Hadron Collider is unloaded.
 
 You can disable/enable its operation use the LUA enable() method.
